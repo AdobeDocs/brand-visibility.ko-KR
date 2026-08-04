@@ -25,7 +25,7 @@ ht-degree: 0%
 
 이제 단일 워크플로우에서 LLM Optimizer의 최적화 기능을 Adobe Brand Visibility의 시장 인텔리전스와 결합하면서 Adobe이 Semrush으로 어떻게 진화했는지 알아보십시오. 고객은 이제 AI 가시성 차이가 있는 위치를 이해하는 것에서부터 브랜드 가시성을 개선하는 기회 우선 순위 지정 및 최적화 배포에 이르기까지 원활하게 이동할 수 있습니다.
 
->[!VIDEO](https://video.tv.adobe.com/v/3496515/?learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/3496520/?captions=kor&learn=on){transcript=true}
 
 ## 자주 묻는 질문
 
