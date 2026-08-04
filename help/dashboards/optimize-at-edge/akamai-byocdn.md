@@ -4,24 +4,15 @@ description: Adobe Brand Visibility의 Edge에서 최적화를 위해 Akamai BYO
 feature: Opportunities
 autotag-review: '2026-07-15T17:40:02.356Z'
 TQID: 'https://experienceleague.adobe.com/XlHpXbtxqPl-XQQKWeQc3rbsizCT7U0TF1bQkyv0iM8'
-product_v2:
-  - id: d830747e-f8f3-4fce-8eff-d53b333b1639
-feature_v2:
-  - id: d1956731-2adb-4bb7-8301-2b239254ac72
-  - id: e1b649f0-0a61-46e4-9082-64d5cb2576c6
-  - id: ef4e63f5-cb4d-462d-bf9a-1f617edf2a3a
-  - id: e0828736-236a-487b-a478-5a635455eadc
-subfeature_v2:
-  - id: d23587d6-14d6-4e3f-9ee1-cc18623832e1
-  - id: e06fae5f-830b-4222-a469-b5e148d36465
-role_v2:
-  - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
-topic_v2:
-  - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
-source-git-commit: cd6e1b8e3b3c77933ec79da49fb81f459ad528f1
+product_v2: id: d830747e-f8f3-4fce-8eff-d53b333b1639
+feature_v2: id: d1956731-2adb-4bb7-8301-2b239254ac72id: e1b649f0-0a61-46e4-9082-64d5cb2576c6id: ef4e63f5-cb4d-462d-bf9a-1f617edf2a3aid: e0828736-236a-487b-a478-5a635455eadc
+subfeature_v2: id: d23587d6-14d6-4e3f-9ee1-cc18623832e1id: e06fae5f-830b-4222-a469-b5e148d36465
+role_v2: id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
+topic_v2: id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
+source-git-commit: a078d71b94db7f81b4aa702c11be587f95fefc51
 workflow-type: tm+mt
-source-wordcount: 797
-ht-degree: 96%
+source-wordcount: 1170
+ht-degree: 66%
 
 ---
 
@@ -38,11 +29,57 @@ Akamai Property Manager 규칙을 설정하기 전에 다음을 확인하십시�
 * Adobe Brand Visibility UI에서 검색한 Edge Optimize API 키. 단계는 [API 키 검색](/help/dashboards/optimize-at-edge/retrieve-api-keys.md#production-api-key)을 참조하십시오.
 * (선택 사항) 스테이징 라우팅을 테스트하려면 [스테이징 API 키](/help/dashboards/optimize-at-edge/retrieve-api-keys.md#staging-api-key-optional)를 참조하십시오.
 
+## 설정 옵션
+
+Edge에서 최적화용으로 Akamai를 구성하는 방법에는 두 가지가 있습니다.
+
+* [**옵션 1: Adobe Brand Visibility의 안내 설정(권장)**](#option-1-guided-setup-in-adobe-brand-visibility) - Adobe Brand Visibility을 사용하여 라우팅 구성을 배포합니다.
+* [**옵션 2: 수동 설정**](#option-2-manual-setup) — Akamai 속성 관리자에서 라우팅을 구성합니다.
+
+## 옵션 1: Adobe Brand Visibility의 가이드 설정
+
+가이드 설정을 사용하려면 사용자의 Akamai 계정에 Akamai EdgeGrid API 클라이언트가 필요합니다. 이 클라이언트는 **PAPI(속성 관리자) — READ-WRITE**&#x200B;를 통해 대상 속성의 그룹에 액세스하고 Akamai 스테이징 및 프로덕션에서 속성 버전을 활성화할 수 있는 권한과 계약을 맺고 있습니다. Adobe Brand Visibility은 이러한 자격 증명을 설정에 대해서만 사용하며 저장하지 않습니다.
+
+### Akamai EdgeGrid API 클라이언트 준비
+
+적절한 API 클라이언트가 없는 경우 Akamai Control Center에서 만듭니다.
+
+1. **관리 > ID 및 액세스**&#x200B;를 엽니다.
+2. **사용자 및 API 클라이언트**&#x200B;에서 **API 클라이언트 만들기**&#x200B;를 선택합니다.
+3. **본인**&#x200B;을 선택한 다음 **고급**&#x200B;을 선택하십시오. 클라이언트를 **속성 관리자(PAPI) — 읽기-쓰기**(으)로 제한하고, 대상 그룹 및 계약만 유지하고, 스테이징 및 프로덕션에서 활성화할 수 있는 권한을 확인합니다.
+4. 클라이언트를 만든 다음 자격 증명 파일을 즉시 다운로드하거나 복사합니다. 클라이언트 암호, API 호스트, 액세스 토큰 및 클라이언트 토큰이 필요합니다. 클라이언트 암호는 한 번만 표시됩니다.
+
+![Akamai Identity and Access Management에서 API 클라이언트 만들기](/help/assets/optimize-at-edge/akamai-iam-create-api-client.png)
+
+![API 클라이언트를 PAPI(속성 관리자) 읽기-쓰기로 제한](/help/assets/optimize-at-edge/akamai-iam-advanced-papi.png)
+
+>[!NOTE]
+>
+>조직에서 승인한 암호 관리자에 자격 증명 파일을 저장합니다. Adobe Brand Visibility은 이러한 자격 증명을 저장하지 않으므로 브라우저 세션에 남아 있으며 배포 대시보드를 닫으면 지워집니다.
+
+### 라우팅 구성 배포
+
+1. 구성할 URL에 대해 **CDN 구성**&#x200B;을 엽니다.
+2. **AI 에이전트에 최적화 배포**&#x200B;에서 필요한 경우 **활성화**&#x200B;를 선택합니다.
+3. **Akamai(Beta)에서 라우팅 배포**&#x200B;를 선택하십시오.
+4. EdgeGrid 자격 증명 파일을 붙여넣거나 클라이언트 암호, API 호스트, 액세스 토큰 및 클라이언트 토큰을 개별적으로 입력한 다음 연결합니다.
+5. Akamai 속성을 선택하고 제안된 변경 사항을 검토한 다음 안내식 배포 단계를 따릅니다. 새 속성 버전을 활성화하기 전에 승인을 받습니다.
+
+![Adobe Brand Visibility에서 Akamai에 라우팅 배포](/help/assets/optimize-at-edge/akamai-llmo-ui-deploy-via-automation.png)
+
+>[!NOTE]
+>
+>안내식 설정은 적격 계정의 조기 액세스 기능으로 사용할 수 있습니다. 온보딩 지원이 필요하면 Adobe 계정 팀에 문의하거나 [llmo-at-edge@adobe.com](mailto:llmo-at-edge@adobe.com)로 전자 메일을 보내십시오.
+
+## 옵션 2: 수동 설정
+
+다음 단계를 사용하여 Akamai 속성 관리자 규칙을 수동으로 구성합니다.
+
 **구성**
 
 다음 Akamai Property Manager 규칙은 에이전틱 HTML 페이지 트래픽을 Edge Optimize로 라우팅합니다. 구성에는 다음 단계가 포함됩니다.
 
-## &#x200B;1. 라우팅 기준 설정(사용자 에이전트 및 HTML 트래픽 일치)
+### &#x200B;1. 라우팅 기준 설정(사용자 에이전트 및 HTML 트래픽 일치)
 
 다음 사용자 에이전트에 대한 라우팅을 설정합니다.
 
@@ -64,7 +101,7 @@ Akamai Property Manager 규칙을 설정하기 전에 다음을 확인하십시�
 
 ![라우팅 기준 설정](/help/assets/optimize-at-edge/akamai-step1-routing.png)
 
-## &#x200B;2. 원본 및 SSL 동작 설정
+### &#x200B;2. 원본 및 SSL 동작 설정
 
 원본을 `live.edgeoptimize.net`으로 설정하고 SAN을 `*.edgeoptimize.net`으로 일치시킵니다.
 
@@ -74,17 +111,17 @@ Akamai Property Manager 규칙을 설정하기 전에 다음을 확인하십시�
 
 ![원본 및 SSL 동작 설정](/help/assets/optimize-at-edge/akamai-step2-origin.png)
 
-## &#x200B;3. 캐시 키 변수 설정
+### &#x200B;3. 캐시 키 변수 설정
 
 캐시 키 변수 `PMUSER_EDGE_OPTIMIZE_CACHE_KEY`를 `LLMCLIENT=TRUE;X_FORWARDED_HOST={{builtin.AK_HOST}}`로 설정합니다.
 
 ![캐시 키 변수 설정](/help/assets/optimize-at-edge/akamai-step3-cachekey.png)
 
-## &#x200B;4. 캐싱 규칙
+### &#x200B;4. 캐싱 규칙
 
 ![캐싱 규칙](/help/assets/optimize-at-edge/akamai-step4-rules.png)
 
-## &#x200B;5. 수신 요청 헤더 수정
+### &#x200B;5. 수신 요청 헤더 수정
 
 다음 수신 요청 헤더를 설정합니다.
 `x-edgeoptimize-api-key`를 LLMO에서 가져온 API 키로 설정하고,
@@ -93,7 +130,7 @@ Akamai Property Manager 규칙을 설정하기 전에 다음을 확인하십시�
 
 ![수신 요청 헤더 수정](/help/assets/optimize-at-edge/akamai-step5-request.png)
 
-## 방화벽 규칙을 통해 Optimize at Edge 허용(선택 사항)
+### 방화벽 규칙을 통해 Optimize at Edge 허용(선택 사항)
 
 {{waf-allowlist-setup}}
 
@@ -103,25 +140,25 @@ Akamai Property Manager 규칙을 설정하기 전에 다음을 확인하십시�
 >
 >Akamai Bot Manager의 `*AdobeEdgeOptimize/1.0*` 사용자 에이전트와 `x-edgeoptimize-fetcher-key` 헤더도 허용 목록에 추가합니다.
 
-## &#x200B;6. 수신 응답 헤더 수정
+### &#x200B;6. 수신 응답 헤더 수정
 
 ![수신 응답 헤더 수정](/help/assets/optimize-at-edge/akamai-step6-response.png)
 
-## &#x200B;7. 캐시 ID 수정
+### &#x200B;7. 캐시 ID 수정
 
 ![캐시 ID 수정](/help/assets/optimize-at-edge/akamai-step7-cacheid.png)
 
-## &#x200B;8. 발신 요청 헤더 수정
+### &#x200B;8. 발신 요청 헤더 수정
 
 `x-forwarded-host` 헤더를 `{{builtin.AK_HOST}}`로 설정합니다.
 
 ![발신 요청 헤더 수정](/help/assets/optimize-at-edge/akamai-step8-outgoing-request.png)
 
-## &#x200B;9. 사이트 장애 조치(Failover)
+### &#x200B;9. 사이트 장애 조치(Failover)
 
 사이트 장애 조치 구성에는 기본 Optimize at Edge 라우팅 규칙 내의 장애 조치 동작 그리고 대체가 발생할 때 응답 헤더를 추가하는 형제 규칙 등 두 부분이 있습니다.
 
-### 9a. 사이트 장애 조치 동작 구성
+#### 9a. 사이트 장애 조치 동작 구성
 
 기본 Optimize at Edge 라우팅 규칙 내부에 **사이트 장애 조치 동작**&#x200B;이라는 하위 규칙을 생성합니다. **모두 일치**&#x200B;로 설정하고 다음 기준을 추가하십시오.
 
@@ -132,7 +169,7 @@ Akamai Property Manager 규칙을 설정하기 전에 다음을 확인하십시�
 
 ![사이트 장애 조치 동작 구성](/help/assets/optimize-at-edge/akamai-step9-failover-settings.png)
 
-### 9b. 장애 조치 응답 헤더 규칙 구성
+#### 9b. 장애 조치 응답 헤더 규칙 구성
 
 >[!IMPORTANT]
 >
