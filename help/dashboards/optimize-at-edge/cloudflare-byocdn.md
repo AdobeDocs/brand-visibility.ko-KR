@@ -20,10 +20,10 @@ topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
   - id: d095671a-1355-40aa-8b5f-06c33c68080b
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
-source-git-commit: cd6e1b8e3b3c77933ec79da49fb81f459ad528f1
+source-git-commit: a078d71b94db7f81b4aa702c11be587f95fefc51
 workflow-type: tm+mt
-source-wordcount: 1921
-ht-degree: 98%
+source-wordcount: 1706
+ht-degree: 82%
 
 ---
 
@@ -70,46 +70,27 @@ Edge Optimize 백엔드에 대한 요청에는 다음 헤더를 설정해야 합
 
 ## 설정 옵션
 
-Edge Optimize용 Cloudflare 작업자를 설정하는 방법에는 두 가지가 있습니다.
+Edge에서 최적화를 위해 Cloudflare를 구성하는 방법에는 두 가지가 있습니다.
 
-* [**옵션 1: Cloudflare에 배포(권장)**](#option-1-deploy-to-cloudflare) — 새 작업자를 자동으로 만들고 필요한 환경 변수 및 암호를 묻는 메시지를 표시합니다. 이 도메인에 대한 기존 Cloudflare 작업자가 없는 경우 이 옵션을 사용합니다.
-* [**옵션 2: 수동 설정**](#option-2-manual-setup) — 작업자를 직접 만들고 구성하는 단계별 지침을 따릅니다. 도메인에 이미 기존 Cloudflare 작업자가 구성되어 있거나 Edge Optimize 코드를 기존 작업자에 병합해야 하는 경우([2단계: 작업자 코드 추가](#option-2-manual-setup) 참조), 배포에 대한 완전한 제어를 선호하는 경우 이 옵션을 사용합니다.
+* [**옵션 1: Adobe Brand Visibility의 안내 설정(권장)**](#option-1-guided-setup-in-adobe-brand-visibility) - Adobe Brand Visibility을 사용하여 작업자를 배포하고, 경로를 추가하고, 구성을 확인합니다.
+* [**옵션 2: 수동 설정**](#option-2-manual-setup) — 작업자를 직접 만들고 구성하는 단계별 지침을 제공합니다. 도메인에 대한 Cloudflare Worker가 이미 있고 Edge 최적화 코드를 도메인에 병합해야 하거나 배포에 대한 전체 제어를 선호하는 경우 이 옵션을 사용합니다.
 
-선택한 옵션에 관계없이 작업자를 도메인에 수동으로 연결해야 합니다 — [단계: 도메인에 경로 추가](#add-a-route-to-your-domain)를 참조하십시오.
+수동 설정의 경우 Worker를 도메인에 수동으로 연결해야 합니다. [도메인에 경로 추가](#add-a-route-to-your-domain)를 참조하세요.
 
-## 옵션 1: Cloudflare에 배포
+## 옵션 1: Adobe Brand Visibility의 가이드 설정
 
-이 옵션은 **Cloudflare에 배포** 버튼을 사용하여 자동으로 작업자를 만들고 Cloudflare 계정에 필요한 환경 변수와 암호를 구성합니다. 새 작업자를 설정하는 경우 이를 시작하는 가장 빠른 방법입니다.
+1. 구성할 URL에 대해 **CDN 구성**&#x200B;을 엽니다.
+2. **AI 에이전트에 최적화 배포**&#x200B;에서 필요한 경우 **활성화**&#x200B;를 선택합니다.
+3. **Cloudflare에서 라우팅 배포**&#x200B;를 선택합니다.
+4. **Cloudflare OAuth와 연결**&#x200B;을 선택합니다. 작업자 및 작업자 경로를 관리할 수 있는 Cloudflare 사용자로 로그인한 다음 올바른 계정 및 영역에 대한 액세스를 승인합니다. Adobe Brand Visibility에서는 API 토큰을 입력할 필요가 없습니다.
+5. 사이트의 Cloudflare 영역을 선택합니다. 대상 호스트 이름에 프록시화된 DNS 레코드가 있고 기존 사용자 지정 작업자 또는 겹치는 작업자 경로에서 처리되지 않는지 확인하십시오.
+6. 안내가 있는 단계에 따라 전용 작업자를 배포하고 경로를 추가한 다음 구성을 확인합니다.
 
->[!IMPORTANT]
+![Adobe Brand Visibility에서 Cloudflare에 라우팅 배포](/help/assets/optimize-at-edge/cloudflare-llmo-ui-deploy-via-automation.png)
+
+>[!NOTE]
 >
->도메인에 기존 Cloudflare 작업자가 **없는**&#x200B;경우에만 이 옵션을 사용합니다. 이미 작업자가 있는 경우 [옵션 2: 수동 설정](#option-2-manual-setup)을 사용하여 기존 작업자에게 Edge Optimize 라우팅 논리를 추가합니다.
-
-### 1단계: 작업자 배포
-
-아래 버튼을 클릭하여 Edge Optimize 작업자를 Cloudflare 계정에 배포합니다.
-
-[![Cloudflare에 배포](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/adobe/llmo-code-samples/tree/main/optimize-at-edge/cloudflare/automation)
-
-### 2단계: 배포 양식 작성
-
-버튼을 클릭하면 작업자 설정 페이지가 열립니다. 다음과 같이 양식을 입력합니다.
-
-![Cloudflare 작업자 설정 페이지](/help/assets/optimize-at-edge/cloudflare-deploy-form.png)
-
-1. **Git 계정** — 드롭다운에서 GitHub 또는 GitLab 계정을 선택합니다. Cloudflare는 작업자 코드를 계정의 저장소에 포크합니다. 계정이 목록에 없으면 **+ 새 GitHub 연결** 또는 **+ 새 GitLab 연결**&#x200B;을 선택하여 드롭다운에서 직접 새 연결을 추가할 수 있습니다. 자세한 내용은 [Cloudflare Git 통합 안내서](https://developers.cloudflare.com/workers/ci-cd/builds/git-integration/github-integration/)를 참조하십시오.
-
-   ![새 GitHub 연결 및 새 GitLab 연결 옵션을 표시하는 Git 계정 드롭다운](/help/assets/optimize-at-edge/cloudflare-git-connection.png)
-2. **개인 Git 저장소 만들기** — 이 항목을 선택된 상태로 둡니다(기본값).
-3. **프로젝트 이름** — `edge-optimize-router`로 두거나 선택한 이름을 입력합니다.
-4. **EDGE_OPTIMIZE_API_KEY** — Adobe에서 제공한 Edge Optimize API 키를 붙여넣습니다. 이 값은 암호화하여 저장됩니다.
-5. **EDGE_OPTIMIZE_TARGET_HOST** — 프로토콜 없이 사이트 도메인을 입력합니다(예: `www.example.com`).
-6. **빌드 명령** — 비워 둡니다.
-7. **배포 명령** — `npm run deploy`(미리 채워짐)로 둡니다.
-8. **비프로덕션 분기의 빌드** — 선택하지 않은 상태로 둡니다. 이 기능은 개발자 워크플로 기능이며 이 배포에는 필요하지 않습니다.
-9. **만들기 및 배포**&#x200B;를 클릭합니다.
-
-작업자를 배포한 후 [도메인에 경로를 추가](#add-a-route-to-your-domain)하여 작업자를 도메인에 연결합니다. 라우팅은 자동으로 구성되지 않으며 수동으로 완료해야 합니다.
+>안내식 설정은 적격 계정의 조기 액세스 기능으로 사용할 수 있습니다. 온보딩 지원이 필요하면 Adobe 계정 팀에 문의하거나 [llmo-at-edge@adobe.com](mailto:llmo-at-edge@adobe.com)로 전자 메일을 보내십시오.
 
 ## 옵션 2: 수동 설정
 
@@ -151,7 +132,7 @@ Edge Optimize용 Cloudflare 작업자를 설정하는 방법에는 두 가지가
 
 ## 도메인에 대한 경로 추가 {#add-a-route-to-your-domain}
 
-어떤 설정 옵션을 사용했는지에 관계없이 작업자를 도메인에 수동으로 연결해야 합니다. 이 단계에서는 트래픽의 작업자를 활성화합니다.
+수동 설정을 사용한 경우 Worker를 도메인에 수동으로 연결합니다. 이 단계에서는 트래픽에 대해 작업자를 활성화합니다.
 
 1. 작업자의 **설정** > **트리거**&#x200B;로 이동합니다.
 2. **경로**&#x200B;에서 **경로 추가**&#x200B;를 클릭합니다.
