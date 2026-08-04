@@ -1,0 +1,165 @@
+---
+title: 빠른 시작
+description: 브랜드와 도메인을 온보딩하고 평가판을 활성화하며 Adobe Brand Visibility(이전 LLM Optimizer)에 대한 설정을 완료하는 방법을 알아봅니다.
+feature: Quickstart, Onboarding
+autotag-review: '2026-07-15T18:07:16.514Z'
+TQID: 'https://experienceleague.adobe.com/Hp5j1st4fkfiBVKTTL-eHQX6Ovmw61-2hX2g1T8Ui8Y'
+product_v2: id: d830747e-f8f3-4fce-8eff-d53b333b1639
+feature_v2: id: a080bb92-ba2a-4e53-ba60-f5184d1a9e9aid: d1956731-2adb-4bb7-8301-2b239254ac72
+subfeature_v2: id: d23587d6-14d6-4e3f-9ee1-cc18623832e1
+role_v2: id: c66ffd68-0f65-42bb-aa23-b4020f12e0bdid: b69b2659-1057-424e-8fc5-ed9e016dc554
+topic_v2: id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1id: d00e9f03-e50b-4162-b143-0c0817c937c2id: e1e0219c-f879-479f-8427-888ed2a6e9c2
+source-git-commit: ecc41f157b55964e9983288085c17098b17507e4
+workflow-type: tm+mt
+source-wordcount: 1234
+ht-degree: 62%
+
+---
+
+
+# 빠른 시작
+
+Adobe Brand Visibility을 시작하려면 온보딩 프로세스를 완료하십시오. 그런 다음, 카테고리, 주제 및 프롬프트를 사용자 정의하고 CDN 로그 전달을 구성한 후 더 완전한 인사이트를 얻기 위해 [대시보드](/help/dashboards/dashboards-overview.md)를 엽니다.
+
+>[!NOTE]
+>
+>LLM Optimizer은 단일 워크플로우에서 Adobe의 최적화 기능과 Semrush의 시장 인텔리전스를 결합하여 Adobe Brand Visibility으로 발전했습니다. 고객은 이제 AI 가시성 차이가 있는 위치를 이해하는 것에서부터 브랜드 가시성을 개선하는 기회 우선 순위 지정 및 최적화 배포에 이르기까지 원활하게 이동할 수 있습니다.
+
+
+## 브랜드 중심 환경 {#brand-centric-experience}
+
+기본적으로 고객은 온보딩 기반 설정이 적용된 집중적인 브랜드 우선 인터페이스에서 시작합니다. 이 인터페이스에서 각 조직은 활성 브랜드 한 개와 선택 가능한 추가 제안 브랜드로 시작합니다<!--Existing Adobe Brand Visibility customers will shift to this Brand Centric experience gradually.-->.
+
+## 온보딩 개요
+
+온보딩 프로세스는 도메인 및 브랜드 이름 온보딩으로 시작합니다. 온보딩 여정의 각 부분은 가능한 한 빨리 Adobe Brand Visibility을 시작하는 방법에 대한 유용한 팁과 함께 아래에 자세히 설명되어 있습니다.
+
+### Adobe Brand Visibility의 공개 페이지 액세스 허용
+
+정확한 컨텐츠 및 기술 권장 사항을 전달하려면 Adobe Brand Visibility에서 공개 페이지에 액세스해야 합니다. 이는 안전한 내부 크롤러(Spacecat/1.0 사용자 에이전트)를 통해 수행됩니다.
+
+구성 요구 사항:
+
+* Spacecat/1.0 사용자 에이전트를 사이트의 robots.txt 파일 또는 봇 트래픽 관리 규칙의 허용 목록에 추가합니다.
+* 페이지가 도메인 또는 CDN 수준에서 차단되지 않았는지 확인합니다. 차단된 페이지는 색인화할 수 없으므로 최적화 작업과 인사이트를 생성할 수 없습니다.
+
+대시보드에서 콘텐츠 가시성이 낮게 나타나면 크롤러가 도메인에 액세스할 수 있는지 확인합니다. 제한된 액세스는 불완전한 색인화의 일반적인 원인입니다.
+
+## 1단계: 브랜드 이름 및 도메인 온보딩 {#step-1-onboard-your-domain}
+
+Adobe Brand Visibility을 시작하려면 먼저 평가판을 활성화하고(적격한 경우) 브랜드 이름과 도메인을 온보딩합니다.
+
+### 체험판 활성화
+
+활성화 흐름은 Adobe 제품에 따라 다릅니다.
+
+#### AEM Cloud 고객
+
+AEM Cloud 고객으로서 체험판을 활성화하려면 다음 중 하나를 수행할 수 있습니다.
+
+* [Experience Hub](https://experienceleague.adobe.com/ko/docs/experience-manager-cloud-service/content/experience-hub/experience-hub)&#x200B;(으)로 이동하고 제품 공지 카드를 사용하여 Adobe Brand Visibility을 활성화합니다. **Adobe Brand Visibility 시도**&#x200B;를 선택하면 [https://abv.adobe.com](https://abv.adobe.com)&#x200B;(으)로 리디렉션됩니다. IMS를 통해 로그인한 다음, 도메인과 브랜드 이름을 입력하여 온보딩 프로세스를 시작합니다.
+* 또는 [https://abv.adobe.com](https://abv.adobe.com)&#x200B;(으)로 이동한 다음 로그인하세요.
+
+![Adobe Brand Visibility 평가판](/help/overview/assets/llm-trial.png)
+
+#### Adobe Analytics와 Adobe Customer Journey Analytics 비교
+
+Adobe Analytics 및 Adobe Customer Journey Analytics 고객의 경우 Experience Cloud 홈 페이지에 배너가 표시됩니다.
+
+![Adobe Brand Visibility 평가판 배너를 사용하여 Experience Cloud 홈 페이지](/help/overview/assets/experience-cloud-llmo-trial-banner.png)
+
+다음 방법 중 하나로 체험판을 활성화할 수 있습니다.
+
+* 배너에서 **Adobe Brand Visibility 평가판 시작**&#x200B;을 선택합니다.
+* [https://abv.adobe.com](https://abv.adobe.com)&#x200B;(으)로 이동한 다음 로그인합니다.
+
+체험판이 활성화되면 브랜드 이름과 도메인 온보딩을 계속 진행합니다.
+
+>[!NOTE]
+>
+> * **무료 체험판:** AEM Cloud 및 Adobe Analytics/Customer Journey Analytics 고객은 Adobe Brand Visibility 무료 체험판을 사용할 수 있습니다.
+> * **2026년 4월 1일 또는 그 이후에 체험판을 활성화하는 고객**&#x200B;은 최대 100개의 프롬프트 및 1개의 도메인을 사용할 수 있으며, 단일 기회 유형에 대해 최대 10개의 URL에 최적화를 배포할 수 있습니다.
+> * **2026년 4월 1일 이전에 체험판을 활성화한 고객**&#x200B;은 기존 약관에 따라 최대 200개의 프롬프트에 계속 액세스할 수 있습니다.
+>
+>포함된 한도를 초과하여 사용하려면 별도의 라이선스 계약이 필요합니다. 액세스는 “있는 그대로” 및 “사용 가능한 대로” 제공되며, 언제든지 수정, 제한 또는 제거될 수 있습니다. 자세한 내용은 계정 담당자에게 문의하십시오.
+
+#### 브랜드 이름 및 도메인 온보딩
+
+Adobe Brand Visibility 사용을 시작하기 위해 브랜드 이름과 도메인을 온보딩합니다.
+
+1. 브랜드 이름 및 연계된 도메인을 입력합니다.
+
+   * 콘텐츠를 분석하고 최적화할 메인 도메인을 입력해야 합니다.
+
+1. 온보딩을 완료합니다.
+
+   * 제출되면 Adobe Brand Visibility은 도메인을 분석하고 통찰력을 생성하기 시작합니다.
+
+>[!NOTE]
+>새로 추가된 프롬프트는 처리가 완료될 때까지 [브랜드 가시성 보기](/help/dashboards/brand-visibility-overview.md)에 표시되지 않습니다.
+
+>[!NOTE]
+>입력한 도메인은 조직에서 모든 사용자가 사용하므로 변경할 수 없습니다.
+
+온보딩 단계 중에 작은 카테고리, 주제 및 프롬프트 세트가 생성됩니다. 해당 프롬프트에 대한 브랜드 존재감 분석은 사이트가 온보딩된 직후에 사용할 수 있습니다.
+
+Edge에서 최적화를 배포하는 기능도 사용할 수 있습니다. [Edge에서 최적화 - 자주 묻는 질문](/help/dashboards/optimize-at-edge/overview.md#frequently-asked-questions)에서 자세히 알아보세요.
+
+또한 트래픽 분석을 위해 [CDN 로그 전달](#step-4)을 구성하십시오. Adobe Brand Visibility은 기회를 식별하고 AI 가시성을 향상시키는 처방적 권장 사항을 제공하기 위해 에이전시와 참조 트래픽의 브랜드 존재감 데이터와 통찰력이 필요합니다.
+
+### AEM Cloud 고객 외
+
+조직에서 비즈니스 계약을 완료하면 조직에서 선택한 도메인으로 Adobe Brand Visibility에 온보딩됩니다. 온보딩이 완료되면 [https://abv.adobe.com](https://abv.adobe.com)에 로그인하십시오.
+
+## 2단계: 카테고리, 주제 및 프롬프트 사용자 정의 {#step-2-customize-categories-topics-and-prompts}
+
+사이트가 온보딩되면 온보딩 단계에서 자동으로 생성된 작은 프롬프트 세트를 기반으로 브랜드 존재감 분석을 볼 수 있습니다. 앞으로 브랜드의 카테고리, 주제 및 프롬프트를 사용자 정의할 수 있습니다.
+
+### 브랜드 중심 환경 카테고리, 주제 및 프롬프트
+
+다음과 같이 카테고리, 주제 및 프롬프트를 추가할 수 있습니다.
+
+* **범주** - **브랜드 관리**(으)로 이동하여 **범주**&#x200B;을 클릭합니다. 카테고리는 전역 수준에서 정의되며 브랜드 관리 하의 모든 브랜드에 적용됩니다.
+
+  ![탐색에 카테고리가 포함된 브랜드 관리](/help/assets/brand-centric-experience/llmo-app-shell.png)
+
+* **주제 및 프롬프트** - **프롬프트 관리**(으)로 이동하여 특정 브랜드에 대한 프롬프트를 포함하여 주제 및 프롬프트를 만듭니다.
+
+>[!NOTE]
+>LLM에게 묻는 정확한 프롬프트는 LLM에 의해 공개되지 않기 때문에 공개적으로 사용할 수 없습니다.
+
+>[!NOTE]
+>
+> 카테고리, 토픽, 프롬프트를 설정하는 방법에 대한 자세한 내용은 [카테고리, 토픽, 프롬프트 구성에 대한 모범 사례](/help/overview/best-practices-topics-prompts.md) 페이지를 참조하십시오.
+
+## 3단계: 브랜드 존재감 인사이트
+
+도메인이 온보딩된 후 온보딩 중에 자동으로 생성된 프롬프트를 바탕으로 브랜드 존재감 보기에서 초기 인사이트를 확인할 수 있습니다. 범주, 주제 및 프롬프트를 사용자 정의하면 Adobe Brand Visibility에서 사용자가 제공한 프롬프트에 대해 브랜드 존재감 분석을 자동으로 트리거하고 24시간 후에 결과를 사용할 수 있습니다.
+
+**브랜드 존재감**&#x200B;으로 이동한 후 브랜드 드롭다운 메뉴를 사용하여 브랜드 존재감을 확인할 브랜드를 선택합니다. 이 환경에서는 브랜드 가시성을 **모든 브랜드** 수준에서 확인할 수도 있습니다.
+
+## 4단계: CDN 로그 전달에 대한 정보 제공 {#step-4}
+
+에이전트 트래픽 및 참조 트래픽 통찰력을 잠금 해제하려면 Adobe Brand Visibility에서 액세스 로그를 읽을 수 있도록 CDN 로그 전달을 등록합니다.
+
+### CDN 로그 전달
+
+다음과 같이 **브랜드 관리** 에서 CDN 로그 전달 정보를 추가할 수 있습니다.  **브랜드 관리**&#x200B;를 열고 **CDN** 레이블을 클릭합니다.
+
+![브랜드 관리 — CDN 로그 전달](/help/assets/brand-centric-experience/brands-management-cdn.png)
+
+>[!NOTE]
+>고객 관리 CDN(BYOCDN) 사용 시 로그 전달에 대한 자세한 내용은 [BYOCDN 로그 전달 개요](/help/overview/log-forwarding/log-forwarding-overview.md)를 참조하십시오
+
+
+## 5단계: 대시보드 탐색 및 조치
+
+CDN 로그 전달을 위한 정보를 제공하면 왼쪽에 있는 탐색 섹션에서 원하는 대시보드에 액세스할 수 있습니다.
+
+* [브랜드 가시성 보기](/help/dashboards/brand-visibility-overview.md)를 보고 가시성 점수를 보고 다른 브랜드에 대한 성과를 추적하세요.
+* CDN 로그 전달이 구성된 경우 [에이전틱](/help/dashboards/agentic-traffic.md) 및 [참조 트래픽](/help/dashboards/referral-traffic.md) 대시보드를 탐색합니다.
+* [기회](/help/dashboards/opportunities-overview.md)를 사용하여 콘텐츠 및 기술 개선 사항을 파악합니다.
+* 데이터를 내보내고 팀과 공동 작업하거나 동료가 제품을 사용하도록 초대합니다.
+
+마지막으로 Adobe Brand Visibility의 기능을 완전히 이해하려면 사용 가능한 모든 [대시보드](/help/dashboards/dashboards-overview.md)를 살펴봐야 합니다.
+
