@@ -4,31 +4,20 @@ description: Adobe Brand Visibility이 AI 에이전트에 대한 명확한 탐�
 feature: Opportunities
 autotag-review: '2026-07-15T16:47:42.882Z'
 TQID: 'https://experienceleague.adobe.com/x-7FiZKCLMmEfm1x2lQNtfOd4su1MyGLrcAtLnjpaqw'
-product_v2:
-  - id: d830747e-f8f3-4fce-8eff-d53b333b1639
-feature_v2:
-  - id: e1b649f0-0a61-46e4-9082-64d5cb2576c6
-  - id: ef4e63f5-cb4d-462d-bf9a-1f617edf2a3a
-subfeature_v2:
-  - id: bbfc1b77-44c5-4fe8-b65f-ec160fe0d021
-role_v2:
-  - id: b69b2659-1057-424e-8fc5-ed9e016dc554
-topic_v2:
-  - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
-  - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
-source-git-commit: cd6e1b8e3b3c77933ec79da49fb81f459ad528f1
+product_v2: id: d830747e-f8f3-4fce-8eff-d53b333b1639
+feature_v2: id: e1b649f0-0a61-46e4-9082-64d5cb2576c6id: ef4e63f5-cb4d-462d-bf9a-1f617edf2a3a
+subfeature_v2: id: bbfc1b77-44c5-4fe8-b65f-ec160fe0d021
+role_v2: id: b69b2659-1057-424e-8fc5-ed9e016dc554
+topic_v2: id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1id: e1e0219c-f879-479f-8427-888ed2a6e9c2
+source-git-commit: 9b80e909c713f8103988743ed3e0bb2181e44d6b
 workflow-type: tm+mt
-source-wordcount: 659
-ht-degree: 88%
+source-wordcount: 626
+ht-degree: 87%
 
 ---
 
 
 # 목차 추가
-
->[!NOTE]
->
-> **얼리 액세스** - 이 기능은 얼리 액세스에서 사용할 수 있습니다. 기능이 향상되면 가용성, 적격성 및 워크플로의 일부가 변경될 수 있습니다. 액세스에 대한 질문이 있는 경우 Adobe 계정 팀에 문의하십시오.
 
 목차 추가 기회는 명확한 **목차** 및 구조 안내서가 없는 트래픽이 많은 페이지를 식별하므로 AI 에이전트가 페이지를 구문 분석하고 사용자 쿼리를 올바른 섹션에 매핑하기 어렵습니다. 페이지의 기본 섹션을 반영하는 **앵커 연결 머리글**&#x200B;이 있는 구조화된 목차를 소개합니다. 이 구조는 에이전트가 관련 구문을 더 신뢰성 있게 추출, 매핑 및 인용하는 것을 돕습니다.
 
