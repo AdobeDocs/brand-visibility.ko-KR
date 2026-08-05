@@ -4,24 +4,15 @@ description: 브랜드와 도메인을 온보딩하고 평가판을 활성화하
 feature: Quickstart, Onboarding
 autotag-review: '2026-07-15T18:07:16.514Z'
 TQID: 'https://experienceleague.adobe.com/Hp5j1st4fkfiBVKTTL-eHQX6Ovmw61-2hX2g1T8Ui8Y'
-product_v2:
-  - id: d830747e-f8f3-4fce-8eff-d53b333b1639
-feature_v2:
-  - id: a080bb92-ba2a-4e53-ba60-f5184d1a9e9a
-  - id: d1956731-2adb-4bb7-8301-2b239254ac72
-subfeature_v2:
-  - id: d23587d6-14d6-4e3f-9ee1-cc18623832e1
-role_v2:
-  - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
-  - id: b69b2659-1057-424e-8fc5-ed9e016dc554
-topic_v2:
-  - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
-  - id: d00e9f03-e50b-4162-b143-0c0817c937c2
-  - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
-source-git-commit: ecc41f157b55964e9983288085c17098b17507e4
+product_v2: id: d830747e-f8f3-4fce-8eff-d53b333b1639
+feature_v2: id: a080bb92-ba2a-4e53-ba60-f5184d1a9e9aid: d1956731-2adb-4bb7-8301-2b239254ac72
+subfeature_v2: id: d23587d6-14d6-4e3f-9ee1-cc18623832e1
+role_v2: id: c66ffd68-0f65-42bb-aa23-b4020f12e0bdid: b69b2659-1057-424e-8fc5-ed9e016dc554
+topic_v2: id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1id: d00e9f03-e50b-4162-b143-0c0817c937c2id: e1e0219c-f879-479f-8427-888ed2a6e9c2
+source-git-commit: 21ddb260da7eaf4374a3a8b39e0cf591e573e5dd
 workflow-type: tm+mt
 source-wordcount: 1234
-ht-degree: 62%
+ht-degree: 59%
 
 ---
 
@@ -87,7 +78,7 @@ Adobe Analytics 및 Adobe Customer Journey Analytics 고객의 경우 Experience
 >[!NOTE]
 >
 > * **무료 체험판:** AEM Cloud 및 Adobe Analytics/Customer Journey Analytics 고객은 Adobe Brand Visibility 무료 체험판을 사용할 수 있습니다.
-> * **2026년 4월 1일 또는 그 이후에 체험판을 활성화하는 고객**&#x200B;은 최대 100개의 프롬프트 및 1개의 도메인을 사용할 수 있으며, 단일 기회 유형에 대해 최대 10개의 URL에 최적화를 배포할 수 있습니다.
+> * **2026년 4월 1일 또는 그 이후에 평가판을 활성화하는 고객**&#x200B;은(는) 최대 100개의 프롬프트와 하나의 도메인을 사용할 수 있으며, 단일 영업 기회 유형에 대해 최대 50개의 URL에 최적화를 배포할 수 있습니다.
 > * **2026년 4월 1일 이전에 체험판을 활성화한 고객**&#x200B;은 기존 약관에 따라 최대 200개의 프롬프트에 계속 액세스할 수 있습니다.
 >
 >포함된 한도를 초과하여 사용하려면 별도의 라이선스 계약이 필요합니다. 액세스는 “있는 그대로” 및 “사용 가능한 대로” 제공되며, 언제든지 수정, 제한 또는 제거될 수 있습니다. 자세한 내용은 계정 담당자에게 문의하십시오.
