@@ -20,9 +20,9 @@ topic_v2:
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
   - id: fc314d1d-7cb9-4a38-8dbd-8f9b6478f40d
-source-git-commit: 55d7496358dc4a51cd65480ba22b893fdfd99635
+source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
 workflow-type: tm+mt
-source-wordcount: 3954
+source-wordcount: 3966
 ht-degree: 91%
 
 ---
@@ -235,7 +235,7 @@ Google Search Console 계정을 LLM Optimizer와 통합한 후 Search Console에
 1. Google Search Console 탭에서 Search Console에서 가져온 토픽 및 프롬프트 목록을 검토합니다.
    ![프롬프트 목록](/help/dashboards/assets/prompts-list.png)
 1. 원하는 토픽/프롬프트 카테고리를 클릭하여 목록을 확장합니다.
-1. 목록에서 프롬프트를 추가하려면  **추가** 버튼을 사용하십시오.  **모두 추가**&#x200B;를 사용하여 프롬프트와 카테고리를 일괄 추가할 수도 있습니다.
+1. **추가** 버튼을 사용하여 목록에 있는 프롬프트를 추가합니다. **모두 추가**&#x200B;를 사용하여 프롬프트 및 카테고리를 일괄 추가할 수도 있습니다.
    ![프롬프트 추가](/help/dashboards/assets/add-prompts.png)
 1. 선택 사항이 만족스러우면 알림 메시지에서 **저장**&#x200B;을 클릭합니다.
 

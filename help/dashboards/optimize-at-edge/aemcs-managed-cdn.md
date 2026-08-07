@@ -21,10 +21,10 @@ topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
-source-git-commit: c23d1a55ec58a9285d12d39d362610c2a13e72d3
+source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
 workflow-type: tm+mt
-source-wordcount: 822
-ht-degree: 83%
+source-wordcount: 843
+ht-degree: 84%
 
 ---
 
@@ -37,9 +37,9 @@ ht-degree: 83%
 
 이 기능에 액세스하려면:
 
-- 유료 고객은 **Adobe LLM Optimizer 사용자** IMS 제품 프로필에 대한 액세스 권한이 있어야 합니다. 액세스 권한을 요청하려면 조직 관리자에게 문의하십시오.
+- 유료 고객은 **Adobe LLM Optimizer 사용자** IMS 제품 프로필에 액세스할 수 있어야 합니다. 액세스 권한을 요청하려면 조직의 관리자에게 문의하십시오.
   ![제품 프로필에 사용자 추가](/help/assets/optimize-at-edge/cs-fastly-user-product-profiles.png)
-- 체험판 사용 고객은 **LLMO 관리자** IMS 그룹에 속해야 합니다. 그룹이 없는 경우에는 조직의 관리자가 그룹을 생성하고 고객을 추가할 수 있습니다.
+- 체험판 고객은 **LLMO 관리자** IMS 그룹의 속해 있어야 합니다. 그룹이 존재하지 않는 경우 조직의 관리자가 그룹을 만들고 사용자를 추가할 수 있습니다.
   ![LLMO 관리자 IMS 그룹 만들기](/help/assets/optimize-at-edge/cs-fastly-create-ims-group.png)
 
 >[!NOTE]
