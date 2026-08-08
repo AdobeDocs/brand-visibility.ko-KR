@@ -20,7 +20,7 @@ topic_v2:
   - id: cc72dcf1-72e1-48cc-b434-e7c27d62d67c
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
-source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
+source-git-commit: 1037f57d6d326d1ea64274af6817e13f8b6994a2
 workflow-type: tm+mt
 source-wordcount: 1725
 ht-degree: 87%
@@ -179,7 +179,7 @@ LLM의 가시성은 브랜드가 AI 생성 응답에 얼마나 자주, 얼마나
    * 브랜드가 표시되는 프롬프트와 표시되지 않는 프롬프트를 분석합니다.
    * 경쟁 업체를 포함한 다른 브랜드와 가시성을 비교합니다([고객 구성 대시보드](/help/dashboards/customer-configuration.md)의 **다른 브랜드 추적**&#x200B;에서).
    * Reddit, Quora, Wikipedia와 같은 사용자 생성 플랫폼에서 가시성을 검토합니다. 플랫폼별 세그먼트(ChatGPT, Google AI 모드 등)
-   * 에이전틱 트래픽을 모니터링하여 LLM이 방문하는 페이지를 파악합니다. 에이전틱 트래픽은 종종 홈 페이지로 이동하지 **않지만** 계층 구조상 낮은 다른 페이지로 이동합니다. [에이전틱 트래픽](/help/assets/overview/agentic-traffic-card.png) 대시보드를 참조하십시오.
+   * 에이전틱 트래픽을 모니터링하여 LLM이 방문하는 페이지를 파악합니다. 에이전틱 트래픽은 종종 홈 페이지로 이동하지 **않지만** 계층 구조상 낮은 다른 페이지로 이동합니다. [에이전틱 트래픽](/help/assets/overview/agentic-traffic-card0.png) 대시보드를 참조하십시오.
 1. 시간에 따른 변경 사항을 모니터링합니다.
    * 시간 필터를 사용하여 주간 및 월간 교대 근무를 추적합니다.
    * 가시성 점수가 급등하거나 하락하지 않도록 주의하십시오.
