@@ -16,10 +16,10 @@ topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
-source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
+source-git-commit: 3877e274f257e284b62a9623202f0d5b3d5cf059
 workflow-type: tm+mt
-source-wordcount: 711
-ht-degree: 96%
+source-wordcount: 741
+ht-degree: 92%
 
 ---
 
@@ -34,6 +34,11 @@ ht-degree: 96%
 
 >[!NOTE]
 >기본적으로 이 대시보드는 **CDN 로그**&#x200B;에서 트래픽 인사이트를 빌드합니다. 조직에서 유료 오퍼를 사용하는 경우 **Adobe Analytics** 또는 **Google Analytics 4**(GA4)를 연결하여 AI 기반 검색 및 사이트 참여를 측정하는 데이터를 추가할 수 있습니다. 이 데이터는 **비즈니스 영향** 탭에서 사용할 수 있습니다. Adobe Analytics 또는 GA4에 통합되지 않으면 탭이 채워지지 않습니다. 자세한 내용은 [Adobe Analytics 통합](/help/dashboards/adobe-analytics-integration.md) 또는 [Google Analytics 통합](/help/dashboards/google-analytics-integration.md)을 참조하십시오.
+
+<!-- -->
+
+>[!NOTE]
+>조직에 대해 Customer Journey Analytics이 활성화되면 **CJA**(CJA)에 연결하여 **비즈니스 영향** 탭을 채울 수도 있습니다. 자세한 내용은 [Customer Journey Analytics 통합](/help/dashboards/customer-journey-analytics-integration.md)을 참조하십시오.
 
 <!-- ![Referral Page](/help/dashboards/assets/referral-traffic.png)-->
 

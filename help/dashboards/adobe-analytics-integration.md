@@ -17,10 +17,10 @@ topic_v2:
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
-source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
+source-git-commit: 080ca6ca28d213a151ce524f7fb4056ea0e57c9e
 workflow-type: tm+mt
-source-wordcount: 958
-ht-degree: 68%
+source-wordcount: 1175
+ht-degree: 46%
 
 ---
 
@@ -47,6 +47,15 @@ Adobe Brand Visibility은 분석 데이터를 AI 가시성 인사이트와 연�
 
 연결 흐름은 [참조 트래픽](/help/dashboards/referral-traffic.md) 대시보드에서 다음과 같이 시작됩니다.
 
+### 시작하기 전 {#before-you-start}
+
+* Adobe Analytics 통합에는 유료 Adobe Brand Visibility 오퍼가 필요합니다.
+* 구성하려는 사이트와 동일한 IMS 조직의 Adobe Analytics에 액세스할 수 있는 Adobe 계정으로 로그인합니다.
+* Adobe Analytics 제품 액세스 권한에 연결할 보고서 세트가 포함되어야 합니다.
+* Adobe Brand Visibility에서 구성을 관리할 권한이 있어야 합니다.
+
+Adobe Developer Console 프로젝트를 만들거나 기술 계정, 클라이언트 ID 또는 클라이언트 암호를 제공할 필요가 없습니다. Adobe Brand Visibility은 기존 Adobe 로그인을 사용하여 이미 액세스 권한이 있는 Adobe Analytics 회사 및 보고서 세트를 검색합니다.
+
 1. [참조 트래픽](/help/dashboards/referral-traffic.md) 대시보드를 엽니다. 기본 보기는 **트래픽 인사이트**&#x200B;입니다.
 
 1. **비즈니스 영향** 탭을 선택합니다. 연결된 분석 공급자가 없으면 **Analytics에 연결** 옵션과 함께 **비즈니스 영향을 보려면 연결** 배너가 표시됩니다.
@@ -57,22 +66,33 @@ Adobe Brand Visibility은 분석 데이터를 AI 가시성 인사이트와 연�
 
    ![Adobe Analytics, Google Analytics 4 및 Customer Journey Analytics을 사용하는 브랜드 관리에서 Analytics 공급자 선택기](/help/dashboards/assets/brands-management-analytics-provider-picker.png)
 
-1. **자격 증명**&#x200B;에서 **클라이언트 ID** 및 **클라이언트 암호**&#x200B;를 입력한 다음 **확인 및 계속**&#x200B;을 선택합니다. 다음 사항을 참고하십시오.
+1. **Adobe Analytics과 연결**&#x200B;을 선택합니다. 메시지가 표시되면 사이트의 IMS 조직 및 Adobe Analytics 보고서 세트에 액세스할 수 있는 Adobe 계정으로 로그인합니다.
 
-   * **확인 및 계속**&#x200B;은 두 필드를 모두 채워야만 사용할 수 있습니다.
-   * 확인이 완료되면 보고서 세트가 로드됩니다.
-   * 필요한 보고서 세트에 액세스할 수 있는 [기술 계정](https://developer.adobe.com/developer-console/docs/guides/authentication/ServerToServerAuthentication/)의 **클라이언트 ID** 및 **클라이언트 암호**&#x200B;를 사용하십시오.
+   ![Adobe Analytics으로 연결 단추를 사용하여 Adobe Analytics 연결 단계](/help/dashboards/assets/brands-management-analytics-connect.png)
 
-1. **구성**&#x200B;에서 **보고서 세트**&#x200B;를 선택합니다.
+1. 계정을 통해 둘 이상의 Adobe Analytics 회사를 사용할 수 있는 경우 필요한 보고서 세트를 소유한 회사를 선택한 다음 **계속**&#x200B;을 선택합니다. 적격한 회사가 한 개만 있을 경우, Adobe Brand Visibility은 이 단계를 건너뜁니다.
 
-   보고서 세트를 선택하면 Adobe Brand Visibility은 해당 세트에 사용할 수 있는 **페이지 URL Dimension** 옵션을 로드합니다.
+   ![사용 가능한 회사를 표시하는 Adobe Analytics 회사 선택기](/help/dashboards/assets/brands-management-analytics-choose-company.png)
 
-1. **페이지 URL 차원**(세트별 차원 목록)을 선택한 다음 **저장 및 활성화**&#x200B;를 선택합니다.
+1. 제안된 **보고서 세트** 및 **페이지 URL Dimension**&#x200B;을(를) 검토한 다음 **저장 및 사용**&#x200B;을 선택하십시오. 다음 사항을 참고하십시오.
 
-   * **페이지 URL 차원**&#x200B;은 보고서 세트를 선택하고 차원을 로드할 때까지 비활성화 상태로 유지됩니다.
-   * **저장 및 활성화**&#x200B;는 페이지 URL 차원을 선택한 후에만 사용할 수 있습니다.
+   * Adobe Brand Visibility은 가능한 경우 권장 값을 미리 선택합니다. 두 선택 사항 중 하나를 변경할 수 있습니다.
+   * 표준 **Page** 차원을 기본값으로 사용할 수 있습니다.
+   * 다른 보고서 세트를 선택하는 경우 Adobe Brand Visibility은 해당 보고서 세트의 사용 가능한 페이지 차원 옵션을 로드합니다.
+
+   ![저장 및 활성화로 보고서 세트 및 페이지 URL 차원 검토 화면](/help/dashboards/assets/brands-management-analytics-review-settings.png)
 
 1. 저장한 후 구성에 **연결됨** 상태가 표시됩니다. **참조 트래픽 대시보드로 이동**&#x200B;을 통해 참조 트래픽 대시보드로 돌아갈 수 있습니다. **비즈니스 영향** 탭의 **참조 트래픽**&#x200B;에서 상태는 **Adobe Analytics에 연결됨**&#x200B;으로 표시됩니다.
+
+   ![연결된 상태, 보고서 세트 및 페이지 URL 차원을 표시하는 Adobe Analytics 구성](/help/dashboards/assets/brands-management-analytics-connected.png)
+
+### 회사 또는 보고서 세트가 누락된 경우 {#troubleshooting}
+
+연결 흐름은 로그인한 사용자의 기존 Adobe Analytics 액세스를 반영합니다. 추가 액세스 권한은 부여하지 않습니다.
+
+* 올바른 Adobe 계정 및 IMS 조직을 사용하여 로그인했는지 확인합니다.
+* Adobe Analytics 제품 관리자 또는 시스템 관리자에게 제품 할당, 제품 프로필 권한 및 보고서 세트 액세스를 확인하도록 요청하십시오.
+* 액세스가 변경된 후 로그아웃했다가 필요한 경우 다시 로그인한 다음 **Adobe Analytics과 연결**&#x200B;을 다시 선택합니다.
 
 ### 연결 후 {#after-connect}
 
