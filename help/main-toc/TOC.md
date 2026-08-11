@@ -3,10 +3,10 @@ user-guide-title: Adobe 브랜드 가시성
 breadcrumb-title: Adobe 브랜드 가시성
 user-guide-description: Adobe Brand Visibility으로 브랜드를 향상시키십시오. 언급을 추적하고, 인사이트를 발견하며, AI 기반 검색을 주도하십시오. 가시성을 제어하고, 지금 최적화를 시작하십시오!
 nudge: purple
-source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
+source-git-commit: 3877e274f257e284b62a9623202f0d5b3d5cf059
 workflow-type: tm+mt
-source-wordcount: '211'
-ht-degree: 82%
+source-wordcount: '215'
+ht-degree: 80%
 
 ---
 
@@ -75,6 +75,7 @@ ht-degree: 82%
   + [액세스 제어](/help/dashboards/access-control.md)
   + [Adobe Analytics 통합](/help/dashboards/adobe-analytics-integration.md)
   + [Google Analytics 통합](/help/dashboards/google-analytics-integration.md)
+  + [Customer Journey Analytics 통합](/help/dashboards/customer-journey-analytics-integration.md)
   + [Semrush 제안](/help/dashboards/semrush-suggestions.md)
   + [인용 시도 횟수](/help/dashboards/citation-attempt.md)
   + [생성된 페르소나](/help/dashboards/synthetic-personas.md)
