@@ -2,9 +2,9 @@
 title: Customer Journey Analytics 통합
 description: Customer Journey Analytics(CJA)와 Adobe Brand Visibility을 연결하여 참조 트래픽 대시보드에서 AI 기반 검색, 사이트 참여 및 비즈니스 결과를 측정하는 방법에 대해 알아봅니다.
 feature: Referral Traffic
-source-git-commit: 5ea9619702cb802a84c74e990990fa03b545e9d9
+source-git-commit: 5fbf99d1003739eb239cd7ad725c858ba5d7c853
 workflow-type: tm+mt
-source-wordcount: '1525'
+source-wordcount: '1534'
 ht-degree: 9%
 
 ---
@@ -53,6 +53,8 @@ CJA 액세스는 Adobe Brand Visibility 액세스와 별개입니다. 로그인�
    ![Adobe Analytics, Google Analytics 4 및 Customer Journey Analytics을 사용하는 브랜드 관리에서 Analytics 공급자 선택기](/help/dashboards/assets/brands-management-analytics-provider-picker.png)
 
 1. 메시지가 표시되면 **로그인**&#x200B;을 선택하고 사이트의 IMS 조직에서 CJA 액세스 권한이 있는 Adobe ID으로 인증한 다음 **연결**&#x200B;을 선택합니다. Adobe Brand Visibility은 기존 Adobe 액세스를 통해 사용할 수 있는 CJA 데이터 보기를 검색하고 해당 정보를 사용할 수 있을 때 CJA 연결별로 그룹화합니다.
+
+   ![연결 단추가 있는 Customer Journey Analytics 연결 단계](/help/dashboards/assets/brands-management-cja-connect.png)
 
 1. 제안된 **데이터 보기**&#x200B;를 검토하십시오. Adobe Brand Visibility은 가능한 경우 권장 데이터 보기를 미리 선택합니다. 다른 데이터 보기를 선택할 수 있습니다.
 
