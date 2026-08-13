@@ -1,5 +1,5 @@
 ---
-source-git-commit: c3a7d248d37a6ce4b2c7e4c5ae99dac8f557884e
+source-git-commit: 66f8e4ab4959905042692ca9a89a2e223e52f6b8
 workflow-type: tm+mt
 source-wordcount: '521'
 ht-degree: 0%
@@ -62,3 +62,4 @@ Adobe Experience Cloud 솔루션에 대한 제품 팀의 테크니컬 라이터,
 
 * **작성자에게 보낸 변경 내용**: 보류 중인 끌어오기 요청에 대한 알림을 작성자가 받았습니다.
 * **병합 준비 완료**: 끌어오기 요청 검토 팀에서 검토할 준비가 되었습니다.
+
