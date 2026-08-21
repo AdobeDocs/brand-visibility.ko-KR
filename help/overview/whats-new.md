@@ -5,18 +5,14 @@ feature: Onboarding
 jira: KT-22200
 autotag-review: '2026-07-30T20:08:00.803Z'
 TQID: 'https://experienceleague.adobe.com/6U9z42S6oCyMI3Jg8rgUGmpbTxgaOw10jAe7HyaC9l8'
-product_v2:
-  - id: d830747e-f8f3-4fce-8eff-d53b333b1639
+product_v2: id: d830747e-f8f3-4fce-8eff-d53b333b1639
 usetq: true
-feature_v2:
-  - id: a080bb92-ba2a-4e53-ba60-f5184d1a9e9a
-role_v2:
-  - id: b69b2659-1057-424e-8fc5-ed9e016dc554
-  - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
-source-git-commit: 6fc2735b94b4240b5e797fb5b154a55d7b1b2a67
+feature_v2: id: a080bb92-ba2a-4e53-ba60-f5184d1a9e9a
+role_v2: id: b69b2659-1057-424e-8fc5-ed9e016dc554id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
+source-git-commit: 996d3f49558b5955667946722be051805039634f
 workflow-type: tm+mt
-source-wordcount: 553
-ht-degree: 0%
+source-wordcount: 459
+ht-degree: 1%
 
 ---
 
@@ -25,7 +21,7 @@ ht-degree: 0%
 
 이제 단일 워크플로우에서 LLM Optimizer의 최적화 기능을 Adobe Brand Visibility의 시장 인텔리전스와 결합하면서 Adobe이 Semrush으로 어떻게 진화했는지 알아보십시오. 고객은 이제 AI 가시성 차이가 있는 위치를 이해하는 것에서부터 브랜드 가시성을 개선하는 기회 우선 순위 지정 및 최적화 배포에 이르기까지 원활하게 이동할 수 있습니다.
 
->[!VIDEO](https://video.tv.adobe.com/v/3496520/?captions=kor&learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/3496515/?learn=on){transcript=true}
 
 ## 자주 묻는 질문
 
@@ -55,9 +51,11 @@ LLM Optimizer에서 Adobe Brand Visibility으로 이동하는 것과 관련하�
 
 예, 다를 수 있습니다. 이제 언급 점유율은 검색 수요와 순위 위치로 가중된 가시성을 반영합니다. 이는 단순한 언급 점유율보다 더 트래픽 지향적인 조치입니다.
 
-### 언급 횟수나 인용 횟수가 달라 보이나요?
+<!--
+### Do my mentions or citation counts look different?
 
-예, 그리고 아마 더 높을 것입니다. 향상된 경험은 두 개의 새로운 지표(언급 및 인용)를 도입했습니다. 이 지표는 나타나는지 여부뿐만 아니라 AI가 생성한 응답 내에서 브랜드나 웹 사이트의 모든 발생을 계산합니다. 기존 브랜드 언급 및 인용 지표의 이름이 언급이 있는 응답 및 인용이 있는 응답으로 변경되었으며, 각 응답은 한 번씩 계산되므로 이전과 동일한 방법을 계속 사용합니다. 이전 데이터와 가장 가까운 비교를 위해 이름이 변경된 지표를 사용하고 직접적인 비교보다는 전반적인 트렌드에 중점을 둡니다.
+No. Your existing Brand Mentions metric is now called Mentions, and your existing Citations metric keeps its name. Both continue to use the same methodology as before - each response is counted once if your brand is mentioned or your website is cited.
+-->
 
 ### 기존 기회에 변경 사항이 있습니까?
 
