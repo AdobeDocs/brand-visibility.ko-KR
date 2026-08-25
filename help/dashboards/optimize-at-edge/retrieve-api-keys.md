@@ -4,20 +4,12 @@ description: 프로덕션 및 스테이징 Edge을 검색하는 방법 Adobe Bra
 feature: Opportunities
 autotag-review: '2026-07-15T18:05:12.505Z'
 TQID: 'https://experienceleague.adobe.com/X3vIzxrlaqJ5Mx3K8rOpX2QqgGyxT6p8qfdLzTWC1gQ'
-product_v2:
-  - id: d830747e-f8f3-4fce-8eff-d53b333b1639
-feature_v2:
-  - id: d1956731-2adb-4bb7-8301-2b239254ac72
-  - id: e1b649f0-0a61-46e4-9082-64d5cb2576c6
-subfeature_v2:
-  - id: d23587d6-14d6-4e3f-9ee1-cc18623832e1
-role_v2:
-  - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
-topic_v2:
-  - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
-  - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
-  - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
-source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
+product_v2: id: d830747e-f8f3-4fce-8eff-d53b333b1639
+feature_v2: id: d1956731-2adb-4bb7-8301-2b239254ac72id: e1b649f0-0a61-46e4-9082-64d5cb2576c6
+subfeature_v2: id: d23587d6-14d6-4e3f-9ee1-cc18623832e1
+role_v2: id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
+topic_v2: id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
+source-git-commit: dd83de79991549ea4a5be48c1804b64b0e76140e
 workflow-type: tm+mt
 source-wordcount: 334
 ht-degree: 85%
@@ -50,7 +42,7 @@ CDN을 구성하기 전에 Adobe Brand Visibility UI에서 Edge Optimize API 키
    >[!NOTE]
    >대화 상자에 설정이 완료되지 않았음이 표시될 수 있습니다. 라우팅을 확인할 때까지 발생합니다. IT 또는 CDN 팀이 구성을 완료할 수 있도록 API 키를 복사할 수 있습니다.
 
-위 단계에 대한 도움이 필요한 경우 Adobe 계정 팀 또는 `llmo-at-edge@adobe.com`에 문의하십시오.
+위 단계에 대한 도움이 필요한 경우 Adobe 계정 팀 또는 `abv-at-edge@adobe.com`에 문의하십시오.
 
 ## 스테이징 API 키(선택 사항)
 
@@ -72,7 +64,7 @@ CDN을 구성하기 전에 Adobe Brand Visibility UI에서 Edge Optimize API 키
 
 스테이징 API 키를 사용하여 스테이징 환경에 동일한 라우팅 규칙을 배포합니다.
 
-도움이 필요하면 `llmo-at-edge@adobe.com`에 문의하십시오.
+도움이 필요하면 `abv-at-edge@adobe.com`에 문의하십시오.
 
 ## 다음 단계
 

@@ -4,27 +4,12 @@ description: 작성 변경 작업 없이 CDN 에지에서 Adobe Brand Visibility
 feature: Opportunities
 autotag-review: '2026-07-15T18:10:00.249Z'
 TQID: 'https://experienceleague.adobe.com/nRq5punuSnNb4XXIJzkO1NGF66tsyN1rdt-O9dd8tmU'
-product_v2:
-  - id: d830747e-f8f3-4fce-8eff-d53b333b1639
-feature_v2:
-  - id: d1956731-2adb-4bb7-8301-2b239254ac72
-  - id: e1b649f0-0a61-46e4-9082-64d5cb2576c6
-  - id: ef4e63f5-cb4d-462d-bf9a-1f617edf2a3a
-subfeature_v2:
-  - id: bbfc1b77-44c5-4fe8-b65f-ec160fe0d021
-  - id: a6256a78-8814-462c-9627-86699b39cee1
-  - id: e0ec491f-fe51-42b6-801c-1c0dfcc0e64f
-  - id: fe92ae96-fc87-4fea-96a0-adc06310d4f4
-role_v2:
-  - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
-  - id: f8a45b24-4be7-4f1b-909b-60d06b483a20
-  - id: b69b2659-1057-424e-8fc5-ed9e016dc554
-topic_v2:
-  - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
-  - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
-  - id: e9001ce2-5245-4a8e-8601-dd958009072f
-  - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
-source-git-commit: 90799fe9dc000b598a3949822cb4fe7581950bfc
+product_v2: id: d830747e-f8f3-4fce-8eff-d53b333b1639
+feature_v2: id: d1956731-2adb-4bb7-8301-2b239254ac72id: e1b649f0-0a61-46e4-9082-64d5cb2576c6id: ef4e63f5-cb4d-462d-bf9a-1f617edf2a3a
+subfeature_v2: id: bbfc1b77-44c5-4fe8-b65f-ec160fe0d021id: a6256a78-8814-462c-9627-86699b39cee1id: e0ec491f-fe51-42b6-801c-1c0dfcc0e64fid: fe92ae96-fc87-4fea-96a0-adc06310d4f4
+role_v2: id: c66ffd68-0f65-42bb-aa23-b4020f12e0bdid: f8a45b24-4be7-4f1b-909b-60d06b483a20id: b69b2659-1057-424e-8fc5-ed9e016dc554
+topic_v2: id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1id: e1e0219c-f879-479f-8427-888ed2a6e9c2id: e9001ce2-5245-4a8e-8601-dd958009072fid: eddd9b14-83bd-4ff4-9072-54a4a484abb7
+source-git-commit: 40b366826935c6b760a6006f5bfce3775664e204
 workflow-type: tm+mt
 source-wordcount: 3288
 ht-degree: 86%
@@ -70,7 +55,7 @@ Adobe Brand Visibility 계정에서 온보딩 프로세스를 시작합니다.
 1. AEM Cloud Service 관리 Fastly 고객의 경우, 라우팅 설정은 셀프서비스이며 Adobe Brand Visibility UI에서 직접 완료할 수 있습니다. 다른 CDN 공급자를 사용하는 고객의 경우 IT/CDN 팀이 필요한 설정 및 사전 요구 사항을 완료해야 합니다. 추가 지침은 아래에 제공된 CDN 안내서 예시를 참조하십시오.
 
 >[!NOTE]
->전체 온보딩 흐름을 다루는 아래의 단계별 안내서를 참조하십시오. 안내서를 통해 해결할 수 없는 문제의 경우 `llmo-at-edge@adobe.com`에 문의하십시오.
+>전체 온보딩 흐름을 다루는 아래의 단계별 안내서를 참조하십시오. 안내서를 통해 해결할 수 없는 문제의 경우 `abv-at-edge@adobe.com`에 문의하십시오.
 
 IT/CDN 팀에 대한 요구 사항:
 
@@ -103,7 +88,7 @@ IT/CDN 팀에 대한 요구 사항:
 
 >[!NOTE]
 >
->CDN 공급자가 위에 나열되어 있지 않거나 Adobe Brand Visibility UI에서 도메인 또는 이메일을 찾을 수 없는 경우 `llmo-at-edge@adobe.com`에 연락하여 온보딩 지원을 받으십시오. 설정 구성이 완료되면 Adobe Brand Visibility에서 Edge 기회에 최적화를 위한 제안을 배포할 수 있습니다.
+>CDN 공급자가 위에 나열되어 있지 않거나 Adobe Brand Visibility UI에서 도메인 또는 이메일을 찾을 수 없는 경우 `abv-at-edge@adobe.com`에 연락하여 온보딩 지원을 받으십시오. 설정 구성이 완료되면 Adobe Brand Visibility에서 Edge 기회에 최적화를 위한 제안을 배포할 수 있습니다.
 
 위의 각 CDN 설정 안내서는 에이전틱 트래픽이 올바르게 라우팅되고 있으며 사람 트래픽이 영향을 받지 않는지 확인하기 위한 자세한 검증 단계가 포함되어 있습니다.
 
@@ -181,7 +166,7 @@ IT/CDN 팀에 대한 요구 사항:
 
 각 기회마다 에지에서 최적화를 미리 보고, 편집하고, 배포하고, 라이브를 보고, 롤백할 수 있습니다.
 
->[!VIDEO](https://video.tv.adobe.com/v/3477991/?captions=kor&learn=on&enablevpops)
+>[!VIDEO](https://video.tv.adobe.com/v/3477983/?learn=on&enablevpops)
 
 ### 미리보기
 
@@ -239,7 +224,7 @@ The CDN is where the optimized version of the page is assembled and delivered to
 
 질문. 아직 Optimize at Edge에 온보딩되지 않았으면 어떻게 됩니까?
 
-필요한 설정을 완료하기 전에 **최적화 배포**&#x200B;를 클릭하면 사이트에 아무것도 적용되지 않습니다. 대신 팝업 대화 상자가 나타나 `llmo-at-edge@adobe.com`의 팀에 문의하여 온보딩 지원을 받으라는 메시지가 표시됩니다. 온보딩이 완료될 때까지 감지된 기회와 제안을 계속 탐색할 수 있지만 원클릭 배포 워크플로는 비활성 상태로 유지됩니다.
+필요한 설정을 완료하기 전에 **최적화 배포**&#x200B;를 클릭하면 사이트에 아무것도 적용되지 않습니다. 대신 팝업 대화 상자가 나타나 `abv-at-edge@adobe.com`의 팀에 문의하여 온보딩 지원을 받으라는 메시지가 표시됩니다. 온보딩이 완료될 때까지 감지된 기회와 제안을 계속 탐색할 수 있지만 원클릭 배포 워크플로는 비활성 상태로 유지됩니다.
 
 Q: 콘텐츠가 소스에서 업데이트되면 어떻게 됩니까?
 

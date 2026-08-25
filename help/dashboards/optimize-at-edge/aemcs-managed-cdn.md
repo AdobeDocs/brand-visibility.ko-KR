@@ -4,24 +4,12 @@ description: Adobe Brand Visibility의 Edge에서 최적화를 위해 AEM Cloud 
 feature: Opportunities
 autotag-review: '2026-07-15T16:49:32.275Z'
 TQID: 'https://experienceleague.adobe.com/2-IzfF1iTEzW-gpqPA-t3mffRuhMxaKi1Dp0A62IZ9U'
-product_v2:
-  - id: d830747e-f8f3-4fce-8eff-d53b333b1639
-feature_v2:
-  - id: d1956731-2adb-4bb7-8301-2b239254ac72
-  - id: e0828736-236a-487b-a478-5a635455eadc
-  - id: e1b649f0-0a61-46e4-9082-64d5cb2576c6
-  - id: ef4e63f5-cb4d-462d-bf9a-1f617edf2a3a
-subfeature_v2:
-  - id: d23587d6-14d6-4e3f-9ee1-cc18623832e1
-  - id: e06fae5f-830b-4222-a469-b5e148d36465
-role_v2:
-  - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
-topic_v2:
-  - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
-  - id: c1579802-ddd4-4214-8a91-97b2066abe11
-  - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
-  - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
-source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
+product_v2: id: d830747e-f8f3-4fce-8eff-d53b333b1639
+feature_v2: id: d1956731-2adb-4bb7-8301-2b239254ac72id: e0828736-236a-487b-a478-5a635455eadcid: e1b649f0-0a61-46e4-9082-64d5cb2576c6id: ef4e63f5-cb4d-462d-bf9a-1f617edf2a3a
+subfeature_v2: id: d23587d6-14d6-4e3f-9ee1-cc18623832e1id: e06fae5f-830b-4222-a469-b5e148d36465
+role_v2: id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
+topic_v2: id: aa2f3246-cb95-4b30-8899-fdf7d73550ccid: c1579802-ddd4-4214-8a91-97b2066abe11id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
+source-git-commit: dd83de79991549ea4a5be48c1804b64b0e76140e
 workflow-type: tm+mt
 source-wordcount: 843
 ht-degree: 84%
@@ -71,7 +59,7 @@ ht-degree: 84%
 
    언제든지 라우팅을 비활성화하려면 **CDN 구성** 탭의 **AI 에이전트에 최적화 배포** 섹션으로 돌아가서 **비활성화**&#x200B;를 클릭합니다.
 
-또한 위 단계에 대한 도움이 필요한 경우 Adobe 계정 팀 또는 `llmo-at-edge@adobe.com`에 문의하십시오.
+또한 위 단계에 대한 도움이 필요한 경우 Adobe 계정 팀 또는 `abv-at-edge@adobe.com`에 문의하십시오.
 
 ## 문제 해결
 
@@ -117,7 +105,7 @@ ht-degree: 84%
 
    **권장 사항:** Adobe Brand Visibility에서 로그아웃했다가 다시 로그인한 다음 라우팅을 다시 사용하도록 설정해 보십시오.
 
-문제가 지속되면 Adobe 계정 팀이나 `llmo-at-edge@adobe.com`에 문의하십시오.
+문제가 지속되면 Adobe 계정 팀이나 `abv-at-edge@adobe.com`에 문의하십시오.
 
 ## (선택 사항) 설정 확인
 

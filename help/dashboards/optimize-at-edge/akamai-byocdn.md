@@ -4,24 +4,15 @@ description: Adobe Brand Visibility의 Edge에서 최적화를 위해 Akamai BYO
 feature: Opportunities
 autotag-review: '2026-07-15T17:40:02.356Z'
 TQID: 'https://experienceleague.adobe.com/XlHpXbtxqPl-XQQKWeQc3rbsizCT7U0TF1bQkyv0iM8'
-product_v2:
-  - id: d830747e-f8f3-4fce-8eff-d53b333b1639
-feature_v2:
-  - id: d1956731-2adb-4bb7-8301-2b239254ac72
-  - id: e1b649f0-0a61-46e4-9082-64d5cb2576c6
-  - id: ef4e63f5-cb4d-462d-bf9a-1f617edf2a3a
-  - id: e0828736-236a-487b-a478-5a635455eadc
-subfeature_v2:
-  - id: d23587d6-14d6-4e3f-9ee1-cc18623832e1
-  - id: e06fae5f-830b-4222-a469-b5e148d36465
-role_v2:
-  - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
-topic_v2:
-  - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
-source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
+product_v2: id: d830747e-f8f3-4fce-8eff-d53b333b1639
+feature_v2: id: d1956731-2adb-4bb7-8301-2b239254ac72id: e1b649f0-0a61-46e4-9082-64d5cb2576c6id: ef4e63f5-cb4d-462d-bf9a-1f617edf2a3aid: e0828736-236a-487b-a478-5a635455eadc
+subfeature_v2: id: d23587d6-14d6-4e3f-9ee1-cc18623832e1id: e06fae5f-830b-4222-a469-b5e148d36465
+role_v2: id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
+topic_v2: id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
+source-git-commit: 40b366826935c6b760a6006f5bfce3775664e204
 workflow-type: tm+mt
-source-wordcount: 1170
-ht-degree: 66%
+source-wordcount: 1218
+ht-degree: 65%
 
 ---
 
@@ -78,7 +69,7 @@ Edge에서 최적화용으로 Akamai를 구성하는 방법에는 두 가지가 
 
 >[!NOTE]
 >
->안내식 설정은 적격 계정의 조기 액세스 기능으로 사용할 수 있습니다. 온보딩 지원이 필요하면 Adobe 계정 팀에 문의하거나 [llmo-at-edge@adobe.com](mailto:llmo-at-edge@adobe.com)로 전자 메일을 보내십시오.
+>안내식 설정은 적격 계정의 조기 액세스 기능으로 사용할 수 있습니다. 온보딩 지원이 필요하면 Adobe 계정 팀에 문의하거나 [abv-at-edge@adobe.com](mailto:abv-at-edge@adobe.com)로 전자 메일을 보내십시오.
 
 ## 옵션 2: 수동 설정
 
@@ -165,44 +156,64 @@ Edge에서 최적화용으로 Akamai를 구성하는 방법에는 두 가지가 
 
 ### &#x200B;9. 사이트 장애 조치(Failover)
 
-사이트 장애 조치 구성에는 기본 Optimize at Edge 라우팅 규칙 내의 장애 조치 동작 그리고 대체가 발생할 때 응답 헤더를 추가하는 형제 규칙 등 두 부분이 있습니다.
+사이트 장애 조치(Failover) 구성에는 장애 조치 비헤이비어(기본 optimize-at-edge 라우팅 규칙 내에서 구성됨)과 별도의 장애 조치 테스트 헤더 규칙이 있습니다.
 
-#### 9a. 사이트 장애 조치 동작 구성
+#### 9a. 사이트 페일오버 동작(기본 optimize-at-edge 라우팅 규칙 내)
 
 기본 Optimize at Edge 라우팅 규칙 내부에 **사이트 장애 조치 동작**&#x200B;이라는 하위 규칙을 생성합니다. **모두 일치**&#x200B;로 설정하고 다음 기준을 추가하십시오.
 
 * **응답 상태 코드**&#x200B;의 범위는 `400`에서 `599`까지입니다.
 * **원본 시간 제한**&#x200B;은 `Yes`입니다.
 
+사이트 장애 조치(Failover) 동작과 고급 XML 코드 조각을 해당 하위 규칙에 추가합니다.
+
+>[!IMPORTANT]
+>
+>이 단계의 XML 스니펫에는 **고급** 비헤이비어가 필요합니다. 일부 Akamai 환경에서는 이 비헤이비어를 셀프서비스 편집에서 사용할 수 없습니다. **고급** 옵션이 표시되지 않는 경우에는 Akamai 계정 팀이나 Akamai 지원 센터에 연락하여 필요한 구성을 활성화하십시오.
+
 ![사이트 장애 조치(Failover)](/help/assets/optimize-at-edge/akamai-step9-failover.png)
 
-![사이트 장애 조치 동작 구성](/help/assets/optimize-at-edge/akamai-step9-failover-settings.png)
+고급 XML을 통해 값이 `fo`인 요청 헤더 `x-edgeoptimize-request`를 추가합니다.
 
-#### 9b. 장애 조치 응답 헤더 규칙 구성
+```
+<forward:availability.fail-action2>
+<add-header>
+<status>on</status>
+<name>x-edgeoptimize-request</name>
+<value>fo</value>
+</add-header>
+</forward:availability.fail-action2>
+```
+
+![장애 조치(Failover) 동작](/help/assets/optimize-at-edge/akamai-step9-failover-behaviors.png)
+
+#### 9b. 장애 조치(failover) 테스트 헤더 규칙(동일 규칙)
 
 >[!IMPORTANT]
 >
 >라우팅 규칙의 **형제**(동일한 수준)로서 **EdgeOptimize 장애 조치(Failover) - 테스트 헤더** 규칙을 만듭니다. 이 규칙들은 중첩되지 **않습니다**. Akamai Property Manager 규칙 트리에서 계층은 다음과 같아야 합니다.
 >
 >```
->▼ Optimize at Edge                         ← parent rule group
->   ▼ Optimize at Edge Routing               ← routing child
->       Site Failover Behavior                 ← nested child
->   EdgeOptimize Failover - Test Header      ← sibling of routing child
+>▼ Optimize at Edge                          ← parent rule
+>   ▼ Optimize at Edge Routing                ← routing rule
+>           Site Failover Behavior                ← child of the routing rule
+>   EdgeOptimize Failover - Test Header       ← sibling of the routing rule
 >```
 >
->형제 규칙은 Akamai가 원래 호스트 이름에 대해 실패한 요청을 다시 만들 때 평가됩니다. 라우팅 규칙에 대한 API-키 기준은 해당 요청이 Edge Optimize로 다시 전송되지 않게 합니다.
+>이렇게 하면 장애 조치 테스트 헤더 규칙이 하나의 라우팅 규칙뿐만 아니라 **모든** 라우팅 규칙에 대해 평가됩니다.
 >
 >또한 동일한 요청에 대해 원본, 캐싱 비헤이비어 또는 캐시 ID를 변경하는 향후 매칭 규칙에 의해 **Edge 라우팅에서 최적화** 규칙이 재정의되지 않도록 하십시오. 다른 매칭 규칙이 이들 비헤이비어를 재설정하면 Edge 라우팅 또는 캐싱에서 최적화가 예상대로 작동하지 않을 수 있습니다.
 
-![장애 조치 응답 헤더 규칙 구성](/help/assets/optimize-at-edge/akamai-step9-failover-header.png)
+요청 헤더 `x-edgeoptimize-request` 값이 `fo`인 경우, 발신 응답 헤더 `x-edgeoptimize-fo`를 `true`로 설정합니다.
 
-사이트 장애 조치는 Edge Optimize가 오류를 반환하거나 제한 시간을 초과하는 경우에도 Akamai가 원래 호스트 이름에 대한 요청을 다시 생성하여 방문자가 여전히 사이트의 정상적인 응답을 받을 수 있게 합니다.
+![장애 조치(Failover) 규칙](/help/assets/optimize-at-edge/akamai-step9-failover-rules.png)
+
+사이트 장애 조치(Failover)는 Edge Optimize가 `4XX` 또는 `5XX` 오류를 반환하는 경우, 요청이 자동으로 기본 원본으로 라우팅되어 최종 사용자가 응답을 계속 받게 됩니다.
 
 | 시나리오 | 비헤이비어 |
 | --- | --- |
-| Edge Optimize는 `2XX` 또는 `3XX`를 반환합니다. | 최적화된 응답이 제공됩니다. `x-edgeoptimize-request-id`가 있습니다. |
-| Edge Optimize가 `4XX`–`5XX`를 반환하거나 원본이 제한 시간을 초과합니다. | 원래 호스트 이름에 대한 요청이 다시 생성됩니다. 응답에는 `x-edgeoptimize-fo: true`가 포함됩니다. |
+| Edge Optimize는 `2XX`를 반환합니다. | 최적화된 응답을 클라이언트에 제공합니다. |
+| Edge Optimize는 `4XX` 또는 `5XX`를 반환합니다. | 요청은 기본 원본으로 다시 라우팅됩니다. |
 
 ## 설정 확인
 
