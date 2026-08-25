@@ -27,9 +27,9 @@ topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
   - id: f8667931-f646-4dd3-af2a-b9d0cb8098ad
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 1488
-ht-degree: 89%
+ht-degree: 100%
 
 ---
 
@@ -62,16 +62,16 @@ ht-degree: 89%
 업계 프롬프트 라이브러리를 사용하려면:
 
 1. **프롬프트 라이브러리** 대시보드로 이동합니다.
-1. Adobe Brand Visibility에서 라이브러리 파일을 다운로드하려면 **프롬프트 라이브러리 다운로드**&#x200B;를 선택하십시오.
+1. Adobe Brand Visibility에서 라이브러리 파일을 다운로드하려면 **프롬프트 라이브러리 다운로드**&#x200B;를 선택합니다.
 1. 각 탭에서 브랜드 산업에 대해 제안된 **주제** 및 **프롬프트**&#x200B;를 검토하고 가장 관련성이 높은 옵션을 선택합니다.
 1. **고객 여정 단계 열**&#x200B;을 검토하여 고객 라이프사이클 전반에 걸친 프롬프트 옵션을 확인합니다(예: 검색에서 보존으로 전환). 단계 프롬프트의 초기 단계/최상위는 우선순위가 높지만 뒤에 것은 유지를 촉진하고 고객 지원을 활성화하는 등의 옵션을 고려합니다.
-1. 주제 및 프롬프트를 Adobe Brand Visibility에 업로드하기 전에 목표 및 목표를 가장 잘 지원하기 위해 필요에 따라 주제 또는 프롬프트를 수정합니다(예: 브랜드/제품 이름 추가, 브랜드 용어 추가). 프롬프트는 수동으로 또는 제공된 *.csv* 템플릿을 사용하여 일괄 업로드를 통해 Adobe Brand Visibility에 추가할 수 있습니다.
+1. Adobe Brand Visibility에 주제와 프롬프트를 업로드하기 전에 필요에 따라 주제나 프롬프트를 수정하여 목표와 목적을 가장 잘 지원합니다(예: 브랜드/제품 이름 추가, 온브랜드 용어 추가). 프롬프트는 제공된 *.csv* 템플릿을 사용하여 수동으로 또는 일괄 업로드를 통해 Adobe Brand Visibility에 추가할 수 있습니다.
 
 <!--![Industry prompt library download](/help/assets/best-practices/download-prompts.png) - add screenshot to steps-->
 
 >[!TIP]
 >
-> 초기 설정 중에 Adobe Brand Visibility에서 권장하는 도메인별 프롬프트 및 업계 프롬프트 라이브러리 조합을 사용하여 프롬프트 전략을 조정합니다.
+> 초기 설정 시 Adobe Brand Visibility에서 권장하는 도메인별 프롬프트와 업계 프롬프트 라이브러리를 결합하여 프롬프트 전략을 조정합니다.
 
 ### 업계 프롬프트 라이브러리의 기반
 
@@ -121,7 +121,7 @@ LLM 도구의 AI 검색 및 프롬프트 행동에 대한 고객 트렌드:
 
 <!--How do you pick a region? Or is that handled differently?-->
 
-![Adobe Brand Visibility에서 범주 추가](/help/assets/best-practices/create-category1.png)
+![Adobe Brand Visibility에서 카테고리 추가](/help/assets/best-practices/create-category1.png)
 
 >[!IMPORTANT]
 >
@@ -158,7 +158,7 @@ LLM 도구의 AI 검색 및 프롬프트 행동에 대한 고객 트렌드:
 * 지원 담당자
 * 기업/뉴스(정말 필요한 경우)
 
-![Adobe Brand Visibility에서 항목 추가](/help/assets/best-practices/add-new-topic1.png)
+![Adobe Brand Visibility에서 주제 추가](/help/assets/best-practices/add-new-topic1.png)
 
 목록을 만들 때는 다음 사항을 고려합니다.
 
@@ -193,7 +193,7 @@ LLM 도구의 AI 검색 및 프롬프트 행동에 대한 고객 트렌드:
 
 >[!TIP]
 >
->* 정규 표현식 필터가 있는 Adobe Brand Visibility 및 Google 검색 콘솔과 같은 도구를 사용하여 일반적인 질문 구조(예: &quot;방법&quot;, &quot;내용&quot;, &quot;시기&quot;, &quot;위치&quot;)를 식별하고, 사람들이 사이트를 방문하기 위해 사용하는 프롬프트가 무엇인지 확인할 수 있습니다.
+>* 정규 표현식 필터가 있는 Adobe Brand Visibility 및 Google Search Console과 같은 도구를 사용하여 일반적인 질문 구조(예: “어떻게”, “무엇”, “언제”, “어디”)를 식별하고 사람들이 사이트를 방문하는 데 사용하는 프롬프트를 찾을 수 있습니다.
 >* 사이트/브랜드와 관련된 프롬프트를 알아보려면 온사이트 검색 데이터, 검색 엔진 결과 페이지의 FAQ를 사용하거나 고객이 브랜드에 대해 질문할 수 있는 사항을 LLM 챗봇에게 직접 질문할 수도 있습니다.
 
 ## 다른 브랜드 추적에 대한 모범 사례

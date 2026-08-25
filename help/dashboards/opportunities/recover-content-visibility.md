@@ -1,6 +1,6 @@
 ---
 title: 콘텐츠 가시성 복구
-description: Adobe Brand Visibility이 AI 에이전트에서 중요한 콘텐츠가 숨겨져 있는 페이지를 식별하는 방법과 에지 기반 최적화를 사용하여 해당 가시성을 복구하는 방법을 알아봅니다.
+description: Adobe Brand Visibility가 AI 에이전트에서 중요한 콘텐츠가 숨겨져 있는 페이지를 식별하는 방법과 엣지 기반 최적화를 사용하여 해당 가시성을 복구하는 방법에 대해 알아봅니다.
 feature: Opportunities
 autotag-review: '2026-07-15T18:06:12.342Z'
 TQID: 'https://experienceleague.adobe.com/ILtulZHGNjX0Qes77aNZMe-Fs66BLryK3kHcORZ58A8'
@@ -18,9 +18,9 @@ topic_v2:
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 933
-ht-degree: 87%
+ht-degree: 100%
 
 ---
 
@@ -45,7 +45,7 @@ AI 에이전트들은 자신이 액세스할 수 있는 콘텐츠만 인용할 �
 
 ## 작동 방식
 
-Adobe Brand Visibility은 AI 에이전트가 액세스할 수 있는 항목과 페이지에 실제로 있는 항목을 비교하여 페이지를 분석합니다. 높은 에이전틱 트래픽을 수신하지만 콘텐츠 가시성이 낮은 페이지는 에이전틱 트래픽 볼륨별로 우선순위가 지정된 **제안이 있는 URL** 테이블에 표시됩니다.
+Adobe Brand Visibility는 AI 에이전트가 액세스할 수 있는 항목과 페이지에 실제로 있는 항목을 비교하여 페이지를 분석합니다. 높은 에이전틱 트래픽을 수신하지만 콘텐츠 가시성이 낮은 페이지는 에이전틱 트래픽 볼륨별로 우선순위가 지정된 **제안이 있는 URL** 테이블에 표시됩니다.
 
 Adobe Brand Visibility에서는 영향을 받는 각 URL에 대해 다음을 제공합니다.
 
@@ -99,11 +99,11 @@ Frescopa 데모 환경을 사용하여 콘텐츠 가시성 복구 기회를 확�
 
 **CMS을 변경하거나 개발자를 참여시켜야 합니까?**
 
-아니요. 최적화는 CDN 에지에서 적용되며 작성 변경 사항, 코드 배포 또는 개발자 참여가 필요하지 않습니다. Edge에서 최적화하기 위해 온보딩하면 Adobe Brand Visibility 인터페이스에서 직접 변경 사항을 배포하고 분 단위로 롤백할 수 있습니다.
+아니요. 최적화는 CDN 에지에서 적용되며 작성 변경 사항, 코드 배포 또는 개발자 참여가 필요하지 않습니다. Optimize at Edge에 온보딩하면 Adobe Brand Visibility 인터페이스에서 직접 변경 사항을 배포하고 분 단위로 롤백할 수 있습니다.
 
 **배포 후 페이지 콘텐츠가 변경되면 어떻게 됩니까?**
 
-복구 콘텐츠 가시성의 경우 Adobe Brand Visibility은 낮은 캐시 TTL 설정을 사용하므로 사이트의 모든 콘텐츠 업데이트가 몇 분 내에 새로 고침을 트리거합니다. AI 에이전트는 항상 최신 버전의 콘텐츠를 수신합니다.
+복구 콘텐츠 가시성의 경우 Adobe Brand Visibility는 낮은 캐시 TTL 설정을 사용하므로 사이트의 모든 콘텐츠 업데이트가 몇 분 내에 새로 고침을 트리거합니다. AI 에이전트는 항상 최신 버전의 콘텐츠를 수신합니다.
 
 **Optimize at Edge를 시작하려면 어떻게 해야 합니까?**
 

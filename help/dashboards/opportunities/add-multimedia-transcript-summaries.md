@@ -1,6 +1,6 @@
 ---
 title: 멀티미디어 트랜스크립트 요약 추가
-description: Adobe Brand Visibility이 컴퓨터에서 읽을 수 있는 텍스트 없이 비디오에 주요 정보가 포함된 페이지를 식별하는 방법과 Edge에서 최적화로 AI가 생성한 대본 요약을 검토하고 배포하는 방법에 대해 알아봅니다.
+description: Adobe Brand Visibility가 컴퓨터에서 읽을 수 있는 텍스트 없이 비디오에 주요 정보가 임베드된 페이지를 식별하는 방법과 Optimize at Edge로 AI가 생성한 트랜스크립트 요약을 검토하고 배포하는 방법에 대해 알아봅니다.
 feature: Opportunities
 autotag-review: '2026-07-15T16:47:13.112Z'
 TQID: 'https://experienceleague.adobe.com/lsMTVS4cFaGnhZonULQE4MB31bMdkzxoKA62o4IBcz0'
@@ -18,9 +18,9 @@ topic_v2:
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 779
-ht-degree: 89%
+ht-degree: 100%
 
 ---
 
@@ -47,7 +47,7 @@ ht-degree: 89%
 
 ## 작동 방식
 
-Adobe Brand Visibility은 구성 및 페이지 구조를 기반으로 임베디드 미디어에 대해 기계가 읽을 수 있는 텍스트가 누락된 높은 트래픽 페이지에 플래그를 지정합니다. 영향을 받는 URL은 **현재 제안** 탭의 **제안이 있는 URL** 테이블에 나타나며, 행을 확장하여 각 **콘텐츠 패치**&#x200B;를 검사하고, 적용 방법과 권장 이유를 살펴볼 수 있습니다.
+Adobe Brand Visibility는 구성 및 페이지 구조를 기반으로 임베드된 미디어에 대해 기계가 읽을 수 있는 텍스트가 누락된 트래픽이 높은 페이지에 플래그를 지정합니다. 영향을 받는 URL은 **현재 제안** 탭의 **제안이 있는 URL** 테이블에 나타나며, 행을 확장하여 각 **콘텐츠 패치**&#x200B;를 검사하고, 적용 방법과 권장 이유를 살펴볼 수 있습니다.
 
 각 페이지에 대해 다음 항목이 있습니다.
 
@@ -60,7 +60,7 @@ Adobe Brand Visibility은 구성 및 페이지 구조를 기반으로 임베디�
 
 - **행을 확장**&#x200B;하여 **콘텐츠 패치** 텍스트, **구현** 세부 정보(계획된 DOM 작업 및 CSS 선택자 포함) 및 변경 **이론적 근거**&#x200B;를 확인합니다.
 - 에이전틱 트래픽에 대한 이전 및 이후 비교를 **미리보기**&#x200B;합니다.
-- Adobe Brand Visibility 외부의 영업 기회를 해결한 경우 **고정으로 표시**.
+- Adobe Brand Visibility 외부에서 기회를 해결한 경우 **수정됨으로 표시**
 - 관련성이 없는 제안을 **무시**&#x200B;합니다.
 
 지원되면(연필 컨트롤) 행에서 패치 텍스트를 편집한 다음 행 확인란을 사용하여 배포할 항목을 선택할 수 있습니다. 바닥글은 선택한 항목의 수를 보여 주며 **수정됨으로 표시**, **제안 무시** 및 **최적화 배포**&#x200B;를 제공합니다.

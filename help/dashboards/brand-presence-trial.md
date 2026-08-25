@@ -1,6 +1,6 @@
 ---
 title: 브랜드 존재감(체험판)
-description: 브랜드 존재감 대시보드의 체험판 경험을 사용하여 브랜드가 AI에서 생성한 응답 수준에서 어떻게 인식되는지 이해하는 방법에 대해 알아봅니다.
+description: AI 생성 응답 수준에서 브랜드가 어떻게 인식되는지 이해하기 위해 브랜드 존재감 대시보드의 체험판 환경을 사용하는 방법에 대해 알아봅니다.
 feature: Brand Presence
 autotag-review: '2026-07-15T17:44:10.254Z'
 TQID: 'https://experienceleague.adobe.com/XBRLNcs-1flf9qdYI93NAwqusTP8i8-1ulTfz-iLD-4'
@@ -17,9 +17,9 @@ topic_v2:
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 1364
-ht-degree: 90%
+ht-degree: 100%
 
 ---
 
@@ -28,9 +28,9 @@ ht-degree: 90%
 
 브랜드 존재감 대시보드는 AI 생성 응답 수준에서 브랜드가 인식되는 방식에 대한 자세한 개요를 제공합니다. 브랜드가 언급되는 위치, 빈도 및 컨텍스트를 보여 줍니다. 대시보드를 사용하여 가시성을 측정하고 인용을 추적하며 감정 트렌드를 탐색할 수 있습니다. 대시보드는 여러 섹션으로 나뉘어 있으며, 각각 다른 인사이트를 제공합니다. 표시된 데이터를 세분화하는 데 도움이 되는 사용자 정의 가능 필터도 있습니다.
 
-필터, 주요 지표, 시장 추적, 감정 분석 및 데이터 통찰력을 사용한 ![브랜드 존재감(체험판) 개요](/help/dashboards/assets/brand-presence-trial-overview.png)
+![필터, 주요 지표, 시장 추적, 감정 분석 및 데이터 통찰력이 있는 브랜드 존재감(체험판) 개요](/help/dashboards/assets/brand-presence-trial-overview.png)
 
-이 체험판에서 Semrush 기반의 고급 체험판으로 전환하는 경우 [체험판에서 고급 체험판으로 전환](/help/dashboards/brand-visibility-overview.md#transitioning-trial-to-enhanced)을 참조하십시오.
+이 체험판 환경에서 Semrush가 제공하는 향상된 버전으로 전환하려면 [체험판에서 향상된 버전으로 전환](/help/dashboards/brand-visibility-overview.md#transitioning-trial-to-enhanced)을 참조하십시오.
 
 **브랜드 존재감**&#x200B;으로 이동합니다. 브랜드 드롭다운 목록에서 분석할 브랜드를 선택하거나 **모든 브랜드**&#x200B;를 선택하여 전체 브랜드 집합에 대한 가시성을 검토하십시오.
 
@@ -51,7 +51,7 @@ ht-degree: 90%
 * **날짜 범위** - 표시된 데이터의 시간대를 선택합니다. 예를 들어 지난 4주를 선택합니다. **주 사용자 정의** 옵션을 선택하여 기간을 사용자 정의할 수도 있습니다.
 * **카테고리** - 표시된 결과를 미리 정의된 카테고리 또는 사용자 정의 카테고리별로 필터링합니다.
 * **주제** - 주제별로 필터링하여 AI 응답에 브랜드가 나타나는 콘텐츠 테마와 주제 영역을 분석합니다.
-* **플랫폼** - 분석할 AI 엔진을 선택합니다. Adobe Brand Visibility은 현재 ChatGPT, Google AI 개요, Google AI 모드, Microsoft Co-pilot, Google Gemini 및 Perplexity를 지원합니다.
+* **플랫폼** - 분석할 AI 엔진을 선택합니다. Adobe Brand Visibility는 현재 ChatGPT, Google AI Overviews, Google AI Mode, Microsoft Co-pilot, Google Gemini 및 Perplexity를 지원합니다.
 * **프롬프트 원본** - 프롬프트의 원본을 선택합니다. 원본은 사용자 입력 또는 AI 생성 중 하나일 수 있습니다.
 * **프롬프트 브랜딩** - 브랜드 프롬프트 또는 비브랜드 프롬프트로 결과를 필터링합니다.
 * **지역** - 지역별로 결과를 필터링합니다. 일부 지역은 시작 시 사용할 수 없습니다.
@@ -80,7 +80,7 @@ ht-degree: 90%
 
 ## 시장 추적 {#market-tracking}
 
-마켓 추적 섹션에서 최대 5개의 다른 브랜드를 선택하고 해당 언급 및 인용을 브랜드와 비교할 수 있습니다. 이렇게 하면 다른 브랜드와 비교하여 성과를 보고 벤치마크할 수 있습니다.
+시장 추적 섹션에서 최대 5개의 다른 브랜드를 선택하여 그에 대한 언급 및 인용을 브랜드와 비교할 수 있습니다. 이렇게 하면 다른 브랜드와 비교하여 성과를 보고 벤치마크할 수 있습니다.
 
 ![시장 추적](/help/dashboards/assets/other-comparison.png)
 
@@ -88,7 +88,7 @@ ht-degree: 90%
 
 ## 감정 분석 {#sentiment-analysis}
 
-감정 분석 섹션에서 샘플링된 AI 응답에서 브랜드가 어떻게 인식되는지 추적할 수 있습니다. 감정 지표는 양수, 중립 또는 음수일 수 있습니다. 예를 들어 응답이 제품 품질을 강조하는 경우 긍정적일 수도 있고, 서비스가 좋지 않다고 언급을 하는 경우 부정적일 수도 있습니다. 트렌드 차트는 주간 브랜드 인식의 변화를 보여 줍니다. 이 섹션은 브랜드가 언급된 후에만 채워집니다.
+감정 분석 섹션에서는 샘플링된 AI 응답에서 브랜드가 어떻게 인식되는지 추적할 수 있습니다. 감정 지표는 긍정, 중립 또는 부정일 수 있습니다. 예를 들어 응답이 제품 품질을 강조하는 경우 긍정적일 수도 있고, 서비스가 좋지 않다고 언급을 하는 경우 부정적일 수도 있습니다. 트렌드 차트는 주간 브랜드 인식의 변화를 보여 줍니다. 이 섹션은 브랜드가 언급된 후에만 채워집니다.
 
 ![감정 분석](/help/dashboards/assets/sentiment-trend.png)
 

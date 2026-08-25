@@ -1,6 +1,6 @@
 ---
 title: Optimize at Edge - Fastly(BYOCDN)
-description: Adobe Brand Visibility의 Edge에서 최적화를 위해 Fastly BYOCDN을 구성하는 방법에 대해 알아봅니다.
+description: Adobe Brand Visibility의 Optimize at Edge를 위해 Fastly BYOCDN을 구성하는 방법에 대해 알아봅니다.
 feature: Opportunities
 autotag-review: '2026-07-15T17:50:43.991Z'
 TQID: 'https://experienceleague.adobe.com/Ueis3UcuGZz19FUJavq44dF3q3Irz2Ri4s7JTCB-H80'
@@ -19,9 +19,9 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 352
-ht-degree: 92%
+ht-degree: 100%
 
 ---
 
@@ -35,7 +35,7 @@ ht-degree: 92%
 Fastly VCL 규칙을 설정하기 전에 다음을 확인하십시오.
 
 * 도메인에 대한 Fastly 액세스
-* Adobe Brand Visibility UI에서 검색한 Edge Optimize API 키. 단계는 [API 키 검색](/help/dashboards/optimize-at-edge/retrieve-api-keys.md#production-api-key)을 참조하십시오.
+* Adobe Brand Visibility UI에서 가져온 Edge Optimize API 키 단계는 [API 키 검색](/help/dashboards/optimize-at-edge/retrieve-api-keys.md#production-api-key)을 참조하십시오.
 * (선택 사항) 스테이징 라우팅을 테스트하려면 [스테이징 API 키](/help/dashboards/optimize-at-edge/retrieve-api-keys.md#staging-api-key-optional)를 참조하십시오.
 
 ## 구성

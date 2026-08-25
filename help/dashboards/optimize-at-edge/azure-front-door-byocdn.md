@@ -1,6 +1,6 @@
 ---
 title: Optimize at Edge - Azure Front Door(BYOCDN)
-description: Adobe Brand Visibility의 Azure에서 최적화를 위해 Edge 현관 BYOCDN을 구성하는 방법에 대해 알아봅니다.
+description: Adobe Brand Visibility에서 Optimize at Edge를 위해 Azure Front Door BYOCDN을 구성하는 방법에 대해 알아봅니다.
 feature: Opportunities
 autotag-review: '2026-07-15T17:40:54.797Z'
 TQID: 'https://experienceleague.adobe.com/fe-kultqzWQdRdcUjzfNs21UpL6m5zcoAmaQyMMv5kk'
@@ -19,9 +19,9 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 770
-ht-degree: 96%
+ht-degree: 100%
 
 ---
 
@@ -37,7 +37,7 @@ Azure Front Door는 엣지에서 사용자 정의 코드를 실행하지 않습�
 Azure Front Door 라우팅 규칙을 설정하기 전에 다음을 확인하십시오.
 
 * Azure Front Door 프로필에 액세스합니다.
-* Adobe Brand Visibility UI에서 검색한 Edge Optimize API 키. 단계는 [API 키 검색](/help/dashboards/optimize-at-edge/retrieve-api-keys.md#production-api-key)을 참조하십시오.
+* Adobe Brand Visibility UI에서 가져온 Edge Optimize API 키 단계는 [API 키 검색](/help/dashboards/optimize-at-edge/retrieve-api-keys.md#production-api-key)을 참조하십시오.
 * (선택 사항) 스테이징 라우팅을 테스트하려면 [스테이징 API 키](/help/dashboards/optimize-at-edge/retrieve-api-keys.md#staging-api-key-optional)를 참조하십시오.
 
 ## 1단계: Edge Optimize용 원본 그룹을 생성합니다.

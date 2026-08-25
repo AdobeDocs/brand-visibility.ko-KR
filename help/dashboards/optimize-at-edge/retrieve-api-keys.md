@@ -1,6 +1,6 @@
 ---
 title: API 키 검색
-description: 프로덕션 및 스테이징 Edge을 검색하는 방법 Adobe Brand Visibility에서 API 키를 최적화합니다.
+description: Adobe Brand Visibility에서 프로덕션 및 스테이징 Edge Optimize API 키를 가져오는 방법.
 feature: Opportunities
 autotag-review: '2026-07-15T18:05:12.505Z'
 TQID: 'https://experienceleague.adobe.com/X3vIzxrlaqJ5Mx3K8rOpX2QqgGyxT6p8qfdLzTWC1gQ'
@@ -17,21 +17,21 @@ topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
-source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
+source-git-commit: dd83de79991549ea4a5be48c1804b64b0e76140e
 workflow-type: tm+mt
 source-wordcount: 334
-ht-degree: 85%
+ht-degree: 100%
 
 ---
 
 
 # API 키 검색
 
-CDN을 구성하기 전에 Adobe Brand Visibility UI에서 Edge Optimize API 키를 검색합니다. 라이브 트래픽에는 **프로덕션** API 키가 필요합니다. 선택적으로, 스테이징 호스트 이름에서 라우팅을 먼저 테스트하기 위해 **스테이징** API 키를 검색할 수도 있습니다.
+CDN을 구성하기 전에 Adobe Brand Visibility UI에서 Edge Optimize API 키를 가져오십시오. 라이브 트래픽에는 **프로덕션** API 키가 필요합니다. 선택적으로, 스테이징 호스트 이름에서 라우팅을 먼저 테스트하기 위해 **스테이징** API 키를 검색할 수도 있습니다.
 
 ## 프로덕션 API 키
 
-1. **브랜드 관리**(으)로 이동하여 **CDN** 레이블을 클릭합니다.
+1. **브랜드 관리**&#x200B;로 이동하여 **CDN** 레이블을 클릭합니다.
 
    ![브랜드 관리 — CDN 로그 전달](/help/assets/brand-centric-experience/brands-management-cdn.png)
 
@@ -50,7 +50,7 @@ CDN을 구성하기 전에 Adobe Brand Visibility UI에서 Edge Optimize API 키
    >[!NOTE]
    >대화 상자에 설정이 완료되지 않았음이 표시될 수 있습니다. 라우팅을 확인할 때까지 발생합니다. IT 또는 CDN 팀이 구성을 완료할 수 있도록 API 키를 복사할 수 있습니다.
 
-위 단계에 대한 도움이 필요한 경우 Adobe 계정 팀 또는 `llmo-at-edge@adobe.com`에 문의하십시오.
+위 단계에 대한 도움이 필요한 경우 Adobe 계정 팀 또는 `abv-at-edge@adobe.com`에 문의하십시오.
 
 ## 스테이징 API 키(선택 사항)
 
@@ -63,7 +63,7 @@ CDN을 구성하기 전에 Adobe Brand Visibility UI에서 Edge Optimize API 키
 
 **단계**
 
-1. **브랜드 관리**(으)로 이동하여 **CDN** 레이블을 클릭합니다.
+1. **브랜드 관리**&#x200B;로 이동하여 **CDN** 레이블을 클릭합니다.
 2. **AI 에이전트에 최적화 배포**&#x200B;에서 **스테이지 도메인 추가**(또는 **스테이지 도메인**&#x200B;이 이미 구성된 경우 단계 도메인 추가)를 선택합니다.
 3. `https://`를 포함한 전체 스테이징 URL을 입력하고 **도메인 설정**&#x200B;을 선택합니다.
 4. 확인 대화 상자에서 **스테이징** API 키를 복사합니다.
@@ -72,7 +72,7 @@ CDN을 구성하기 전에 Adobe Brand Visibility UI에서 Edge Optimize API 키
 
 스테이징 API 키를 사용하여 스테이징 환경에 동일한 라우팅 규칙을 배포합니다.
 
-도움이 필요하면 `llmo-at-edge@adobe.com`에 문의하십시오.
+도움이 필요하면 `abv-at-edge@adobe.com`에 문의하십시오.
 
 ## 다음 단계
 

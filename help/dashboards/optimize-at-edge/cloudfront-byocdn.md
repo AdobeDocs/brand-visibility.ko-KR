@@ -1,6 +1,6 @@
 ---
 title: Optimize at Edge - CloudFront(BYOCDN)
-description: Adobe Brand Visibility의 Edge에서 최적화하기 위해 CloudFront BYOCDN을 구성하는 방법에 대해 알아봅니다.
+description: Adobe Brand Visibility의 Optimize at Edge를 위해 CloudFront BYOCDN을 구성하는 방법에 대해 알아봅니다.
 feature: Opportunities
 autotag-review: '2026-07-15T17:46:25.674Z'
 TQID: 'https://experienceleague.adobe.com/yIEUTzlnvOX-WBf276KQcAN8sGYDpZNVibJt024VMWU'
@@ -19,10 +19,10 @@ role_v2:
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
-source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
+source-git-commit: 45119f7d209b692de80a24c7865654658acfe7f3
 workflow-type: tm+mt
 source-wordcount: 2557
-ht-degree: 91%
+ht-degree: 98%
 
 ---
 
@@ -37,35 +37,37 @@ CloudFront 구성을 설정하기 전에 다음이 있는지 확인하십시오.
 
 * 웹 사이트를 제공하는 기존 CloudFront 배포
 * Lambda 함수, IAM 역할, CloudFront 배포 및 캐시 정책을 생성할 수 있는 AWS IAM 권한
-* Adobe Brand Visibility UI에서 검색한 Edge Optimize API 키. 단계는 [API 키 검색](/help/dashboards/optimize-at-edge/retrieve-api-keys.md#production-api-key)을 참조하십시오.
+* Adobe Brand Visibility UI에서 가져온 Edge Optimize API 키 단계는 [API 키 검색](/help/dashboards/optimize-at-edge/retrieve-api-keys.md#production-api-key)을 참조하십시오.
 * (선택 사항) 스테이징 라우팅을 테스트하려면 [스테이징 API 키](/help/dashboards/optimize-at-edge/retrieve-api-keys.md#staging-api-key-optional)를 참조하십시오.
 
 ## 설정 옵션
 
-Edge에서 최적화하도록 CloudFront를 구성하는 방법에는 두 가지가 있습니다.
+Optimize at Edge를 위해 CloudFront를 구성하는 방법은 두 가지입니다.
 
 * [**옵션 1: Adobe Brand Visibility의 안내 설정(권장)**](#option-1-guided-setup-in-adobe-brand-visibility) - Adobe Brand Visibility을 사용하여 라우팅 구성을 배포합니다.
-* [**옵션 2: 수동 설정**](#option-2-manual-setup) — AWS 콘솔에서 라우팅을 구성합니다.
+* [**옵션 2: 수동 설정**](#option-2-manual-setup) - AWS 콘솔에서 라우팅을 구성합니다.
 
 ## 옵션 1: Adobe Brand Visibility의 가이드 설정
 
-1. 구성할 URL에 대해 **CDN 구성**&#x200B;을 엽니다.
+>[!VIDEO](https://video.tv.adobe.com/v/3502224/?quality=12&learn=on){transcript=true}
+
+1. 구성하려는 URL에 대한 **CDN 구성**&#x200B;을 엽니다.
 2. **AI 에이전트에 최적화 배포**&#x200B;에서 필요한 경우 **활성화**&#x200B;를 선택합니다.
-3. **CloudFront(Beta)에서 라우팅 배포**&#x200B;를 선택하십시오.
+3. **CloudFront(Beta)에서 라우팅 배포**&#x200B;를 선택합니다.
 4. CloudFront 배포가 포함된 12자리 AWS 계정 ID를 입력합니다.
 5. Adobe Brand Visibility에서 생성한 링크를 사용하여 커넥터 역할을 만듭니다. AWS 관리자가 아닌 경우 역할을 만들 수 있는 사람과 링크를 복사하여 공유하십시오.
-6. 구성할 CloudFront 배포, 기존 원본 및 캐시 동작을 선택하십시오.
-7. 제안된 변경 사항을 검토한 다음 안내가 있는 단계에 따라 구성을 배포하고 확인합니다.
+6. 구성하려는 CloudFront 배포, 기존 원본 및 캐시 동작을 선택합니다.
+7. 제안된 변경 사항을 검토한 다음, 가이드 단계에 따라 구성을 배포하고 확인합니다.
 
 ![Adobe Brand Visibility에서 CloudFront에 라우팅 배포](/help/assets/optimize-at-edge/cloudfront-llmo-ui-deploy-via-automation.png)
 
 >[!NOTE]
 >
->안내식 설정은 적격 계정의 조기 액세스 기능으로 사용할 수 있습니다. 온보딩 지원이 필요하면 Adobe 계정 팀에 문의하거나 [llmo-at-edge@adobe.com](mailto:llmo-at-edge@adobe.com)로 전자 메일을 보내십시오.
+>가이드 설정은 적격한 계정을 위한 조기 액세스 기능으로 제공됩니다. 온보딩 지원이 필요하면 Adobe 계정 팀에 문의하거나 [abv-at-edge@adobe.com](mailto:abv-at-edge@adobe.com)로 전자 메일을 보내십시오.
 
 ## 옵션 2: 수동 설정
 
-다음 단계를 사용하여 CloudFront를 수동으로 구성하십시오.
+CloudFront를 수동으로 구성하려면 다음 단계를 따르십시오.
 
 ### 1단계: Edge 최적화 원본 만들기
 

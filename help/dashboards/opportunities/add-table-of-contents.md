@@ -1,6 +1,6 @@
 ---
 title: 목차 추가
-description: Adobe Brand Visibility이 AI 에이전트에 대한 명확한 탐색 구조가 없는 트래픽 상위 페이지를 식별하는 방법 및 Edge에서 최적화를 사용하여 목차를 검토하고 배포하는 방법에 대해 알아봅니다.
+description: Adobe Brand Visibility가 AI 에이전트에 대한 명확한 탐색 구조가 없는 트래픽 높은 페이지를 식별하는 방법 및 Optimize at Edge를 사용하여 목차를 검토하고 배포하는 방법에 대해 알아봅니다.
 feature: Opportunities
 autotag-review: '2026-07-15T16:47:42.882Z'
 TQID: 'https://experienceleague.adobe.com/x-7FiZKCLMmEfm1x2lQNtfOd4su1MyGLrcAtLnjpaqw'
@@ -17,9 +17,9 @@ topic_v2:
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 626
-ht-degree: 87%
+ht-degree: 100%
 
 ---
 
@@ -42,7 +42,7 @@ ht-degree: 87%
 
 ## 작동 방식
 
-Adobe Brand Visibility은 **목차**&#x200B;가 AI 에이전트가 제목 및 섹션을 탐색하는 방법을 개선하는 트래픽이 많은 페이지를 식별합니다. 각 페이지에 대해 제안은 페이지에 이미 있는 머리글에 근거가 있으므로 목차가 페이지 구조를 반영합니다.
+Adobe Brand Visibility는 **목차**&#x200B;가 AI 에이전트가 머리글 및 섹션을 탐색하는 방법을 개선하는 트래픽이 많은 페이지를 식별합니다. 각 페이지에 대해 제안은 페이지에 이미 있는 머리글에 근거가 있으므로 목차가 페이지 구조를 반영합니다.
 
 영향을 받는 URL은 **현재 제안** 탭의 **제안이 있는 URL** 테이블에 나타납니다.
 
@@ -50,7 +50,7 @@ Adobe Brand Visibility은 **목차**&#x200B;가 AI 에이전트가 제목 및 �
 
 - **행을 확장**&#x200B;하여 제안된 목차(페이지 머리글에서 구문 분석되고 앵커 연결 항목으로 표시됨)를 검사합니다.
 - 비교 전후의 **미리보기**.
-- Adobe Brand Visibility 외부의 영업 기회를 해결한 경우 **고정으로 표시**.
+- Adobe Brand Visibility 외부에서 기회를 해결한 경우 **수정됨으로 표시**
 - 관련성이 없는 제안을 **무시**&#x200B;합니다.
 
 제안은 **현재 제안**, **수정된 제안** 및 **무시된 제안**(Optimize at Edge 기회와 일치함)으로 구성됩니다.

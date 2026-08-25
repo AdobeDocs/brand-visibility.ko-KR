@@ -1,6 +1,6 @@
 ---
 title: 로그 전달 - 기타(수동 업로드)
-description: 지원되지 않는 CDN 공급자를 사용할 때 Adobe의 에이전트 트래픽 데이터 수집을 위해 Adobe Brand Visibility의 S3 버킷에 CDN 로그를 수동으로 업로드하는 방법에 대해 알아봅니다.
+description: 지원되지 않는 CDN 공급자를 사용할 때 Adobe Brand Visibility에서 에이전틱 트래픽 데이터를 수집하기 위해 Adobe의 S3 버킷에 CDN 로그를 수동으로 업로드하는 방법에 대해 알아봅니다.
 feature: Agentic Traffic
 autotag-review: '2026-07-15T18:08:55.588Z'
 TQID: 'https://experienceleague.adobe.com/tuB95AJnFbB4O0o2BYHiRP-W0RTxzMeMLNg-5OjF-8s'
@@ -21,16 +21,16 @@ topic_v2:
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 674
-ht-degree: 89%
+ht-degree: 100%
 
 ---
 
 
 # 로그 전달: 기타(수동 업로드) {#log-forwarding-other}
 
-**다른 BYOCDN** 프로비저닝 메서드는 다음과 같은 경우에 Adobe Brand Visibility에 CDN 로그를 제공하려는 고객을 위한 포괄적인 옵션입니다.
+**기타 BYOCDN** 프로비저닝 방법은 다음과 같은 경우 Adobe Brand Visibility에 CDN 로그를 제공하려는 고객을 위한 포괄적인 옵션입니다.
 
 - **수동 업로드**&#x200B;를 사용하는 것이 좋습니다. 예를 들어 운영 팀이 로그를 내보내고 정기적으로 업로드합니다.
 - 일회성 스크립트, 예약된 내보내기, 서버리스 작업 등 **자동화된 애드혹 프로세스**&#x200B;가 사용됩니다.
@@ -38,11 +38,11 @@ ht-degree: 89%
 
 이 방법은 “연속 전달” 모델을 모방합니다. 로그가 생성되어 예상되는 S3 위치에 업로드되고, 결국 수집 파이프라인에 의해 자동으로 처리됩니다.
 
-## 1단계: Adobe Brand Visibility에서 온보드 {#step-1}
+## 1단계: Adobe Brand Visibility에서 온보딩 {#step-1}
 
-[Adobe Brand Visibility](https://abv.adobe.com/)에서:
+[Adobe Brand Visibility](https://abv.adobe.com/)에서 다음을 수행합니다.
 
-1. **브랜드 관리**(으)로 이동합니다.
+1. **브랜드 관리**&#x200B;로 이동합니다.
 
 1. **CDN** 레이블을 클릭합니다.
 

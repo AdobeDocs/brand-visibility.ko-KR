@@ -1,6 +1,6 @@
 ---
 title: YouTube 감정 분석
-description: Adobe Brand Visibility이 YouTube 비디오 및 주석을 분석하여 AI 검색 결과에서 브랜드의 인식과 가시성을 개선하는 권장 사항을 표시하는 방법을 알아봅니다.
+description: Adobe Brand Visibility가 YouTube 비디오 및 댓글을 분석하여 AI 검색 결과에서 브랜드의 인식과 가시성을 개선하는 권장 사항을 표시하는 방법에 대해 알아봅니다.
 feature: Opportunities
 autotag-review: '2026-07-15T18:00:20.630Z'
 TQID: 'https://experienceleague.adobe.com/qWlMzK13noSQULxakuUKHlDGZ-307yJjGJ4vsru2W6M'
@@ -16,9 +16,9 @@ topic_v2:
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
   - id: fc314d1d-7cb9-4a38-8dbd-8f9b6478f40d
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 1257
-ht-degree: 95%
+ht-degree: 100%
 
 ---
 
@@ -45,7 +45,7 @@ YouTube 감정 분석 기회는 YouTube 비디오가 브랜드 존재감 대시�
 
 ## 작동 방식
 
-Adobe Brand Visibility은 브랜드 존재감 대시보드 프롬프트 세트의 프롬프트에 대해 AI 시스템이 인용한 YouTube 비디오를 모니터링합니다. 인용된 비디오가 감지되면 브랜드 언급, 감정, 언급 점유율 및 AI 인용에 대한 해당 비디오와 해당 댓글을 분석합니다. 브랜드 성과를 시장 경쟁업체 및 관련 브랜드와 비교하고, 감정을 유도하는 반복되는 주제를 식별하고, 인식 차이를 해결하기 위한 권장 사항을 생성합니다.
+Adobe Brand Visibility는 브랜드 존재감 대시보드 프롬프트 세트의 프롬프트에 대해 AI 시스템에서 인용한 YouTube 비디오를 모니터링합니다. 인용된 비디오가 감지되면 브랜드 언급, 감정, 언급 점유율 및 AI 인용에 대한 해당 비디오와 해당 댓글을 분석합니다. 브랜드 성과를 시장 경쟁업체 및 관련 브랜드와 비교하고, 감정을 유도하는 반복되는 주제를 식별하고, 인식 차이를 해결하기 위한 권장 사항을 생성합니다.
 
 프롬프트 세트에서 프롬프트에 대한 YouTube 비디오가 인용되지 않는 경우 이 기회는 대시보드에 표시되지 않습니다.
 

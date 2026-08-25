@@ -1,6 +1,6 @@
 ---
 title: Optimize at Edge - Cloudflare(BYOCDN)
-description: Adobe Brand Visibility의 Edge에서 최적화를 위해 Cloudflare BYOCDN을 구성하는 방법에 대해 알아봅니다.
+description: Adobe Brand Visibility의 Optimize at Edge를 위해 Cloudflare BYOCDN을 구성하는 방법에 대해 알아봅니다.
 feature: Opportunities
 autotag-review: '2026-07-15T17:46:02.378Z'
 TQID: 'https://experienceleague.adobe.com/ZgOX0yC8qyb13Y7YNCg3Y1A6Q3TSk9-mUQ8gthzQvLM'
@@ -20,10 +20,10 @@ topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
   - id: d095671a-1355-40aa-8b5f-06c33c68080b
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
-source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
+source-git-commit: dd83de79991549ea4a5be48c1804b64b0e76140e
 workflow-type: tm+mt
 source-wordcount: 1706
-ht-degree: 82%
+ht-degree: 99%
 
 ---
 
@@ -38,7 +38,7 @@ Cloudflare 작업자 라우팅 규칙을 설정하기 전에 다음을 확인하
 
 * 도메인에서 작업자가 활성화된 Cloudflare 계정
 * Cloudflare에서 도메인에 대한 DNS 설정 액세스
-* Adobe Brand Visibility UI에서 검색한 Edge Optimize API 키. 단계는 [API 키 검색](/help/dashboards/optimize-at-edge/retrieve-api-keys.md#production-api-key)을 참조하십시오.
+* Adobe Brand Visibility UI에서 가져온 Edge Optimize API 키 단계는 [API 키 검색](/help/dashboards/optimize-at-edge/retrieve-api-keys.md#production-api-key)을 참조하십시오.
 * (선택 사항) 스테이징 라우팅을 테스트하려면 [스테이징 API 키](/help/dashboards/optimize-at-edge/retrieve-api-keys.md#staging-api-key-optional)를 참조하십시오.
 
 ## 라우팅 작동 방식
@@ -70,27 +70,27 @@ Edge Optimize 백엔드에 대한 요청에는 다음 헤더를 설정해야 합
 
 ## 설정 옵션
 
-Edge에서 최적화를 위해 Cloudflare를 구성하는 방법에는 두 가지가 있습니다.
+Optimize at Edge를 위해 Cloudflare를 구성하는 방법은 두 가지입니다.
 
-* [**옵션 1: Adobe Brand Visibility의 안내 설정(권장)**](#option-1-guided-setup-in-adobe-brand-visibility) - Adobe Brand Visibility을 사용하여 작업자를 배포하고, 경로를 추가하고, 구성을 확인합니다.
-* [**옵션 2: 수동 설정**](#option-2-manual-setup) — 작업자를 직접 만들고 구성하는 단계별 지침을 제공합니다. 도메인에 대한 Cloudflare Worker가 이미 있고 Edge 최적화 코드를 도메인에 병합해야 하거나 배포에 대한 전체 제어를 선호하는 경우 이 옵션을 사용합니다.
+* [**옵션 1: Adobe Brand Visibility의 가이드 설정(권장)**](#option-1-guided-setup-in-adobe-brand-visibility) — 작업자 배포, 경로 추가, 구성 확인에 Adobe Brand Visibility를 사용합니다.
+* [**옵션 2: 수동 설정**](#option-2-manual-setup) — 작업자를 직접 만들고 구성하는 단계별 지침을 제공합니다. 도메인에 대한 Cloudflare 작업자가 이미 있어 Edge Optimize 코드를 병합해야 하거나 배포를 완전히 제어하고자 하는 경우 이 옵션을 사용하십시오.
 
-수동 설정의 경우 Worker를 도메인에 수동으로 연결해야 합니다. [도메인에 경로 추가](#add-a-route-to-your-domain)를 참조하세요.
+수동 설정의 경우 작업자를 도메인에 수동으로 연결해야 합니다. [도메인에 경로 추가](#add-a-route-to-your-domain)를 참조하십시오.
 
 ## 옵션 1: Adobe Brand Visibility의 가이드 설정
 
-1. 구성할 URL에 대해 **CDN 구성**&#x200B;을 엽니다.
+1. 구성하려는 URL에 대한 **CDN 구성**&#x200B;을 엽니다.
 2. **AI 에이전트에 최적화 배포**&#x200B;에서 필요한 경우 **활성화**&#x200B;를 선택합니다.
 3. **Cloudflare에서 라우팅 배포**&#x200B;를 선택합니다.
-4. **Cloudflare OAuth와 연결**&#x200B;을 선택합니다. 작업자 및 작업자 경로를 관리할 수 있는 Cloudflare 사용자로 로그인한 다음 올바른 계정 및 영역에 대한 액세스를 승인합니다. Adobe Brand Visibility에서는 API 토큰을 입력할 필요가 없습니다.
-5. 사이트의 Cloudflare 영역을 선택합니다. 대상 호스트 이름에 프록시화된 DNS 레코드가 있고 기존 사용자 지정 작업자 또는 겹치는 작업자 경로에서 처리되지 않는지 확인하십시오.
-6. 안내가 있는 단계에 따라 전용 작업자를 배포하고 경로를 추가한 다음 구성을 확인합니다.
+4. **Cloudflare OAuth와 연결**&#x200B;을 선택합니다. 작업자와 작업자 경로를 관리할 수 있는 Cloudflare 사용자로 로그인한 다음, 올바른 계정 및 영역에 대한 액세스를 승인합니다. Adobe Brand Visibility에서는 API 토큰을 입력할 필요가 없습니다.
+5. 사이트의 Cloudflare 영역을 선택합니다. 대상 호스트 이름에 프록시화된 DNS 레코드가 있고, 대상 호스트 이름이 기존 사용자 정의 작업자 또는 겹치는 작업자 경로를 통해 처리되지 않는지 확인하십시오.
+6. 가이드 단계에 따라 전용 작업자를 배포하고 경로를 추가한 다음 구성을 확인합니다.
 
 ![Adobe Brand Visibility에서 Cloudflare에 라우팅 배포](/help/assets/optimize-at-edge/cloudflare-llmo-ui-deploy-via-automation.png)
 
 >[!NOTE]
 >
->안내식 설정은 적격 계정의 조기 액세스 기능으로 사용할 수 있습니다. 온보딩 지원이 필요하면 Adobe 계정 팀에 문의하거나 [llmo-at-edge@adobe.com](mailto:llmo-at-edge@adobe.com)로 전자 메일을 보내십시오.
+>가이드 설정은 적격한 계정을 위한 조기 액세스 기능으로 제공됩니다. 온보딩 지원이 필요하면 Adobe 계정 팀에 문의하거나 [abv-at-edge@adobe.com](mailto:abv-at-edge@adobe.com)로 전자 메일을 보내십시오.
 
 ## 옵션 2: 수동 설정
 
@@ -132,7 +132,7 @@ Edge에서 최적화를 위해 Cloudflare를 구성하는 방법에는 두 가�
 
 ## 도메인에 대한 경로 추가 {#add-a-route-to-your-domain}
 
-수동 설정을 사용한 경우 Worker를 도메인에 수동으로 연결합니다. 이 단계에서는 트래픽에 대해 작업자를 활성화합니다.
+수동 설정을 사용하는 경우 작업자를 도메인에 수동으로 연결합니다. 이 단계에서는 트래픽의 작업자를 활성화합니다.
 
 1. 작업자의 **설정** > **트리거**&#x200B;로 이동합니다.
 2. **경로**&#x200B;에서 **경로 추가**&#x200B;를 클릭합니다.

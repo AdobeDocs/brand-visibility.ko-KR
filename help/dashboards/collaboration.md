@@ -1,6 +1,6 @@
 ---
 title: 공동 작업
-description: 공동 작업 대시보드를 사용하여 팀 구성원을 조직의 Adobe Brand Visibility 작업 영역에 초대하는 방법을 알아봅니다.
+description: 공동 작업 대시보드를 사용하여 팀원을 조직의 Adobe Brand Visibility 작업 영역으로 초대하는 방법에 대해 알아봅니다.
 feature: Collaboration
 autotag-review: '2026-07-15T17:47:48.677Z'
 TQID: 'https://experienceleague.adobe.com/2qUY7hpEbvsoaPqLM05ivRdnRunbBByn-EvEQCj6T-0'
@@ -17,19 +17,19 @@ topic_v2:
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 111
-ht-degree: 51%
+ht-degree: 100%
 
 ---
 
 
 # 공동 작업
 
-Collaboration을 사용하면 팀 구성원을 조직의 Adobe Brand Visibility 작업 공간으로 초대할 수 있으므로 모든 사람이 한 곳에서 insights 및 analytics에 액세스할 수 있습니다. 동료를 추가하여 마케팅, SEO, PR 및 기술 팀이 브랜드에 맞는 가시성 개선을 위해 원활하게 협력하고, 결과를 공유하며, 기회에 대한 공동의 조치를 취할 수 있도록 합니다.
+공동 작업을 통해 팀원을 조직의 Adobe Brand Visibility 작업 영역으로 초대하여 모든 사람이 한 곳에서 인사이트와 분석에 액세스할 수 있습니다. 동료를 추가하여 마케팅, SEO, PR 및 기술 팀이 브랜드에 맞는 가시성 개선을 위해 원활하게 협력하고, 결과를 공유하며, 기회에 대한 공동의 조치를 취할 수 있도록 합니다.
 
 ## 팀원을 초대하는 방법
 
-**이메일 주소** 필드에 이메일을 추가하고 **초대 보내기**&#x200B;를 클릭하여 팀원을 초대할 수 있습니다. 수락하면 조직의 Adobe Brand Visibility 작업 영역에 참여하게 됩니다.
+**이메일 주소** 필드에 이메일을 추가하고 **초대 보내기**&#x200B;를 클릭하여 팀원을 초대할 수 있습니다. 수락하면 조직의 Adobe Brand Visibility 작업 영역에 참여합니다.
 
 ![공동 작업 초대](/help/dashboards/assets/collaboration.png)

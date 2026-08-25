@@ -21,9 +21,9 @@ topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
   - id: fc314d1d-7cb9-4a38-8dbd-8f9b6478f40d
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 3966
-ht-degree: 91%
+ht-degree: 100%
 
 ---
 
@@ -32,7 +32,7 @@ ht-degree: 91%
 
 >[!WARNING]
 >
->이 페이지는 기존 참조용으로만 유지됩니다. 구성이 [브랜드 관리](/help/dashboards/brands-management.md) 대시보드로 이동되었습니다.
+>이 페이지는 이전 참조용으로만 유지됩니다. 구성은 [브랜드 관리](/help/dashboards/brands-management.md) 대시보드로 이동되었습니다.
 
 고객 구성 대시보드는 LLM에서 브랜드의 가시성에 대한 인사이트를 제공하는 강력한 도구입니다. 카테고리, 토픽, 프롬프트를 올바르게 설정하면 브랜드가 LLM에서 생성한 응답에 표시되도록 배치할 수 있습니다. 이 설정으로 플랫폼이 비즈니스 컨텍스트에 대한 인사이트를 맞춤화하여 정확한 가시성, 트래픽 및 기회 분석이 가능합니다.
 
@@ -40,7 +40,7 @@ ht-degree: 91%
 
 ![고객 구성 대시보드](/help/dashboards/assets/customer-config.png)
 
-Adobe Brand Visibility이 다양한 시장 및 경쟁 환경에서 브랜드 존재감을 모니터링하고 분석하는 방법을 구성하려면 다음 탭에 액세스할 수 있습니다.
+Adobe Brand Visibility가 다양한 시장과 경쟁 환경에서 브랜드 존재감을 모니터링하고 분석하는 방법을 구성하기 위해 다음 탭에 액세스할 수 있습니다.
 
 * [프롬프트](#prompts-brand)
 * [카테고리](#categories)
@@ -131,7 +131,7 @@ Adobe에서 만든 업계 프롬프트 라이브러리를 다운로드하고 사
 
 ## CDN 구성 {#cdn-configuration}
 
-이 탭에서 Adobe Brand Visibility이 CDN 데이터를 분석할 수 있도록 CDN 스트림을 구성할 수 있습니다. 이 데이터는 대시보드(예: 에이전틱 트래픽)가 작동하는 데 사용되며, 트래픽 패턴, 성능 지표 및 최적화 기회에 대한 인사이트를 제공합니다. CDN 공급자를 온보딩하려면 **CDN 온보딩**&#x200B;을 클릭합니다.
+이 탭에서 Adobe Brand Visibility가 CDN 데이터를 분석할 수 있도록 CDN 스트림을 구성할 수 있습니다. 이 데이터는 대시보드(예: 에이전틱 트래픽)가 작동하는 데 사용되며, 트래픽 패턴, 성능 지표 및 최적화 기회에 대한 인사이트를 제공합니다. CDN 공급자를 온보딩하려면 **CDN 온보딩**&#x200B;을 클릭합니다.
 
 ![고객 구성 CDN](/help/overview/assets/cc-cdn.png)
 
@@ -144,11 +144,11 @@ Adobe에서 만든 업계 프롬프트 라이브러리를 다운로드하고 사
 
 ## Google Search Console {#google-console}
 
-Adobe Brand Visibility을 사용하면 Google Search Console 계정을 통합하여 실제 검색 쿼리를 인터페이스로 직접 가져올 수 있습니다. 실제 Google Search Console 쿼리를 표시하여 실제 검색 동작과 고의도 검색 패턴에 기반을 둔 프롬프트 세트를 작성할 수 있습니다. 이렇게 하면 검증된 요구에 따라 프롬프트의 우선순위를 지정하고 LLM 최적화 노력을 현재 사용자가 검색하는 방식에 맞출 수 있습니다. 또한 쿼리가 자동으로 추가되지 않아 활성 프롬프트가 되기 전에 명시적으로 선택해야 하기 때문에 완벽한 제어가 가능합니다.
+Adobe Brand Visibility를 사용하면 Google Search Console 계정을 통합하여 실제 검색 쿼리를 인터페이스로 직접 가져올 수 있습니다. 실제 Google Search Console 쿼리를 표시하여 실제 검색 동작과 고의도 검색 패턴에 기반을 둔 프롬프트 세트를 작성할 수 있습니다. 이렇게 하면 검증된 요구에 따라 프롬프트의 우선순위를 지정하고 LLM 최적화 노력을 현재 사용자가 검색하는 방식에 맞출 수 있습니다. 또한 쿼리가 자동으로 추가되지 않아 활성 프롬프트가 되기 전에 명시적으로 선택해야 하기 때문에 완벽한 제어가 가능합니다.
 
 ### 작동 방식 {#how-it-works}
 
-Adobe Brand Visibility과 Google Search Console 간의 통합에 대해 기억해야 할 주요 사항은 다음과 같습니다. 고객이 AI Assistant에 요청할 수 있는 내용을 수동으로 추측하는 대신 **고객이 이미 검색하고 있는 내용을 확인**&#x200B;하고 이러한 실제 쿼리를 자연스러운 대화형 프롬프트로 변환합니다. 검색 쿼리에서 AI 프롬프트로 이동하는 이러한 프로세스의 예시는 아래 다이어그램에서 확인할 수 있습니다.
+Adobe Brand Visibility 및 Google Search Console의 통합에 대해 기억해야 할 주요 사항은 고객이 AI 어시스턴트에 요청할 수 있는 내용을 수동으로 추측하는 대신 고객이 **이미 검색하고 있는** 내용을 확인하고 이러한 실제 쿼리를 자연스러운 대화형 프롬프트로 변환한다는 것입니다. 검색 쿼리에서 AI 프롬프트로 이동하는 이러한 프로세스의 예시는 아래 다이어그램에서 확인할 수 있습니다.
 
 ![프로세스 흐름](/help/dashboards/assets/diagram-flow.png)
 
@@ -189,11 +189,11 @@ Adobe Brand Visibility과 Google Search Console 간의 통합에 대해 기억�
 * 언어 품질 — 로봇처럼 들리는 표현을 제거하여 자연스럽게 들리도록 합니다.
 * 일관성 검사 — 날짜의 유효성을 검사하고, 채우기 구문을 제거하고, 간결한 길이를 유지합니다.
 
-또한 모든 프롬프트에 카테고리, 주제, 의도 유형 및 브랜드/브랜드 외 분류가 태그 지정되므로 Adobe Brand Visibility에서 모니터링을 시작할 수 있습니다.
+또한 모든 프롬프트에 카테고리, 토픽, 의도 유형 및 브랜드/비브랜드 분류가 태그 지정되므로 Adobe Brand Visibility에서 모니터링을 시작할 수 있습니다.
 
 #### 프롬프트 구조 {#prompt-anatomy}
 
-위의 프로세스가 완료되면 Adobe Brand Visibility에 제공되는 각 프롬프트는 다음 속성을 갖습니다.
+상기 프로세스가 완료되면 Adobe Brand Visibility에 제공되는 각 프롬프트가 다음 속성을 갖게 됩니다.
 
 | 필드 | 설명 |
 |---------|----------|
@@ -206,26 +206,26 @@ Adobe Brand Visibility과 Google Search Console 간의 통합에 대해 기억�
 
 ### 사용 방법 {#how-to-use}
 
-Google 검색 콘솔 쿼리를 Adobe Brand Visibility과 통합하고 사용하려면 아래 단계를 따르십시오.
+Google Search Console 쿼리를 Adobe Brand Visibility와 통합하고 사용하려면 아래 단계를 따르십시오.
 
 #### Google Search Console 연결 {#connect-console}
 
 이 기능을 사용하려면 먼저 Google Search Console 계정을 LLM Optimizer와 통합해야 합니다.
 
-1. **브랜드 관리**&#x200B;를 열고 연결할 브랜드에서 **GSC** 레이블을 클릭합니다.
+1. **브랜드 관리**&#x200B;를 열고 연결할 브랜드의 **GSC** 레이블을 클릭합니다.
 
-   ![브랜드 카드에 GSC 레이블이 있는 브랜드 관리](/help/dashboards/assets/brands-management-gsc-label.png)
+   ![브랜드 카드의 GSC 레이블을 통한 브랜드 관리](/help/dashboards/assets/brands-management-gsc-label.png)
 
-   **Google 검색 콘솔** 탭에서 Google 검색 콘솔 통합이 열립니다.
+   이렇게 하면 **Google Search Console** 탭 아래에서 Google Search Console 통합이 열립니다.
 
-   ![브랜드 관리의 Google 검색 콘솔 탭](/help/dashboards/assets/google-console.png)
+   ![브랜드 관리의 Google Search Console 탭](/help/dashboards/assets/google-console.png)
 
 1. **계정 연결**&#x200B;을 클릭합니다.
 1. 원하는 Search Console 속성에 액세스할 수 있는 Google 계정으로 로그인합니다.
    ![Google 계정](/help/dashboards/assets/google-account.png)
 1. 연결할 속성을 선택합니다.
    ![Console 속성](/help/dashboards/assets/console-property.png)
-1. 연결이 완료되면 Adobe Brand Visibility은 관련 검색 쿼리를 검색하기 시작합니다.
+1. 연결이 완료되면 Adobe Brand Visibility가 관련 검색 쿼리를 검색하기 시작합니다.
    ![데이터 검색 중](/help/dashboards/assets/console-complete.png)
 
 #### 쿼리 검토 및 검색 {#search-query}
@@ -235,7 +235,7 @@ Google Search Console 계정을 LLM Optimizer와 통합한 후 Search Console에
 1. Google Search Console 탭에서 Search Console에서 가져온 토픽 및 프롬프트 목록을 검토합니다.
    ![프롬프트 목록](/help/dashboards/assets/prompts-list.png)
 1. 원하는 토픽/프롬프트 카테고리를 클릭하여 목록을 확장합니다.
-1. **추가** 버튼을 사용하여 목록에 있는 프롬프트를 추가합니다. **모두 추가**&#x200B;를 사용하여 프롬프트 및 카테고리를 일괄 추가할 수도 있습니다.
+1. **추가** 버튼을 사용하여 목록에 있는 프롬프트를 추가합니다. **모두 추가**를 사용하여 프롬프트 및 카테고리를 일괄 추가할 수도 있습니다.
    ![프롬프트 추가](/help/dashboards/assets/add-prompts.png)
 1. 선택 사항이 만족스러우면 알림 메시지에서 **저장**&#x200B;을 클릭합니다.
 
@@ -263,7 +263,7 @@ Q: 일반적으로 Google Search Console에서 제공되는 프롬프트의 수�
 
 Q: Google Search Console에 연결한 후 Google Search Console에서 가져온 프롬프트가 표시되는 시간은 얼마입니까?
 
-프롬프트는 일반적으로 Google Search Console 연결이 설정된 후 **몇 시간 내**&#x200B;에 제공됩니다. 파이프라인은 검색 데이터를 자동으로 가져오고, 생성 및 품질 보증 단계를 통해 처리하고 Adobe Brand Visibility으로 설정된 최종 프롬프트를 제공합니다.
+프롬프트는 일반적으로 Google Search Console 연결이 설정된 후 **몇 시간 내**&#x200B;에 제공됩니다. 파이프라인은 검색 데이터를 자동으로 가져오고, 생성 및 품질 보증 단계를 통해 처리하고, Adobe Brand Visibility로 설정된 최종 프롬프트를 게재합니다.
 
 Q: Google Search Console에 연결할 수 있는 사람은 누구입니까?
 
@@ -281,7 +281,7 @@ Q: Google Search Console의 프롬프트를 프롬프트 목록에 추가하면 
 
 **프롬프트 제안**&#x200B;은 중요한 프롬프트를 추측하는 대신 AI 에이전트와 사용자가 이미 사이트에서 액세스하거나 참조하고 있는 것에서부터 시작합니다.
 
-Adobe Brand Visibility은 CDN 데이터를 분석하여 AI 에이전트가 이미 일관되게 액세스(인용 시도)하고 사용자를 참조(LLM 참조 트래픽)하는 페이지를 식별합니다. 그런 다음 현재 프롬프트 적용 범위의 간격을 기반으로 프롬프트 제안을 자동 생성합니다. 워크플로는 우선 순위를 지정할 URL과 생성할 프롬프트를 추측하는 대신 실제 트래픽 신호에서 시작합니다. 그것은 에이전트가 이미 연결하고 있는 페이지이며, 연결 후에는 그러한 페이지가 응답해야 할 사용자 프롬프트의 종류를 정의합니다.
+Adobe Brand Visibility는 CDN 데이터를 분석하여 AI 에이전트가 이미 일관되게 액세스하고(인용 시도) 사용자를 안내하는(LLM 참조 트래픽)하는 페이지를 식별합니다. 그런 다음 현재 프롬프트 적용 범위의 간격을 기반으로 프롬프트 제안을 자동 생성합니다. 워크플로는 우선 순위를 지정할 URL과 생성할 프롬프트를 추측하는 대신 실제 트래픽 신호에서 시작합니다. 그것은 에이전트가 이미 연결하고 있는 페이지이며, 연결 후에는 그러한 페이지가 응답해야 할 사용자 프롬프트의 종류를 정의합니다.
 
 AI 에이전트가 이미 페이지에 일관되게 액세스하고 있는 경우, 문제는 에이전트가 그 페이지에 대해 어떻게 알도록 하느냐가 아니라 페이지 콘텐츠가 어떤 질문에 답변할 수 있는가 하는 것입니다. 이러한 페이지에 대해 구성된 프롬프트 없이는 가장 중요한 주제에 대한 AI 답변에 브랜드가 표시되는 방식을 확인할 수 없습니다. 에이전틱 트래픽의 프롬프트 제안이 그 간격을 메우므로, 사용자는 에이전트가 이미 가장 활성 상태인 페이지에 대한 추적 및 브랜드 가시성 개선을 시작할 수 있습니다.
 
@@ -322,7 +322,7 @@ AI 에이전트가 이미 페이지에 일관되게 액세스하고 있는 경�
 
 #### 3단계 — 기존의 프롬프트 적용 범위 확인 {#prompt-suggestions-step-3}
 
-파이프라인은 새 항목을 생성하기 전에 각 적격 페이지에 두 번의 패스로 실행되는 Adobe Brand Visibility 계정에 구성된 프롬프트가 이미 적용되어 있는지 확인합니다.
+새 항목을 생성하기 전에, 파이프라인은 두 번의 통과 시 실행되는 Adobe Brand Visibility 계정에 구성된 프롬프트가 각 적격 페이지에 이미 적용되어 있는지 확인합니다.
 
 1. 페이지와 관련이 있을 수 있는 기존 프롬프트 라이브러리에서 후보 프롬프트를 빠르게 식별하는 의미론적 유사성 스캔입니다.
 2. 각 프롬프트 후보가 페이지 콘텐츠에 얼마나 잘 부합하는지 평가하는 LLM 기반의 리뷰로서, 주제가 관련성이 있는지 뿐만 아니라 페이지의 주제를 포함하는지 여부도 평가합니다.

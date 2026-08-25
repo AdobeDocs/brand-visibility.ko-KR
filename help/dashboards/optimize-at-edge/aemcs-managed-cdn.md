@@ -1,6 +1,6 @@
 ---
 title: Optimize at Edge - AEM Cloud Service Managed CDN(Fastly)
-description: Adobe Brand Visibility의 Edge에서 최적화를 위해 AEM Cloud Service Managed CDN(Fastly)을 구성하는 방법에 대해 알아봅니다.
+description: Adobe Brand Visibility에서 Optimize at Edge를 위해 AEM Cloud Service Managed CDN(Fastly)을 구성하는 방법에 대해 알아봅니다.
 feature: Opportunities
 autotag-review: '2026-07-15T16:49:32.275Z'
 TQID: 'https://experienceleague.adobe.com/2-IzfF1iTEzW-gpqPA-t3mffRuhMxaKi1Dp0A62IZ9U'
@@ -21,10 +21,10 @@ topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
-source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
+source-git-commit: dd83de79991549ea4a5be48c1804b64b0e76140e
 workflow-type: tm+mt
 source-wordcount: 843
-ht-degree: 84%
+ht-degree: 100%
 
 ---
 
@@ -49,7 +49,7 @@ ht-degree: 84%
 
 에이전틱 트래픽을 Edge Optimize로 라우팅하려면 다음을 수행합니다.
 
-1. **브랜드 관리**(으)로 이동하여 **CDN** 레이블을 클릭합니다.
+1. **브랜드 관리**&#x200B;로 이동하여 **CDN** 레이블을 클릭합니다.
 
    ![브랜드 관리 — CDN 로그 전달](/help/assets/brand-centric-experience/brands-management-cdn.png)
 
@@ -71,7 +71,7 @@ ht-degree: 84%
 
    언제든지 라우팅을 비활성화하려면 **CDN 구성** 탭의 **AI 에이전트에 최적화 배포** 섹션으로 돌아가서 **비활성화**&#x200B;를 클릭합니다.
 
-또한 위 단계에 대한 도움이 필요한 경우 Adobe 계정 팀 또는 `llmo-at-edge@adobe.com`에 문의하십시오.
+또한 위 단계에 대한 도움이 필요한 경우 Adobe 계정 팀 또는 `abv-at-edge@adobe.com`에 문의하십시오.
 
 ## 문제 해결
 
@@ -81,9 +81,9 @@ ht-degree: 84%
 
 아래 목록을 사용하여 오류를 식별하고 지침을 따르십시오.
 
-1. **사용자에게 Adobe Brand Visibility 제품 액세스 권한이 없습니다**
+1. **사용자에게 Adobe Brand Visibility 제품 액세스 권한 없음**
 
-   **원인:** 사용자 계정에 Adobe IMS 프로필에 Adobe Brand Visibility 제품 컨텍스트가 없습니다. 유료 고객이 CDN 라우팅을 구성하는 데 필요합니다.
+   **원인:** 사용자 계정에 Adobe IMS 프로필의 Adobe Brand Visibility 제품 컨텍스트가 없습니다. 유료 고객이 CDN 라우팅을 구성하는 데 필요합니다.
 
    **추천:** 조직 관리자가 Adobe Admin Console에서 **Adobe LLM Optimizer 사용자** 제품 프로필을 할당했는지 확인하십시오.
 
@@ -109,15 +109,15 @@ ht-degree: 84%
 
    **원인:** 설정 시 조사할 때 사이트에서 예기치 않은 HTTP 상태(2xx 또는 301이 아님)를 반환했습니다.
 
-   **권장 사항:** 사이트에서 Adobe Brand Visibility에 등록된 기본 URL에 대한 성공적인 응답(2xx)을 반환하고 있는지 확인한 후 다시 시도하십시오.
+   **추천:** 사이트에서 Adobe Brand Visibility에 등록된 기본 URL에 대한 성공적인 응답(2xx)을 반환하고 있는지 확인한 후 다시 시도하십시오.
 
 6. **업스트림 IMS 서비스에서 인증 실패**
 
    **원인:** 세션이 만료되었거나 라우팅 요청 중에 Adobe IMS로 인증하는 데 문제가 있을 수 있습니다.
 
-   **권장 사항:** Adobe Brand Visibility에서 로그아웃했다가 다시 로그인한 다음 라우팅을 다시 사용하도록 설정해 보십시오.
+   **추천:** Adobe Brand Visibility에서 로그아웃했다가 다시 로그인한 다음 라우팅을 다시 활성화해 보십시오.
 
-문제가 지속되면 Adobe 계정 팀이나 `llmo-at-edge@adobe.com`에 문의하십시오.
+문제가 지속되면 Adobe 계정 팀이나 `abv-at-edge@adobe.com`에 문의하십시오.
 
 ## (선택 사항) 설정 확인
 
@@ -159,7 +159,7 @@ ht-degree: 84%
 
 4. **Adobe Brand Visibility에서 라우팅 상태 확인**
 
-   Adobe Brand Visibility UI에서 라우팅을 확인할 수도 있습니다. **브랜드 관리**(으)로 이동하여 **CDN** 레이블을 클릭합니다. 라우팅이 활성화된 경우 **AI 에이전트에 최적화 배포** 섹션에 **완료됨**&#x200B;이 표시됩니다.
+   Adobe Brand Visibility UI에서 라우팅을 확인할 수도 있습니다. **브랜드 관리**&#x200B;로 이동하여 **CDN** 레이블을 클릭합니다. 라우팅이 활성화된 경우 **AI 에이전트에 최적화 배포** 섹션에 **완료됨**&#x200B;이 표시됩니다.
 
    ![AI 에이전트에 최적화 배포 — 완료됨](/help/assets/optimize-at-edge/cs-fastly-disable-button.png)
 

@@ -1,6 +1,6 @@
 ---
 title: BYOCDN 로그 전달 개요
-description: Adobe Brand Visibility의 에이전트 트래픽 데이터 수집을 위해 공급자의 CDN 로그를 Adobe의 S3 버킷으로 전달하는 방법을 알아봅니다.
+description: Adobe Brand Visibility의 에이전틱 트래픽 데이터 수집을 위해 공급자에서 Adobe의 S3 버킷으로 CDN 로그를 전달하는 방법에 대해 알아봅니다.
 feature: Agentic Traffic
 autotag-review: '2026-07-15T18:07:52.453Z'
 TQID: 'https://experienceleague.adobe.com/iN1Tm-7j2FTQ1UodWvCZpOSy0FnQEyMkBMZIL9z3t38'
@@ -20,20 +20,20 @@ topic_v2:
   - id: d3cdead0-685a-4489-9250-4bb709942f66
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 218
-ht-degree: 64%
+ht-degree: 100%
 
 ---
 
 
 # BYOCDN 로그 전달 개요 {#cdn-log-forwarding}
 
-BYOCDN(고객 관리 CDN)에 대한 로그 전달은 Adobe이 agentic 트래픽 데이터를 수집하고 분석할 수 있도록 CDN 액세스 로그를 Amazon의 Adobe Brand Visibility S3 버킷으로 전송하는 프로세스입니다. CDN 로그 전달이 없으면 [에이전틱 트래픽](/help/dashboards/agentic-traffic.md) 대시보드에 지표를 표시할 수 없습니다.
+고객 관리 CDN(BYOCDN)에 대한 로그 전달은 Adobe Brand Visibility가 에이전틱 트래픽 데이터를 수집하고 분석할 수 있도록 CDN 액세스 로그를 Adobe의 Amazon S3 버킷으로 전송하는 프로세스입니다. CDN 로그 전달이 없으면 [에이전틱 트래픽](/help/dashboards/agentic-traffic.md) 대시보드에 지표를 표시할 수 없습니다.
 
 아래에 제공된 안내서는 동일한 2단계 워크플로를 따릅니다.
 
-1. **Adobe Brand Visibility에서 온보드** — 필요한 S3 자격 증명과 경로 세부 정보를 생성하려면 [CDN 구성](/help/dashboards/customer-configuration.md) 페이지에서 CDN을 등록하십시오.
+1. **Adobe Brand Visibility에서 온보딩** — 필요한 S3 자격 증명과 경로 세부 정보를 생성하려면 [CDN 구성](/help/dashboards/customer-configuration.md) 페이지에서 CDN을 등록합니다.
 2. **CDN 구성** — 이러한 세부 정보를 사용하여 CDN 공급자의 콘솔에서 로그 전달 작업을 만들거나 로그를 수동으로 업로드합니다. CloudFront의 경우 콘솔을 사용하거나 **AWS CLI**&#x200B;로만 게재 설정을 완료할 수 있습니다. [CloudFront(AWS CLI)](/help/overview/log-forwarding/cloudfront-cli.md)를 참조하십시오.
 
 ## CDN 공급자 {#cdn-providers}

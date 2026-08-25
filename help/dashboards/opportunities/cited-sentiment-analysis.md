@@ -1,6 +1,6 @@
 ---
 title: 인용된 감정 분석
-description: Adobe Brand Visibility이 인기 URL을 분석하여 AI 검색 결과에서 브랜드의 인식과 가시성을 개선하는 권장 사항을 표시하는 방법을 알아봅니다.
+description: Adobe Brand Visibility가 상위 인용 URL을 분석하여 AI 검색 결과에서 브랜드의 인식과 가시성을 향상시키는 권장 사항을 표시하는 방법에 대해 알아봅니다.
 feature: Opportunities
 autotag-review: '2026-07-15T17:45:11.828Z'
 TQID: 'https://experienceleague.adobe.com/B-gDBklZ7XjMCQx-HaYx8H8yr9eZbXBvuRTAUfqJ-QU'
@@ -16,9 +16,9 @@ role_v2:
 topic_v2:
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 1032
-ht-degree: 94%
+ht-degree: 100%
 
 ---
 
@@ -43,7 +43,7 @@ AI 시스템이 브랜드에 대한 질문에 답변할 때는 AI 생성 응답�
 
 ## 작동 방식
 
-Adobe Brand Visibility은 브랜드 존재감 대시보드 프롬프트 세트의 프롬프트에 대한 AI 생성 응답에 나타나는 상위 인용 URL을 식별합니다. 브랜드 언급, 감정, 언급 점유율 및 AI 인용에 대해 해당 페이지를 분석합니다. 브랜드의 성과를 시장 경쟁업체와 비교하고, 반복되는 주제를 식별하며, AI 시스템에서 가장 중요한 페이지의 인식 차이를 해결하기 위한 권장 사항을 생성합니다.
+Adobe Brand Visibility는 브랜드 존재감 대시보드 프롬프트 세트에서 프롬프트에 대한 AI 생성 응답에 나타나는 상위 인용 URL을 식별합니다. 브랜드 언급, 감정, 언급 점유율 및 AI 인용에 대해 해당 페이지를 분석합니다. 브랜드의 성과를 시장 경쟁업체와 비교하고, 반복되는 주제를 식별하며, AI 시스템에서 가장 중요한 페이지의 인식 차이를 해결하기 위한 권장 사항을 생성합니다.
 
 프롬프트 세트에서 프롬프트에 대한 인용 URL이 감지되지 않는 경우 이 기회는 대시보드에 표시되지 않습니다.
 

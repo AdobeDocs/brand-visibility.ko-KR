@@ -21,9 +21,9 @@ topic_v2:
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 381
-ht-degree: 82%
+ht-degree: 100%
 
 ---
 
@@ -36,11 +36,11 @@ ht-degree: 82%
 >
 > 이 안내서는 [AWS 명령줄 인터페이스](https://aws.amazon.com/cli/)를 사용하여 로그 전달을 구성하는 방법을 설명합니다. **CloudFront UI**&#x200B;를 사용하여 로그 전달을 구성하려면 [로그 전달: CloudFront](/help/overview/log-forwarding/cloudfront.md)를 참조하십시오.
 
-## 1단계: Adobe Brand Visibility에서 온보드 {#step-1}
+## 1단계: Adobe Brand Visibility에서 온보딩 {#step-1}
 
 Adobe Brand Visibility 페이지 [https://abv.adobe.com/](https://abv.adobe.com/)에서:
 
-1. **브랜드 관리**(으)로 이동합니다.
+1. **브랜드 관리**&#x200B;로 이동합니다.
 
 1. **CDN** 레이블을 클릭합니다.
 

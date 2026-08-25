@@ -1,14 +1,14 @@
 ---
 title: 숨겨진 테스트 v1 태그
-description: UGP-15919에 대한 숨겨진 테스트
+description: UGP-15919에 대해 숨겨진 테스트
 solution: Target
 usetq: false
 product_v2:
   - id: d830747e-f8f3-4fce-8eff-d53b333b1639
 source-git-commit: 6f72440ff8c4c8773e9e5fb7e9af044f63e898eb
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 21
-ht-degree: 0%
+ht-degree: 100%
 
 ---
 

@@ -16,9 +16,9 @@ topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 1253
-ht-degree: 98%
+ht-degree: 100%
 
 ---
 
@@ -48,7 +48,7 @@ ht-degree: 98%
 
 고객 관리 CDN(BYOCDN) 사용 시 로그 전달에 대한 자세한 내용은 [BYOCDN 로그 전달 개요](/help/overview/log-forwarding/log-forwarding-overview.md)를 참조하십시오
 
-Adobe Brand Visibility은 CDN 로그에서 필드의 하위 집합을 처리합니다. 원시 로그 필드 이름은 CDN 공급자에 따라 다르지만 정규화되어 다음과 같이 표시됩니다.
+Adobe Brand Visibility는 CDN 로그에서 필드의 하위 집합을 처리합니다. 원시 로그 필드 이름은 CDN 공급자에 따라 다르지만 정규화되어 다음과 같이 표시됩니다.
 
 * URL(경로 및 쿼리 매개변수)
 * 사용자 에이전트
