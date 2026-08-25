@@ -1,32 +1,25 @@
 ---
 title: 액세스 제어
-description: Adobe Brand Visibility에서 제품 할당 사용자와 조직 사용자가 어떻게 다른지, UI에서 읽기 전용 사용자에게 표시되는 내용 및 관리자가 Adobe Admin Console에서 액세스 권한을 할당하는 방법을 알아보십시오.
+description: Adobe Brand Visibility에서 제품 할당 사용자와 조직 사용자가 어떻게 다른지, UI에서 읽기 전용 사용자에게 표시되는 내용, Adobe Admin Console에서 관리자가 액세스를 할당하는 방법에 대해 알아봅니다.
 feature: Customer Configuration
 autotag-review: '2026-07-15T16:44:26.227Z'
 TQID: 'https://experienceleague.adobe.com/km1BB-gqTl1U92LhHxbXtoH4MTA2tLXS3mPx5u9rEoQ'
-product_v2:
-  - id: d830747e-f8f3-4fce-8eff-d53b333b1639
-feature_v2:
-  - id: d1956731-2adb-4bb7-8301-2b239254ac72
-subfeature_v2:
-  - id: d622681e-b12a-44e4-b49f-91c12f18b52b
-role_v2:
-  - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
-topic_v2:
-  - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
-  - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
-  - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
+product_v2: id: d830747e-f8f3-4fce-8eff-d53b333b1639
+feature_v2: id: d1956731-2adb-4bb7-8301-2b239254ac72
+subfeature_v2: id: d622681e-b12a-44e4-b49f-91c12f18b52b
+role_v2: id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
+topic_v2: id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1id: e1e0219c-f879-479f-8427-888ed2a6e9c2id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 619
-ht-degree: 82%
+ht-degree: 100%
 
 ---
 
 
 # 액세스 제어
 
-Adobe Brand Visibility은 사용자 성향에 따라 기본 액세스 제어를 지원합니다. 이 기능은 **유료 고객**&#x200B;에게만 제공되며 요청 시 활성화됩니다. 체험판 고객은 사용할 수 없습니다.
+Adobe Brand Visibility는 사용자 페르소나에 따라 기본 액세스 제어를 지원합니다. 이 기능은 **유료 고객**&#x200B;에게만 제공되며 요청 시 활성화됩니다. 체험판 고객은 사용할 수 없습니다.
 
 >[!IMPORTANT]
 >
@@ -115,10 +108,10 @@ Adobe Brand Visibility은 사용자 성향에 따라 기본 액세스 제어를 
 
 ## 제품을 사용자 또는 그룹에 할당 {#assign-product}
 
-조직의 **시스템 관리자**&#x200B;가 [Adobe Admin Console](https://adminconsole.adobe.com/)을(를) 사용하여 Adobe Brand Visibility을 사용자 또는 그룹에 할당할 수 있습니다.
+조직의 **시스템 관리자**&#x200B;가 [Adobe Admin Console](https://adminconsole.adobe.com/)을 사용하여 Adobe Brand Visibility를 사용자 또는 그룹에 할당할 수 있습니다.
 
 1. 조직에 대한 관리 권한이 있는 계정으로 [Adobe Admin Console](https://adminconsole.adobe.com/)에 로그인합니다.
-1. Adobe Brand Visibility 제품 프로필(또는 조직의 동등한 제품 자격)을 제품이 할당한 기능을 받아야 하는 사용자 또는 그룹에 할당합니다.
+1. 제품 할당 기능을 받아야 하는 사용자 또는 그룹에 Adobe Brand Visibility 제품 프로필(또는 조직의 동등한 제품 권한)을 할당합니다.
 
 자세한 단계는 [Admin Console에서 제품 관리](https://helpx.adobe.com/kr/enterprise/using/manage-products.html) 및 [사용자 그룹 관리](https://helpx.adobe.com/kr/enterprise/using/user-groups.html)를 참조하십시오.
 

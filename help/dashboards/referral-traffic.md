@@ -4,22 +4,15 @@ description: 참조 트래픽 대시보드를 사용하여 외부 플랫폼, AI 
 feature: Referral Traffic
 autotag-review: '2026-07-15T18:05:26.973Z'
 TQID: 'https://experienceleague.adobe.com/L1Aqqdbs-aPaX0Qj0ekHaQHjx0713gZfY740wIwAtRY'
-product_v2:
-  - id: d830747e-f8f3-4fce-8eff-d53b333b1639
-feature_v2:
-  - id: e0828736-236a-487b-a478-5a635455eadc
-subfeature_v2:
-  - id: e3c08d81-9e25-4503-9df5-8dd1f489aa99
-role_v2:
-  - id: b69b2659-1057-424e-8fc5-ed9e016dc554
-topic_v2:
-  - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
-  - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
-  - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
+product_v2: id: d830747e-f8f3-4fce-8eff-d53b333b1639
+feature_v2: id: e0828736-236a-487b-a478-5a635455eadc
+subfeature_v2: id: e3c08d81-9e25-4503-9df5-8dd1f489aa99
+role_v2: id: b69b2659-1057-424e-8fc5-ed9e016dc554
+topic_v2: id: aa2f3246-cb95-4b30-8899-fdf7d73550ccid: e1e0219c-f879-479f-8427-888ed2a6e9c2id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
 source-git-commit: 3877e274f257e284b62a9623202f0d5b3d5cf059
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 741
-ht-degree: 92%
+ht-degree: 100%
 
 ---
 
@@ -38,7 +31,7 @@ ht-degree: 92%
 <!-- -->
 
 >[!NOTE]
->조직에 대해 Customer Journey Analytics이 활성화되면 **CJA**(CJA)에 연결하여 **비즈니스 영향** 탭을 채울 수도 있습니다. 자세한 내용은 [Customer Journey Analytics 통합](/help/dashboards/customer-journey-analytics-integration.md)을 참조하십시오.
+>조직에 Customer Journey Analytics가 활성화되면 **Customer Journey Analytics**(CJA)에 연결하여 **비즈니스 영향** 탭을 채울 수도 있습니다. 자세한 내용은 [Customer Journey Analytics 통합](/help/dashboards/customer-journey-analytics-integration.md)을 참조하십시오.
 
 <!-- ![Referral Page](/help/dashboards/assets/referral-traffic.png)-->
 
@@ -85,7 +78,7 @@ ht-degree: 92%
 
 대시보드는 다음과 같은 주요 지표를 표시하여 전체 참조 성능을 강조 표시합니다.
 
-* **LLM의 참조 트래픽** - AI가 생성한 답변에서 인용 링크를 클릭한 사람 사용자의 총 트래픽입니다.
+* **LLM의 참조 트래픽** - AI로 생성된 답변에서 인용 링크를 클릭한 인간 사용자에서 기인한 총 트래픽입니다.
 * **동의율** - 동의 프롬프트를 수락하는 방문자의 비율입니다.
 * **바운스 비율** - 참여 이벤트가 없는 참조 소스의 세션 비율입니다.
 
@@ -101,7 +94,7 @@ The Top Referral URLs list surfaces your site's most visited pages from referral
 
 ## 참조 소스 세부 정보 및 URL 성능 분석 {#traffic-details}
 
-참조 소스 세부 정보 및 URL 성능 분석 테이블은 트래픽 양과 품질을 모두 평가할 수 있습니다. 자세한 내용을 보려면 각 탭을 클릭하십시오.
+참조 소스 세부 정보 및 URL 성능 분석 테이블은 트래픽 양과 품질을 모두 평가할 수 있습니다. 자세한 내용은 각 탭을 클릭합니다.
 
 ![참조 트래픽 세부 정보](/help/dashboards/assets/traffic-details.png)
 

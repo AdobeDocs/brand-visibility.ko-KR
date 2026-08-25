@@ -1,27 +1,18 @@
 ---
 title: robots.txt로 차단된 트래픽
-description: Adobe Brand Visibility이 robots.txt 파일이 AI 에이전트의 콘텐츠 액세스를 차단하는 시점을 탐지하는 방법과 이를 수정하는 방법에 대해 알아봅니다.
+description: robots.txt 파일이 AI 에이전트의 콘텐츠 액세스를 차단할 때 Adobe Brand Visibility가 감지하는 방법과 이를 수정하는 방법에 대해 알아봅니다.
 feature: Opportunities
 autotag-review: '2026-07-15T18:04:23.113Z'
 TQID: 'https://experienceleague.adobe.com/rk82xEtvYBr47tTNzhC6ZbFw1Bim3Otr-D2ncBWPmwM'
-product_v2:
-  - id: d830747e-f8f3-4fce-8eff-d53b333b1639
-feature_v2:
-  - id: d1956731-2adb-4bb7-8301-2b239254ac72
-  - id: e1b649f0-0a61-46e4-9082-64d5cb2576c6
-subfeature_v2:
-  - id: e0ec491f-fe51-42b6-801c-1c0dfcc0e64f
-role_v2:
-  - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
-  - id: b69b2659-1057-424e-8fc5-ed9e016dc554
-topic_v2:
-  - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
-  - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
-  - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
+product_v2: id: d830747e-f8f3-4fce-8eff-d53b333b1639
+feature_v2: id: d1956731-2adb-4bb7-8301-2b239254ac72id: e1b649f0-0a61-46e4-9082-64d5cb2576c6
+subfeature_v2: id: e0ec491f-fe51-42b6-801c-1c0dfcc0e64f
+role_v2: id: c66ffd68-0f65-42bb-aa23-b4020f12e0bdid: b69b2659-1057-424e-8fc5-ed9e016dc554
+topic_v2: id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1id: e1e0219c-f879-479f-8427-888ed2a6e9c2id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 824
-ht-degree: 85%
+ht-degree: 100%
 
 ---
 
@@ -41,7 +32,7 @@ robots.txt로 차단된 트래픽 기회는 상위 페이지에 대해 `robots.t
 
 ## 작동 방식
 
-Adobe Brand Visibility이 `robots.txt` 파일을 가져오고 상위 페이지를 6개의 주요 AI 에이전트 사용자 에이전트와 비교합니다.
+Adobe Brand Visibility는 `robots.txt` 파일을 가져와 상위 페이지를 6개의 주요 AI 에이전트 사용자 에이전트와 비교합니다.
 
 - ClaudeBot
 - GPTBot
@@ -86,7 +77,7 @@ User-agent: GPTBot
 Disallow: /blog/cold-brewing-101
 ```
 
-`robots.txt` 파일이 업데이트되고 다시 게시되면 Adobe Brand Visibility은 다음 감사 실행에서 변경 사항을 감지하고 제안을 해결된 것으로 표시합니다.
+`robots.txt` 파일이 업데이트되고 다시 게시되면 Adobe Brand Visibility가 다음 감사 실행에서 변경 사항을 감지하고 제안을 해결된 것으로 표시합니다.
 
 ## 데모에서 사용해 보기
 
@@ -106,15 +97,15 @@ Frescopa 데모 환경을 사용하여 robots.txt로 차단된 트래픽 기회 
 
 **Adobe Brand Visibility에서 확인하는 AI 에이전트는 무엇입니까?**
 
-Adobe Brand Visibility은 ClaudeBot, GPTBot, OAI-SearchBot, OAI-User, PerplexityBot 및 Perplexity-User에 대해 확인합니다.
+Adobe Brand Visibility는 ClaudeBot, GPTBot, OAI-SearchBot, OAI-User, PerplexityBot 및 Perplexity-User에 대해 확인합니다.
 
 **특정 AI 에이전트를 의도적으로 차단하려면 어떻게 해야 합니까?**
 
 플래그가 지정된 각 지시문을 검토하고 의도적으로 블록을 유지하도록 선택할 수 있습니다. 무시된 제안은 감사 실행 동안 유지되며 `robots.txt` 파일이 변경되고 규칙이 다시 나타나지 않는 한 다시 표시되지 않습니다.
 
-**Adobe Brand Visibility은 시간이 지남에 따라 내 robots.txt의 변경 사항을 어떻게 추적합니까?**
+**Adobe Brand Visibility는 시간이 지남에 따라 내 robots.txt의 변경 사항을 어떻게 추적합니까?**
 
-Adobe Brand Visibility은 해싱을 사용하여 실행 간에 `robots.txt` 콘텐츠를 추적합니다. 이전에 해결된 차단 규칙이 다시 나타나면(예: `robots.txt` 업데이트 후) 새 제안으로 다시 표시됩니다.
+Adobe Brand Visibility는 해싱을 사용하여 실행 동안 `robots.txt` 콘텐츠를 추적합니다. 이전에 해결된 차단 규칙이 다시 나타나면(예: `robots.txt` 업데이트 후) 새 제안으로 다시 표시됩니다.
 
 **상위 페이지는 어떻게 결정됩니까?**
 

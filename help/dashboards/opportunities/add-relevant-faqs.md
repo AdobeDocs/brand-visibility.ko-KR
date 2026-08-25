@@ -1,25 +1,18 @@
 ---
 title: 관련 FAQ 추가
-description: Adobe Brand Visibility이 AI 에이전트에 대한 구조화된 Q&A 콘텐츠가 부족한 트래픽이 많은 페이지를 식별하는 방법 및 Edge에서 최적화로 AI 생성 FAQ를 검토하고 배포하는 방법에 대해 알아봅니다.
+description: Adobe Brand Visibility가 AI 에이전트에 대한 구조화된 Q&A 콘텐츠가 부족한 트래픽이 많은 페이지를 식별하는 방법과 Optimize at Edge를 통해 AI 생성 FAQ를 검토하고 배포하는 방법에 대해 알아봅니다.
 feature: Opportunities
 autotag-review: '2026-07-15T16:47:24.291Z'
 TQID: 'https://experienceleague.adobe.com/ObmJKEvR9-ovzugCtAsRkcUBemcsMw6cNwizkuKYPcc'
-product_v2:
-  - id: d830747e-f8f3-4fce-8eff-d53b333b1639
-feature_v2:
-  - id: e1b649f0-0a61-46e4-9082-64d5cb2576c6
-  - id: ef4e63f5-cb4d-462d-bf9a-1f617edf2a3a
-subfeature_v2:
-  - id: bbfc1b77-44c5-4fe8-b65f-ec160fe0d021
-role_v2:
-  - id: b69b2659-1057-424e-8fc5-ed9e016dc554
-topic_v2:
-  - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
-  - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
+product_v2: id: d830747e-f8f3-4fce-8eff-d53b333b1639
+feature_v2: id: e1b649f0-0a61-46e4-9082-64d5cb2576c6id: ef4e63f5-cb4d-462d-bf9a-1f617edf2a3a
+subfeature_v2: id: bbfc1b77-44c5-4fe8-b65f-ec160fe0d021
+role_v2: id: b69b2659-1057-424e-8fc5-ed9e016dc554
+topic_v2: id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1id: e1e0219c-f879-479f-8427-888ed2a6e9c2
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 746
-ht-degree: 89%
+ht-degree: 100%
 
 ---
 
@@ -42,7 +35,7 @@ ht-degree: 89%
 
 ## 작동 방식
 
-Adobe Brand Visibility은 브랜드의 프롬프트 세트에 따라 Q&amp;A 콘텐츠가 누락되거나 두께가 얇은 트래픽이 많은 페이지를 식별합니다. 영향을 받는 URL은 **현재 제안** 탭의 **제안이 있는 URL** 테이블에 표시되며 행을 확장하여 각 권장 사항을 검사할 수 있습니다.
+Adobe Brand Visibility는 브랜드의 프롬프트 세트에 따라 Q&amp;A 콘텐츠가 누락되거나 부실한 트래픽이 많은 페이지를 식별합니다. 영향을 받는 URL은 **현재 제안** 탭의 **제안이 있는 URL** 테이블에 표시되며 행을 확장하여 각 권장 사항을 검사할 수 있습니다.
 
 ![현재 제안에 대한 제안이 있는 URL, FAQ 프롬프트 및 AI 생성 응답이 있는 확장된 행](/help/dashboards/opportunities/assets/add-relevant-faqs-expand.png)
 
@@ -50,7 +43,7 @@ Adobe Brand Visibility은 브랜드의 프롬프트 세트에 따라 Q&amp;A 콘
 
 - **행을 확장**&#x200B;하여 해당 페이지에 대해 제안된 FAQ 콘텐츠를 봅니다.
 - 에이전틱 트래픽에 대한 이전 및 이후 비교를 **미리보기**&#x200B;합니다.
-- Adobe Brand Visibility 외부의 영업 기회를 해결한 경우 **고정으로 표시**.
+- Adobe Brand Visibility 외부에서 기회를 해결한 경우 **수정됨으로 표시**
 - 관련성이 없는 제안을 **무시**&#x200B;합니다.
 
 확장된 각 항목에는 페이지에 연결된 FAQ **프롬프트**, **AI 생성** 제안 답변, 간단한 **추론** 및 **소스**&#x200B;가 나열됩니다. 테이블에는 URL당 몇 개의 FAQ가 제안되는지 및 우선순위를 지정하는 데 도움이 되는 **에이전틱 트래픽(4주)**&#x200B;도 표시됩니다.

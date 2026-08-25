@@ -4,25 +4,15 @@ description: 기회 대시보드를 사용하여 브랜드 가시성을 높이�
 feature: Opportunities
 autotag-review: '2026-07-15T18:08:26.657Z'
 TQID: 'https://experienceleague.adobe.com/nEVOXJiQZIqfs2Q-tpA3DeiBNwpZAjhMSyIVuNlACdM'
-product_v2:
-  - id: d830747e-f8f3-4fce-8eff-d53b333b1639
-feature_v2:
-  - id: e1b649f0-0a61-46e4-9082-64d5cb2576c6
-  - id: ef4e63f5-cb4d-462d-bf9a-1f617edf2a3a
-subfeature_v2:
-  - id: bbfc1b77-44c5-4fe8-b65f-ec160fe0d021
-  - id: a6256a78-8814-462c-9627-86699b39cee1
-  - id: e0ec491f-fe51-42b6-801c-1c0dfcc0e64f
-  - id: fe92ae96-fc87-4fea-96a0-adc06310d4f4
-role_v2:
-  - id: b69b2659-1057-424e-8fc5-ed9e016dc554
-topic_v2:
-  - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
-  - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
+product_v2: id: d830747e-f8f3-4fce-8eff-d53b333b1639
+feature_v2: id: e1b649f0-0a61-46e4-9082-64d5cb2576c6id: ef4e63f5-cb4d-462d-bf9a-1f617edf2a3a
+subfeature_v2: id: bbfc1b77-44c5-4fe8-b65f-ec160fe0d021id: a6256a78-8814-462c-9627-86699b39cee1id: e0ec491f-fe51-42b6-801c-1c0dfcc0e64fid: fe92ae96-fc87-4fea-96a0-adc06310d4f4
+role_v2: id: b69b2659-1057-424e-8fc5-ed9e016dc554
+topic_v2: id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1id: e1e0219c-f879-479f-8427-888ed2a6e9c2
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 1270
-ht-degree: 95%
+ht-degree: 100%
 
 ---
 
@@ -64,7 +54,7 @@ ht-degree: 95%
 
 ## 기회 작업 영역
 
-영업 기회에 대해 조치를 취하기로 결정한 후에는 [영업 기회 Workspace](/help/dashboards/opportunities/opportunity-workspace.md)에서 결과 최적화 이니셔티브를 계획, 실행 및 추적할 수 있습니다. Impact Measurement Engine을 통해 소유권을 할당하고, 진행 상황을 모니터링하고, 결과를 측정할 수 있도록 관련 기회를 전략에 그룹화합니다.
+기회에 대해 조치를 취하기로 결정했다면 [기회 작업 영역](/help/dashboards/opportunities/opportunity-workspace.md)에서 그에 따른 최적화 이니셔티브를 계획하고 실행 및 추적할 수 있습니다. 기회 작업 영역은 관련 기회를 전략으로 그룹화하므로 영향 측정 엔진을 통해 소유권을 할당하고 진행 상황을 모니터링하며 결과를 측정할 수 있습니다.
 
 ## 자동 최적화 {#auto-optimization}
 
@@ -78,7 +68,7 @@ As stated above, the content visibility opportunity, flags pages where key conte
 
 ### 추가 도구
 
-[LLM 가시성 검사기](https://chromewebstore.google.com/detail/is-your-webpage-citable/jbjngahjjdgonbeinjlepfamjdmdcbcc)는 웹 페이지 콘텐츠 LLM이 액세스할 수 있는 정확한 양과 숨겨진 항목을 확인할 수 있는 Chrome 확장 기능입니다. 무료 독립형 진단 도구로 설계되었으며, 제품 라이선스나 설정이 필요하지 않습니다. 한 번의 클릭으로 모든 사이트의 시스템 가독성을 평가하고, AI 에이전트가 보는 항목과 인간 사용자가 보는 항목을 나란히 비교할 수 있습니다. 또한 Adobe Brand Visibility을 사용하여 복구할 수 있는 컨텐츠 양을 예측합니다.
+[LLM 가시성 검사기](https://chromewebstore.google.com/detail/is-your-webpage-citable/jbjngahjjdgonbeinjlepfamjdmdcbcc)는 웹 페이지 콘텐츠 LLM이 액세스할 수 있는 정확한 양과 숨겨진 항목을 확인할 수 있는 Chrome 확장 기능입니다. 무료 독립형 진단 도구로 설계되었으며, 제품 라이선스나 설정이 필요하지 않습니다. 한 번의 클릭으로 모든 사이트의 시스템 가독성을 평가하고, AI 에이전트가 보는 항목과 인간 사용자가 보는 항목을 나란히 비교할 수 있습니다. 또한 Adobe Brand Visibility를 사용하여 복구할 수 있는 콘텐츠 양을 예측합니다.
 
 <!--
 | Detect Missing Hreflang | Content (Onsite)| Flags pages missing hreflang attributes. Provides affected URLs and expected coverage by language/region.| Implement hreflang tags to indicate correct localized versions. |

@@ -1,24 +1,18 @@
 ---
 title: 제품 카탈로그 보강
-description: Adobe Brand Visibility이 Adobe Commerce에서 제공하는 AI 생성 서술 기능을 사용하여 일반 설명이나 기술적으로 밀집된 설명을 가진 제품을 식별하는 방법과 개선 방법을 알아봅니다.
+description: Adobe Brand Visibility가 Adobe Commerce에서 제공하는 AI 생성 내러티브 보강 기능을 사용하여 일반적이거나 기술적으로 밀도가 높은 설명이 있는 제품을 식별하는 방법과 개선 방법에 대해 알아봅니다.
 feature: Opportunities
 autotag-review: '2026-07-15T17:49:49.047Z'
 TQID: 'https://experienceleague.adobe.com/icskl9CwYYRbnFNXWLflduAD9Eba1y4xtXTKaebh-hs'
-product_v2:
-  - id: d830747e-f8f3-4fce-8eff-d53b333b1639
-feature_v2:
-  - id: e1b649f0-0a61-46e4-9082-64d5cb2576c6
-subfeature_v2:
-  - id: a6256a78-8814-462c-9627-86699b39cee1
-role_v2:
-  - id: b69b2659-1057-424e-8fc5-ed9e016dc554
-topic_v2:
-  - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
-  - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
+product_v2: id: d830747e-f8f3-4fce-8eff-d53b333b1639
+feature_v2: id: e1b649f0-0a61-46e4-9082-64d5cb2576c6
+subfeature_v2: id: a6256a78-8814-462c-9627-86699b39cee1
+role_v2: id: b69b2659-1057-424e-8fc5-ed9e016dc554
+topic_v2: id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1id: e1e0219c-f879-479f-8427-888ed2a6e9c2
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 1270
-ht-degree: 92%
+ht-degree: 100%
 
 ---
 
@@ -46,7 +40,7 @@ Adobe Commerce 카탈로그 에이전트는 제품 카탈로그 데이터를 읽
 
 예를 들어 “18개의 그라인드 설정, 450W 모터”가 나열된 설명이 있는 *“Coffee Grinder X200”*&#x200B;이라는 제품을 보강하여 “X200은 집에서 반복 가능한 결과를 얻기 위해 높은 토크의 모터와 18단계 그라인드 시스템 쌍을 이루기 때문에 카페 수준의 에스프레소 일관성을 제공합니다”라고 설명할 수 있습니다. 가격 및 재고 같은 속성은 의도적으로 보강에서 제외됩니다. 카탈로그 에이전트는 제품의 정의, 사용 방법 및 쇼핑객에게 중요한 이유를 설명하는 가치 창출 속성에 중점을 둡니다.
 
-보강 제안이 있는 제품은 데이터 보강 영향에 따라 우선순위가 지정된 **제안이 있는 URL** 테이블에 표시됩니다. Adobe Brand Visibility은 식별된 각 제품에 대해 다음을 제공합니다.
+보강 제안이 있는 제품은 데이터 보강 영향에 따라 우선순위가 지정된 **제안이 있는 URL** 테이블에 표시됩니다. 식별된 각 제품에 대해 Adobe Brand Visibility는 다음을 제공합니다.
 
 - **현재 이름** - Adobe Commerce 카탈로그에 표시되는 기존 제품 이름입니다.
 - **업데이트된 이름** - 쇼핑객 관련 컨텍스트와 의도를 LLM에 전달하는 AI가 생성한 가치 기반 제품 이름입니다.
@@ -77,7 +71,7 @@ Adobe Commerce 카탈로그 에이전트는 제품 카탈로그 데이터를 읽
 
 >[!NOTE]
 >
->카탈로그를 강화하려면 Adobe Brand Visibility이 Adobe Commerce에 연결되어 있어야 합니다. Commerce 인스턴스가 아직 Adobe Brand Visibility에 연결되어 있지 않은 경우 강화 기능이 적용되기 전에 연결 설정으로 이동됩니다.
+>카탈로그 보강은 Adobe Brand Visibility가 Adobe Commerce에 연결되어 있어야 합니다. Commerce 인스턴스가 아직 Adobe Brand Visibility에 연결되어 있지 않은 경우 보강 기능이 적용되기 전에 연결 설정으로 이동합니다.
 
 ![보강 적용 대화 상자](/help/dashboards/opportunities/assets/enrich-product-catalog-deploy.png)
 

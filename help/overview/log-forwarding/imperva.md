@@ -1,29 +1,18 @@
 ---
 title: 로그 전달 - Imperva
-description: Adobe Brand Visibility의 에이전트 트래픽 데이터 수집을 위해 CDN 로그를 Imperva에서 Adobe의 S3 버킷으로 전달하는 방법을 알아봅니다.
+description: Adobe Brand Visibility의 에이전틱 트래픽 데이터 수집을 위해 Imperva에서 Adobe의 S3 버킷으로 CDN 로그를 전달하는 방법에 대해 알아봅니다.
 feature: Agentic Traffic
 autotag-review: '2026-07-15T17:57:30.264Z'
 TQID: 'https://experienceleague.adobe.com/l-DYz7pXzFDqZn1rnZWUOG9PpRqosq00LmGrlsOMqNk'
-product_v2:
-  - id: d830747e-f8f3-4fce-8eff-d53b333b1639
-feature_v2:
-  - id: d1956731-2adb-4bb7-8301-2b239254ac72
-  - id: ef4e63f5-cb4d-462d-bf9a-1f617edf2a3a
-  - id: e0828736-236a-487b-a478-5a635455eadc
-subfeature_v2:
-  - id: d23587d6-14d6-4e3f-9ee1-cc18623832e1
-  - id: dd952468-5202-43af-a365-6e0d2e67a703
-  - id: e06fae5f-830b-4222-a469-b5e148d36465
-role_v2:
-  - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
-topic_v2:
-  - id: d3cdead0-685a-4489-9250-4bb709942f66
-  - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
-  - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
+product_v2: id: d830747e-f8f3-4fce-8eff-d53b333b1639
+feature_v2: id: d1956731-2adb-4bb7-8301-2b239254ac72id: ef4e63f5-cb4d-462d-bf9a-1f617edf2a3aid: e0828736-236a-487b-a478-5a635455eadc
+subfeature_v2: id: d23587d6-14d6-4e3f-9ee1-cc18623832e1id: dd952468-5202-43af-a365-6e0d2e67a703id: e06fae5f-830b-4222-a469-b5e148d36465
+role_v2: id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
+topic_v2: id: d3cdead0-685a-4489-9250-4bb709942f66id: e1e0219c-f879-479f-8427-888ed2a6e9c2id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 360
-ht-degree: 72%
+ht-degree: 100%
 
 ---
 
@@ -32,11 +21,11 @@ ht-degree: 72%
 
 이 안내서에서는 에이전틱 트래픽 데이터 수집을 위해 Imperva에서 Adobe의 S3 버킷으로 CDN 로그를 전달하는 방법을 설명합니다. Adobe Brand Visibility CDN 구성 페이지를 사용하여 Adobe Brand Visibility에 온보딩합니다. 온보딩 프로세스가 완료되면 이 페이지에 제공된 단계를 따라 Imperva 웹 콘솔에서 로그 전달을 구성합니다.
 
-## 1단계: Adobe Brand Visibility에서 온보드 {#step-1}
+## 1단계: Adobe Brand Visibility에서 온보딩 {#step-1}
 
 Adobe Brand Visibility 페이지 [https://abv.adobe.com/](https://abv.adobe.com/)에서:
 
-1. **브랜드 관리**(으)로 이동합니다.
+1. **브랜드 관리**&#x200B;로 이동합니다.
 
 1. **CDN** 레이블을 클릭합니다.
 
@@ -70,7 +59,7 @@ Adobe Brand Visibility 페이지 [https://abv.adobe.com/](https://abv.adobe.com/
    | 필드 | 설명 | 메모 |
    |---|---|---|
    | **연결 이름** | 연결에 대한 설명적인 이름입니다(예: 프로덕션 S3 로그). 기본 이름을 바꿀 수 있습니다. | |
-   | **경로** | 로그 파일이 저장되는 폴더의 위치입니다. `<Amazon S3 bucket name>/<log folder>` 형식을 사용합니다. 예: `MyBucket/MyImpervaLogFolder`. | `Amazon S3 bucket name`은(는) Adobe Brand Visibility 구성 페이지의 **버킷 이름**&#x200B;입니다. ![버킷 이름](/help/overview/assets/log-forwarding/imperva/imperva-bucket-name.png) 로그 폴더는 Adobe Brand Visibility 구성 페이지의 **경로**&#x200B;입니다. ![경로](/help/overview/assets/log-forwarding/imperva/imperva-path.png) |
+   | **경로** | 로그 파일이 저장되는 폴더의 위치입니다. `<Amazon S3 bucket name>/<log folder>` 형식을 사용합니다. 예: `MyBucket/MyImpervaLogFolder`. | `Amazon S3 bucket name`은 LLM Optimizer 구성 페이지의 **버킷 이름**&#x200B;입니다. ![버킷 이름](/help/overview/assets/log-forwarding/imperva/imperva-bucket-name.png) 로그 폴더는 Adobe Brand Visibility 구성 페이지의 **경로**&#x200B;입니다. ![경로](/help/overview/assets/log-forwarding/imperva/imperva-path.png) |
 
 5. **연결 테스트**&#x200B;를 클릭합니다. Imperva는 테스트 파일(실제 데이터 없음)을 지정된 폴더로 전송한 후 전송이 완료되면 제거되는 전체 테스트를 실행합니다.
 

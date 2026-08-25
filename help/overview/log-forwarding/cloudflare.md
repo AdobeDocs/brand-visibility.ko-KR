@@ -1,27 +1,18 @@
 ---
 title: 로그 전달 - Cloudflare
-description: Adobe Brand Visibility의 에이전트 트래픽 데이터 수집을 위해 Cloudflare에서 Adobe의 S3 버킷으로 CDN 로그를 전달하는 방법을 알아봅니다.
+description: Adobe Brand Visibility의 에이전틱 트래픽 데이터 수집을 위해 Cloudflare에서 Adobe의 S3 버킷으로 CDN 로그를 전달하는 방법에 대해 알아봅니다.
 feature: Agentic Traffic
 autotag-review: '2026-07-15T17:45:52.167Z'
 TQID: 'https://experienceleague.adobe.com/6D7Xe-ysQOSsNMONyart2HaTfdyQR64l0r3AeFNsOpI'
-product_v2:
-  - id: d830747e-f8f3-4fce-8eff-d53b333b1639
-feature_v2:
-  - id: d1956731-2adb-4bb7-8301-2b239254ac72
-  - id: e0828736-236a-487b-a478-5a635455eadc
-subfeature_v2:
-  - id: d23587d6-14d6-4e3f-9ee1-cc18623832e1
-  - id: e06fae5f-830b-4222-a469-b5e148d36465
-role_v2:
-  - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
-topic_v2:
-  - id: d3cdead0-685a-4489-9250-4bb709942f66
-  - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
-  - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
+product_v2: id: d830747e-f8f3-4fce-8eff-d53b333b1639
+feature_v2: id: d1956731-2adb-4bb7-8301-2b239254ac72id: e0828736-236a-487b-a478-5a635455eadc
+subfeature_v2: id: d23587d6-14d6-4e3f-9ee1-cc18623832e1id: e06fae5f-830b-4222-a469-b5e148d36465
+role_v2: id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
+topic_v2: id: d3cdead0-685a-4489-9250-4bb709942f66id: e1e0219c-f879-479f-8427-888ed2a6e9c2id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 388
-ht-degree: 64%
+ht-degree: 100%
 
 ---
 
@@ -30,11 +21,11 @@ ht-degree: 64%
 
 이 페이지에서는 에이전틱 트래픽 데이터 수집을 위해 Cloudflare에서 Adobe의 S3 버킷으로 CDN 로그를 전달하는 방법을 자세히 설명합니다. Adobe Brand Visibility CDN 구성 페이지를 사용하여 Adobe Brand Visibility에 온보딩합니다. 온보딩 프로세스가 완료되면 이 페이지에 제공된 단계를 따라 Cloudflare 대시보드 콘솔에서 로그 전달을 구성합니다.
 
-## 1단계: Adobe Brand Visibility에서 온보드 {#step-1}
+## 1단계: Adobe Brand Visibility에서 온보딩 {#step-1}
 
 Adobe Brand Visibility 페이지 [https://abv.adobe.com/](https://abv.adobe.com/)에서:
 
-1. **브랜드 관리**(으)로 이동합니다.
+1. **브랜드 관리**&#x200B;로 이동합니다.
 
 1. **CDN** 레이블을 클릭합니다.
 
@@ -85,7 +76,7 @@ Adobe Brand Visibility 페이지 [https://abv.adobe.com/](https://abv.adobe.com/
 
    위의 단계를 완료한 후 **계속**&#x200B;을 선택합니다.
 
-1. 소유권을 증명하기 위해 Cloudflare는 지정된 대상에 파일을 전송합니다. 토큰을 찾으려면 소유권 문제 파일의 **개요** 탭에서 **열기** 버튼을 클릭합니다. Adobe Brand Visibility CDN 구성 페이지에서 소유권 토큰을 복사한 다음 Cloudflare 대시보드에 붙여넣어 버킷에 대한 액세스를 확인합니다. 소유권 토큰을 입력하고 **계속**&#x200B;을 선택합니다.
+1. 소유권을 증명하기 위해 Cloudflare는 지정된 대상에 파일을 전송합니다. 토큰을 찾으려면 소유권 문제 파일의 **개요** 탭에서 **열기** 버튼을 클릭합니다. Adobe Brand Visibility CDN 구성 페이지에서 소유권 토큰을 복사한 다음 Cloudflare 대시보드에 붙여넣어 버킷에 대한 액세스 권한을 확인합니다. 소유권 토큰을 입력하고 **계속**&#x200B;을 선택합니다.
 
    <!--![Ownership token](/help/overview/assets/log-forwarding/cloudflare/cloudflare-ownership-token.png)-->
 

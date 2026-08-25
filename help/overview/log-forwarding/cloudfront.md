@@ -1,28 +1,18 @@
 ---
 title: 로그 전달 - CloudFront
-description: Adobe Brand Visibility의 에이전트 트래픽 데이터 수집을 위해 CloudFront에서 Adobe의 S3 버킷으로 CDN 로그를 전달하는 방법을 알아봅니다.
+description: Adobe Brand Visibility의 에이전틱 트래픽 데이터 수집을 위해 CloudFront에서 Adobe의 S3 버킷으로 CDN 로그를 전달하는 방법에 대해 알아봅니다.
 feature: Agentic Traffic
 autotag-review: '2026-07-15T17:47:22.372Z'
 TQID: 'https://experienceleague.adobe.com/0aPeInYmcNRZLHUdABG2cEpT-dXb6GhEMoNUqMLMusY'
-product_v2:
-  - id: d830747e-f8f3-4fce-8eff-d53b333b1639
-feature_v2:
-  - id: d1956731-2adb-4bb7-8301-2b239254ac72
-  - id: e0828736-236a-487b-a478-5a635455eadc
-subfeature_v2:
-  - id: d23587d6-14d6-4e3f-9ee1-cc18623832e1
-  - id: e69d5a42-0217-4ca5-9396-a9a826a170da
-  - id: e06fae5f-830b-4222-a469-b5e148d36465
-role_v2:
-  - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
-topic_v2:
-  - id: d3cdead0-685a-4489-9250-4bb709942f66
-  - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
-  - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
+product_v2: id: d830747e-f8f3-4fce-8eff-d53b333b1639
+feature_v2: id: d1956731-2adb-4bb7-8301-2b239254ac72id: e0828736-236a-487b-a478-5a635455eadc
+subfeature_v2: id: d23587d6-14d6-4e3f-9ee1-cc18623832e1id: e69d5a42-0217-4ca5-9396-a9a826a170daid: e06fae5f-830b-4222-a469-b5e148d36465
+role_v2: id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
+topic_v2: id: d3cdead0-685a-4489-9250-4bb709942f66id: e1e0219c-f879-479f-8427-888ed2a6e9c2id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 473
-ht-degree: 67%
+ht-degree: 100%
 
 ---
 
@@ -31,11 +21,11 @@ ht-degree: 67%
 
 이 페이지에서는 에이전틱 트래픽 데이터 수집을 위해 CloudFront에서 Adobe의 S3 버킷으로 CDN 로그를 전달하는 방법을 설명합니다. Adobe Brand Visibility CDN 구성 페이지를 사용하여 Adobe Brand Visibility에 온보딩합니다. 온보딩 프로세스가 완료되면 이 페이지에 제공된 단계를 따라 CloudFront 대시보드 콘솔에서 로그 전달을 구성합니다.
 
-## 1단계: Adobe Brand Visibility에서 온보드 {#step-1}
+## 1단계: Adobe Brand Visibility에서 온보딩 {#step-1}
 
 Adobe Brand Visibility 페이지 [https://abv.adobe.com/](https://abv.adobe.com/)에서:
 
-1. **브랜드 관리**(으)로 이동합니다.
+1. **브랜드 관리**&#x200B;로 이동합니다.
 
 1. **CDN** 레이블을 클릭합니다.
 
@@ -71,7 +61,7 @@ Adobe Brand Visibility 페이지 [https://abv.adobe.com/](https://abv.adobe.com/
 
 1. **추가**&#x200B;를 선택한 다음 로그를 수신할 서비스를 선택합니다(이 경우 **Amazon S3**).
 
-1. **대상**&#x200B;에 대해 리소스를 선택하거나 만듭니다. **버킷 이름**&#x200B;을 입력하세요. Adobe Brand Visibility CDN 구성 페이지에서 값을 복사할 수 있습니다.
+1. **대상**&#x200B;에 대해 리소스를 선택하거나 만듭니다. **버킷 이름**&#x200B;을 입력합니다. Adobe Brand Visibility CDN 구성 페이지에서 값을 복사할 수 있습니다.
 
    ![CloudFront 버킷 이름](/help/overview/assets/log-forwarding/cloudfront/cloudfront-bucket-name.png)
 
@@ -81,7 +71,7 @@ Adobe Brand Visibility 페이지 [https://abv.adobe.com/](https://abv.adobe.com/
 
      ![CloudFront 필드 선택](/help/overview/assets/log-forwarding/cloudfront/cloudfront-field-selection.png)
 
-   - **분할** — Adobe Brand Visibility 구성 페이지에서 **경로 접미사**&#x200B;를 복사합니다.
+   - **파티셔닝** — Adobe Brand Visibility 구성 페이지에서 **경로 접미사**&#x200B;를 복사합니다.
 
      ![CloudFront 파티셔닝](/help/overview/assets/log-forwarding/cloudfront/cloudfront-partitioning.png)
 
@@ -101,7 +91,7 @@ Adobe Brand Visibility 페이지 [https://abv.adobe.com/](https://abv.adobe.com/
 
 >[!NOTE]
 >
->아래 명령에서 배달 대상 ARN 값(`arn:aws:logs:us-east-1:222222222222:delivery-destination:cloudfront-delivery-destination`)을 Adobe Brand Visibility 구성 페이지의 **배달 대상 ARN** 값으로 바꿉니다.
+>아래 명령에서 게재 대상 ARN 값(`arn:aws:logs:us-east-1:222222222222:delivery-destination:cloudfront-delivery-destination`)을 Adobe Brand Visibility 구성 페이지의 **게재 대상 ARN** 값으로 바꿉니다.
 
 ![게재 대상 ARN](/help/overview/assets/log-forwarding/cloudfront/cloudfront-delivery-destination-arn.png)
 

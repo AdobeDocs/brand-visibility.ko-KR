@@ -1,26 +1,18 @@
 ---
 title: 제품 세부 사항 페이지 강화
-description: Adobe Brand Visibility이 AI 에이전트에서 카탈로그 데이터가 숨겨진 제품 페이지를 식별하는 방법과 Adobe Commerce에서 제공하는 에지 기반 최적화 및 제품 카탈로그 인사이트를 사용하여 해당 가시성을 복구하는 방법을 알아봅니다.
+description: Adobe Brand Visibility는 AI 에이전트에서 카탈로그 데이터가 숨겨진 제품 페이지를 식별하는 방법과 Adobe Commerce에서 제공하는 엣지 기반 최적화 및 제품 카탈로그 인사이트를 사용하여 해당 가시성을 복구하는 방법에 대해 알아봅니다.
 feature: Opportunities
 autotag-review: '2026-07-15T17:50:18.330Z'
 TQID: 'https://experienceleague.adobe.com/UINqU57uqqbNJE3cV6zK56hxCcAmRrMMv-esNEfxqKI'
-product_v2:
-  - id: d830747e-f8f3-4fce-8eff-d53b333b1639
-feature_v2:
-  - id: e1b649f0-0a61-46e4-9082-64d5cb2576c6
-  - id: ef4e63f5-cb4d-462d-bf9a-1f617edf2a3a
-subfeature_v2:
-  - id: a6256a78-8814-462c-9627-86699b39cee1
-role_v2:
-  - id: b69b2659-1057-424e-8fc5-ed9e016dc554
-topic_v2:
-  - id: a004cc84-67b9-4a33-a3a7-8ec7273ef4dc
-  - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
-  - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
+product_v2: id: d830747e-f8f3-4fce-8eff-d53b333b1639
+feature_v2: id: e1b649f0-0a61-46e4-9082-64d5cb2576c6id: ef4e63f5-cb4d-462d-bf9a-1f617edf2a3a
+subfeature_v2: id: a6256a78-8814-462c-9627-86699b39cee1
+role_v2: id: b69b2659-1057-424e-8fc5-ed9e016dc554
+topic_v2: id: a004cc84-67b9-4a33-a3a7-8ec7273ef4dcid: cdd65e7e-8839-44a2-bc21-0e03623b5dd1id: e1e0219c-f879-479f-8427-888ed2a6e9c2
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 1216
-ht-degree: 86%
+ht-degree: 100%
 
 ---
 
@@ -44,7 +36,7 @@ AI 에이전트는 완전히 이해할 수 있는 제품만 추천할 수 있습
 
 Adobe Commerce 카탈로그 에이전트는 변형, 더 깊은 제품 관계, 속성, 패싯, 카테고리 메타데이터 및 모든 제품 특성을 포함한 전체 제품 카탈로그 데이터를 읽습니다. 그런 다음 해당 상점 PDP에서 AI 에이전트가 실제로 액세스할 수 있는 것과 데이터를 비교합니다. 카탈로그 데이터가 AI 크롤러에서 숨겨져 있는 페이지는 에이전틱 트래픽 볼륨에 따라 우선순위가 지정된 **제안이 있는 URL** 테이블에 표시됩니다.
 
-영향을 받는 각 제품 페이지에 대해 Adobe Brand Visibility은 다음을 제공합니다.
+영향을 받는 각 제품 페이지에 대해 Adobe Brand Visibility는 다음을 제공합니다.
 
 - **AI 분석 미리보기** - 제품 변형, 크기 옵션, 재질 사양 및 호환성 세부 정보 등 복구 가능한 데이터 포인트 목록을 포함하여 AI 에이전트 보기에서 누락된 카탈로그 정보와 LLM 기반 제품 검색에 중요한 이유에 대한 전체 목록입니다.
 
@@ -70,9 +62,9 @@ Adobe Commerce 카탈로그 에이전트는 변형, 더 깊은 제품 관계, �
 
 >[!NOTE]
 >
->최적화를 배포하려면 (1) Adobe Brand Visibility을 Adobe Commerce에 연결하고 (2) Edge 온보딩 프로세스에서 최적화해야 합니다.
+>최적화를 배포하려면 (1) Adobe Brand Visibility를 Adobe Commerce에 연결하고 (2) Edge 온보딩 프로세스에서 최적화해야 합니다.
 
-Commerce 인스턴스가 아직 Adobe Brand Visibility에 연결되어 있지 않은 경우 강화 기능이 적용되기 전에 연결 설정으로 이동됩니다.
+Commerce 인스턴스가 아직 Adobe Brand Visibility에 연결되어 있지 않은 경우 보강 기능이 적용되기 전에 연결 설정으로 이동합니다.
 
 아직 온보딩하지 않은 경우 **최적화 배포**&#x200B;를 클릭하면 온보딩 프로세스로 이동합니다. Optimize at Edge 작동 방법, 지원되는 CDN 공급자 및 온보딩 프로세스에 대한 자세한 내용은 [Optimize at Edge](https://experienceleague.adobe.com/ko/docs/llm-optimizer/using/resources/optimize-at-edge/overview#what-is-optimize-at-edge) 페이지를 참조하십시오.
 
@@ -88,7 +80,7 @@ Frescopa 데모 환경을 사용하여 제품 세부 정보 페이지 보강 기
 
 **AI 에이전트에서 제품 카탈로그 데이터를 숨기는 이유는 무엇입니까?**
 
-Commerce 상점은 사람 쇼핑객들을 위해 빌드되었습니다. 제품 특성, 변형, 크기 옵션, 재질 세부 정보 및 기타 기술 사양은 종종 탭, 축소 가능한 패널, 팝업 모달, 링크 및 쇼핑 마법사와 같은 JavaScript 기반 상호 작용을 통해 표면화됩니다. AI 에이전트는 제품 세부 정보 페이지의 깊이를 구문 분석하지 않으므로, 이 모든 데이터는 제품 카탈로그에 완전히 존재하더라도 LLM 크롤러에게 표시되지 않습니다. 그 결과 AI 에이전트가 사용 가능한 실제 제품 정보의 극히 일부를 기반으로 제품 추천을 하게 됩니다.
+Commerce 상점은 사람 쇼핑객들을 위해 빌드되었습니다. 제품 특성, 변형, 크기 옵션, 재질 세부 정보 및 기타 기술 사양은 종종 탭, 축소 가능한 패널, 팝업 모달, 링크 및 쇼핑 마법사와 같은 JavaScript 기반 상호 작용을 통해 표면화됩니다. AI 에이전트는 제품 세부 정보 페이지의 깊이를 구문 분석하지 않으므로, 이 모든 데이터는 제품 카탈로그에 완전히 존재하더라도 LLM 크롤러에게 표시되지 않습니다. 그 결과 AI 에이전트가 사용 가능한 실제 제품 정보의 극히 일부를 기반으로 제품 추천을 합니다.
 
 **이 최적화는 어떤 유형의 제품 데이터를 복구합니까?**
 
@@ -100,8 +92,8 @@ Commerce 상점은 사람 쇼핑객들을 위해 빌드되었습니다. 제품 �
 
 **Commerce 카탈로그, CMS을 변경하거나 개발자를 참여시켜야 합니까?**
 
-아니요. 최적화는 CDN 에지 계층에서 적용되며, Adobe Commerce 카탈로그를 변경하거나 코드 배포 및 개발자 참여를 변경할 필요가 없습니다. Edge에서 최적화하기 위해 온보딩하면 Adobe Brand Visibility 인터페이스에서 직접 몇 분 안에 강화를 배포하고 롤백할 수 있습니다.
+아니요. 최적화는 CDN 에지 계층에서 적용되며, Adobe Commerce 카탈로그를 변경하거나 코드 배포 및 개발자 참여를 변경할 필요가 없습니다. Optimize at Edge에 온보딩하면 Adobe Brand Visibility 인터페이스에서 직접 보강 사항을 배포하고 분 단위로 롤백할 수 있습니다.
 
 **배포 후 제품 데이터가 변경되면 어떻게 됩니까?**
 
-제품 세부 사항 페이지 강화 기회를 위해 Adobe Brand Visibility은 낮은 캐시 TTL 설정을 사용하므로 Commerce 카탈로그의 모든 제품 업데이트가 몇 분 내에 새로 고침을 트리거합니다. AI 에이전트는 항상 사용 가능한 최신 제품 데이터를 받습니다.
+제품 세부 정보 페이지 보강 기회를 위해 Adobe Brand Visibility는 낮은 캐시 TTL 설정을 사용하므로 Commerce 카탈로그의 모든 제품 업데이트가 몇 분 내에 새로 고침을 트리거합니다. AI 에이전트는 항상 사용 가능한 최신 제품 데이터를 받습니다.

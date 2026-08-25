@@ -1,27 +1,18 @@
 ---
 title: 로그 전달 - Fastly
-description: Adobe Brand Visibility의 에이전트 트래픽 데이터 수집을 위해 CDN 로그를 Fastly에서 Adobe의 S3 버킷으로 전달하는 방법을 알아봅니다.
+description: Adobe Brand Visibility의 에이전틱 트래픽 데이터 수집을 위해 Fastly에서 Adobe의 S3 버킷으로 CDN 로그를 전달하는 방법에 대해 알아봅니다.
 feature: Agentic Traffic
 autotag-review: '2026-07-15T17:51:11.580Z'
 TQID: 'https://experienceleague.adobe.com/HPUxzfbvA4DtdNmjgTMvVVv-WqtjPcAUeZmg8JdvL-s'
-product_v2:
-  - id: d830747e-f8f3-4fce-8eff-d53b333b1639
-feature_v2:
-  - id: d1956731-2adb-4bb7-8301-2b239254ac72
-  - id: e0828736-236a-487b-a478-5a635455eadc
-subfeature_v2:
-  - id: d23587d6-14d6-4e3f-9ee1-cc18623832e1
-  - id: e06fae5f-830b-4222-a469-b5e148d36465
-role_v2:
-  - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
-topic_v2:
-  - id: d3cdead0-685a-4489-9250-4bb709942f66
-  - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
-  - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
+product_v2: id: d830747e-f8f3-4fce-8eff-d53b333b1639
+feature_v2: id: d1956731-2adb-4bb7-8301-2b239254ac72id: e0828736-236a-487b-a478-5a635455eadc
+subfeature_v2: id: d23587d6-14d6-4e3f-9ee1-cc18623832e1id: e06fae5f-830b-4222-a469-b5e148d36465
+role_v2: id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
+topic_v2: id: d3cdead0-685a-4489-9250-4bb709942f66id: e1e0219c-f879-479f-8427-888ed2a6e9c2id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 390
-ht-degree: 72%
+ht-degree: 100%
 
 ---
 
@@ -30,11 +21,11 @@ ht-degree: 72%
 
 이 페이지에서는 에이전틱 트래픽 데이터 수집을 위해 Fastly에서 Adobe의 S3 버킷으로 CDN 로그를 전달하는 방법을 설명합니다. Adobe Brand Visibility CDN 구성 페이지를 사용하여 Adobe Brand Visibility에 온보딩합니다. 온보딩 프로세스가 완료되면 이 페이지에 제공된 단계를 따라 Fastly 웹 콘솔에서 로그 전달을 구성합니다.
 
-## 1단계: Adobe Brand Visibility에서 온보드 {#step-1}
+## 1단계: Adobe Brand Visibility에서 온보딩 {#step-1}
 
 Adobe Brand Visibility 페이지 [https://abv.adobe.com/](https://abv.adobe.com/)에서:
 
-1. **브랜드 관리**(으)로 이동합니다.
+1. **브랜드 관리**&#x200B;로 이동합니다.
 
 1. **CDN** 레이블을 클릭합니다.
 
@@ -64,7 +55,7 @@ Adobe Brand Visibility 페이지 [https://abv.adobe.com/](https://abv.adobe.com/
 | **로그 형식** | 아래의 **로그 형식 문자열** 섹션에 표시된 로그 형식 문자열을 사용합니다. |
 | **타임스탬프 형식** | `%Y-%m-%dT%H:%M:%S.000` |
 | **버킷 이름** | Adobe Brand Visibility 구성 페이지에서 **버킷 이름**&#x200B;을 복사합니다. ![버킷 이름](/help/overview/assets/log-forwarding/fastly/fastly-bucket-name.png) |
-| **도메인** | Adobe Brand Visibility 구성 페이지에서 **도메인 이름**&#x200B;을(를) 복사합니다. ![도메인 이름](/help/overview/assets/log-forwarding/fastly/fastly-domain-name.png) |
+| **도메인** | Adobe Brand Visibility 구성 페이지에서 **도메인 이름**&#x200B;을 복사합니다. ![도메인 이름](/help/overview/assets/log-forwarding/fastly/fastly-domain-name.png) |
 | **액세스 방법** | **사용자 자격 증명** |
 | **사용자 자격 증명** | Adobe Brand Visibility 구성 페이지에서 **액세스 키** 및 **암호 키**&#x200B;를 복사합니다. ![액세스 키](/help/overview/assets/log-forwarding/common/access-keys.png) |
 | **기간** | `300` |
@@ -83,7 +74,7 @@ Adobe Brand Visibility 페이지 [https://abv.adobe.com/](https://abv.adobe.com/
 
 | 필드 | 설명 |
 | --- | --- |
-| **경로** | Adobe Brand Visibility 구성 페이지에서 **경로**&#x200B;을(를) 복사합니다. ![경로](/help/overview/assets/log-forwarding/fastly/fastly-path.png) |
+| **경로** | Adobe Brand Visibility 구성 페이지에서 **경로**&#x200B;를 복사합니다. ![경로](/help/overview/assets/log-forwarding/fastly/fastly-path.png) |
 | **로그 라인 형식 선택** | 비어 있음 |
 | **압축** | Gzip |
 | **중복 수준** | 표준 |

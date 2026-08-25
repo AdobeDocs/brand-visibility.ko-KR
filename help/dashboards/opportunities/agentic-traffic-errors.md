@@ -1,28 +1,18 @@
 ---
 title: 에이전틱 트래픽 오류
-description: Adobe Brand Visibility이 AI 에이전트가 사이트에서 발생하는 HTTP 오류를 탐지하는 방법과 이를 수정하여 콘텐츠 접근성 및 AI 가시성을 향상시키는 방법을 알아봅니다.
+description: Adobe Brand Visibility가 사이트를 크롤링한 AI 에이전트가 발생하는 HTTP 오류를 감지하는 방법과 콘텐츠 접근성과 AI 가시성을 향상시키는 방법에 대해 알아봅니다.
 feature: Opportunities
 autotag-review: '2026-07-15T17:28:13.287Z'
 TQID: 'https://experienceleague.adobe.com/PWMllnv-p7VBlmv6bZ8jUQtLPSGW3jMH3RuikgyRKKw'
-product_v2:
-  - id: d830747e-f8f3-4fce-8eff-d53b333b1639
-feature_v2:
-  - id: e0828736-236a-487b-a478-5a635455eadc
-  - id: e1b649f0-0a61-46e4-9082-64d5cb2576c6
-subfeature_v2:
-  - id: e06fae5f-830b-4222-a469-b5e148d36465
-  - id: e0ec491f-fe51-42b6-801c-1c0dfcc0e64f
-role_v2:
-  - id: b69b2659-1057-424e-8fc5-ed9e016dc554
-topic_v2:
-  - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
-  - id: c1579802-ddd4-4214-8a91-97b2066abe11
-  - id: cc72dcf1-72e1-48cc-b434-e7c27d62d67c
-  - id: d095671a-1355-40aa-8b5f-06c33c68080b
+product_v2: id: d830747e-f8f3-4fce-8eff-d53b333b1639
+feature_v2: id: e0828736-236a-487b-a478-5a635455eadcid: e1b649f0-0a61-46e4-9082-64d5cb2576c6
+subfeature_v2: id: e06fae5f-830b-4222-a469-b5e148d36465id: e0ec491f-fe51-42b6-801c-1c0dfcc0e64f
+role_v2: id: b69b2659-1057-424e-8fc5-ed9e016dc554
+topic_v2: id: aa2f3246-cb95-4b30-8899-fdf7d73550ccid: c1579802-ddd4-4214-8a91-97b2066abe11id: cc72dcf1-72e1-48cc-b434-e7c27d62d67cid: d095671a-1355-40aa-8b5f-06c33c68080b
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 1052
-ht-degree: 81%
+ht-degree: 100%
 
 ---
 
@@ -48,11 +38,11 @@ ht-degree: 81%
 
 ## 작동 방식
 
-Adobe Brand Visibility은 Athena를 통해 CDN 로그를 쿼리하여 AI 에이전트 사용자 에이전트에 404, 403 또는 5xx 상태 코드를 반환하는 URL을 식별합니다. 사용자 에이전트에는 ChatGPT, Claude, Perplexity 및 Gemini가 포함됩니다. 감사당 최대 500개의 URL이 분석되고 트래픽 볼륨별로 순위가 지정됩니다. 감사는 기본적으로 매주 실행됩니다.
+Adobe Brand Visibility는 Athena를 통해 CDN 로그를 쿼리하여 AI 에이전트 사용자 에이전트에게 404, 403 또는 5xx 상태 코드를 반환하는 URL을 식별합니다. 사용자 에이전트에는 ChatGPT, Claude, Perplexity 및 Gemini가 포함됩니다. 감사당 최대 500개의 URL이 분석되고 트래픽 볼륨별로 순위가 지정됩니다. 감사는 기본적으로 매주 실행됩니다.
 
-긍정 오류 및 부실 데이터를 필터링하기 위해 표시되기 전에 URL의 유효성을 검사합니다. Adobe Brand Visibility은 각 URL을 다시 테스트하여 현재 상태를 확인하고 AI 에이전트 응답과 사람 브라우저 응답을 비교하여 웹 크롤러 관련 문제를 식별합니다.
+긍정 오류 및 부실 데이터를 필터링하기 위해 표시되기 전에 URL의 유효성을 검사합니다. Adobe Brand Visibility는 각 URL을 재테스트하여 현재 상태를 확인하고 AI 에이전트 응답을 사람 브라우저 응답과 비교하여 크롤러 관련 문제를 식별합니다.
 
-**404 오류**&#x200B;의 경우 AI 기반의 제안입니다. 따라서 Adobe Brand Visibility은 깨진 URL의 구조 및 콘텐츠를 분석하여 사용자 의도를 유지하는 대체 URL을 추천하고 신뢰도 점수 및 권장 사항을 설명하는 근거를 제공합니다.
+**404 오류**&#x200B;의 경우 AI 기반의 제안입니다. 따라서 Adobe Brand Visibility는 깨진 URL의 구조 및 콘텐츠를 분석하여 사용자 의도를 유지하는 대체 URL을 추천하고 신뢰도 점수 및 권장 사항을 설명하는 근거를 제공합니다.
 
 **403 및 5xx 오류**&#x200B;의 경우 제안은 템플릿을 기반으로 하며 각 오류 유형에 대한 타기팅된 지침을 제공합니다.
 
@@ -114,11 +104,11 @@ Frescopa 데모 환경을 사용하여 에이전틱 트래픽 오류 기회를 �
 
 **403 오류가 AI 에이전트에만 영향을 주고 사람 방문자에게는 영향을 주지 않는 이유는 무엇입니까?**
 
-일부 보안 구성 또는 액세스 제어 설정은 사람 방문자가 정상적으로 액세스할 수 있는 콘텐츠에서 AI 에이전트 사용자 에이전트를 차단할 수 있습니다. Adobe Brand Visibility은 특히 AI 에이전트 응답과 사람 브라우저 응답을 비교하여 이러한 사례에 플래그를 지정합니다.
+일부 보안 구성 또는 액세스 제어 설정은 사람 방문자가 정상적으로 액세스할 수 있는 콘텐츠에서 AI 에이전트 사용자 에이전트를 차단할 수 있습니다. Adobe Brand Visibility는 특히 AI 에이전트 응답과 사람 브라우저 응답을 비교하여 이러한 사례에 플래그를 지정합니다.
 
 **긍정 오류는 어떻게 필터링됩니까?**
 
-Adobe Brand Visibility은 URL을 제안으로 표시하기 전에 URL을 다시 테스트하여 현재 상태를 확인하고 AI 에이전트 응답을 사람 브라우저 응답과 비교하여 웹 크롤러 관련 문제를 식별합니다. 더 이상 오류를 반환하지 않는 URL은 표시되지 않습니다.
+Adobe Brand Visibility는 URL을 재테스트하여 현재 상태를 확인한 후 제안으로 표시하고 AI 에이전트의 응답을 사람 브라우저의 응답과 비교하여 크롤러 관련 문제를 식별합니다. 더 이상 오류를 반환하지 않는 URL은 표시되지 않습니다.
 
 **분석이 얼마나 자주 업데이트됩니까?**
 
@@ -126,4 +116,4 @@ Adobe Brand Visibility은 URL을 제안으로 표시하기 전에 URL을 다시 
 
 **모니터링되는 AI 에이전트는 무엇입니까?**
 
-Adobe Brand Visibility은 ChatGPT, Claude, Perplexity 및 Gemini 웹 크롤러를 포함하여 감지된 모든 AI 에이전트 사용자 에이전트 패턴에서 오류 응답을 모니터링합니다.
+Adobe Brand Visibility는 ChatGPT, Claude, Perplexity 및 Gemini 크롤러를 포함하여 감지된 모든 AI 에이전트 사용자 에이전트 패턴에서 오류 응답을 모니터링합니다.

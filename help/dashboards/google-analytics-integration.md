@@ -1,63 +1,58 @@
 ---
 title: Google Analytics 통합
-description: Google Analytics 4를 Adobe Brand Visibility과 연결하여 참조 트래픽 대시보드에서 AI 기반 검색, 사이트 참여 및 비즈니스 결과를 측정하는 방법에 대해 알아봅니다.
+description: Google Analytics 4를 Adobe Brand Visibility와 연결하여 참조 트래픽 대시보드에서 AI 기반 검색, 사이트 참여 및 비즈니스 결과를 측정하는 방법에 대해 알아봅니다.
 feature: Referral Traffic
 autotag-review: '2026-07-15T17:51:53.586Z'
 TQID: 'https://experienceleague.adobe.com/SvWn3W6hpVsWNzfWdJFvPs94lwlKX4ufjjcXKM-6xIc'
-product_v2:
-  - id: d830747e-f8f3-4fce-8eff-d53b333b1639
-feature_v2:
-  - id: d1956731-2adb-4bb7-8301-2b239254ac72
-subfeature_v2:
-  - id: f5a6cbd1-8a9a-4c79-a6db-ba46537f516e
-role_v2:
-  - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
-  - id: b69b2659-1057-424e-8fc5-ed9e016dc554
+product_v2: id: d830747e-f8f3-4fce-8eff-d53b333b1639
+feature_v2: id: d1956731-2adb-4bb7-8301-2b239254ac72
+subfeature_v2: id: f5a6cbd1-8a9a-4c79-a6db-ba46537f516e
+role_v2: id: c66ffd68-0f65-42bb-aa23-b4020f12e0bdid: b69b2659-1057-424e-8fc5-ed9e016dc554
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 1205
-ht-degree: 58%
+ht-degree: 100%
 
 ---
 
 
 # Google Analytics 통합
 
-Google Analytics 4(GA4) 통합은 Adobe Brand Visibility을 조직의 GA4 데이터와 연결하므로 ChatGPT, Gemini, Copilot, Claude 및 Perplexity와 같은 플랫폼에서 AI 기반 검색이 실제 웹 사이트 참여 및 비즈니스 성과로 변환되는 방식을 측정할 수 있습니다. GA4 속성에 연결한 후 Adobe Brand Visibility은 GA4 특성이 지정된 참조 트래픽, 참여 및 전환 지표를 해당 소스로 가져와서 **비즈니스 영향** 탭 아래의 **참조 트래픽** 대시보드에 표시합니다.
+Google Analytics 4(GA4) 통합은 Adobe Brand Visibility를 조직의 GA4 데이터와 연결하므로 ChatGPT, Gemini, Copilot, Claude 및 Perplexity와 같은 플랫폼에서 AI 기반 검색이 실제 웹 사이트 참여 및 비즈니스 성과로 전환되는 방식을 측정할 수 있습니다. GA4 속성을 연결한 후, Adobe Brand Visibility는 GA4 속성이 지정된 참조 트래픽, 참여 및 전환 지표를 해당 소스로 가져와서 **비즈니스 영향** 탭 아래의 **참조 트래픽** 대시보드에 표시합니다.
 
 >[!IMPORTANT]
 >
->GA4 통합은 유료 Adobe Brand Visibility 오퍼에 포함되어 있습니다. 무료 체험판을 사용하는 고객은 유료 오퍼로 업그레이드할 때까지 GA4에 연결할 수 없습니다.
+>GA4 통합은 유료 Adobe Brand Visibility 오퍼에 포함됩니다. 무료 체험판을 사용하는 고객은 유료 오퍼로 업그레이드할 때까지 GA4에 연결할 수 없습니다.
 
 ## 시작하기에 앞서 {#before-you-begin}
 
 연결을 완료하려면 다음이 필요합니다.
 
 * 연결하려는 GA4 속성에서 **뷰어** 이상의 액세스 권한을 가진 Google 계정. 속성 수준의 액세스 권한은 Google Analytics의 **관리 > 속성 액세스 관리**&#x200B;에서 관리됩니다.
-* Adobe Brand Visibility의 구성을 관리할 수 있는 권한입니다(그렇지 않으면 연결 단추가 표시되지만 비활성화됨).
+* Adobe Brand Visibility에서 구성을 관리할 수 있는 권한(그렇지 않으면 연결 버튼이 표시되지만 비활성화됨).
 * Adobe Brand Visibility 원본에서 팝업을 허용하는 브라우저 — Google 로그인 단계가 새 탭에서 열립니다.
 
-Google Cloud 프로젝트를 만들거나 서비스 계정을 생성하거나 JSON 키를 업로드하거나 속성 ID를 입력할 필요가 **없습니다**. Adobe Brand Visibility은 Google의 표준 OAuth 동의 화면을 통해 연결을 중개합니다.
+Google Cloud 프로젝트를 만들거나 서비스 계정을 생성하거나 JSON 키를 업로드하거나 속성 ID를 입력할 필요가 **없습니다**. Adobe Brand Visibility는 Google의 표준 OAuth 동의 화면을 통해 연결을 중개합니다.
 
 ## GA4를 참조 트래픽 대시보드에 연결 {#connect}
 
 연결 흐름은 [참조 트래픽](/help/dashboards/referral-traffic.md) 대시보드에서 다음과 같이 시작됩니다.
 
-1. Adobe Brand Visibility에서 **참조 트래픽**&#x200B;을(를) 엽니다.
+1. Adobe Brand Visibility에서 **참조 트래픽**&#x200B;을 엽니다.
 
 1. **비즈니스 영향** 탭을 엽니다.
 
-   ![비즈니스 영향 배너를 볼 수 있도록 연결](/help/dashboards/assets/referral-traffic-business-impact-connect.png)이 포함된 참조 트래픽, 비즈니스 영향 탭
+   ![참조 트래픽, 비즈니스 영향을 보려면 연결 배너가 있는 비즈니스 영향 탭](/help/dashboards/assets/referral-traffic-business-impact-connect.png)
 
-1. **Analytics에 연결**&#x200B;을 선택하면 **브랜드 관리 > Analytics**(으)로 자동 라우팅됩니다. 분석 공급자 선택기에서 **Google Analytics 4 연결**&#x200B;을 선택합니다.
+1. **Analytics에 연결**&#x200B;을 선택하면 **브랜드 관리 > Analytics**&#x200B;로 자동 라우팅됩니다. 분석 공급자 선택기에서 **Google Analytics 4 연결**&#x200B;을 선택합니다.
 
-   ![Adobe Analytics, Google Analytics 4 및 Customer Journey Analytics을 사용하는 브랜드 관리에서 Analytics 공급자 선택기](/help/dashboards/assets/brands-management-analytics-provider-picker.png)
+   ![브랜드 관리에 있는 분석 공급자 선택기: Adobe Analytics, Google Analytics 4 및 Customer Journey Analytics 포함](/help/dashboards/assets/brands-management-analytics-provider-picker.png)
 
 1. **계정 연결**&#x200B;을 선택합니다. Google 로그인 화면에 새 브라우저 탭이 열립니다.
 
 1. 연결할 GA4 속성에 액세스할 수 있는 Google 계정으로 로그인합니다. Google 메시지가 표시되면 `See and download your Google Analytics data` 권한(`analytics.readonly` 범위)을 승인합니다.
 
-1. Google은 계정이 액세스할 수 있는 GA4 속성이 나열된 Adobe Brand Visibility으로 돌아갑니다. 연결 및 제출할 속성을 선택합니다.
+1. Google은 사용자 계정이 액세스할 수 있는 GA4 속성이 나열된 Adobe Brand Visibility로 돌아갑니다. 연결 및 제출할 속성을 선택합니다.
 
 1. Adobe Brand Visibility 탭으로 돌아갑니다. 분석 탭은 완료된 연결을 자동으로 감지하며, GA4 카드에 **연결됨** 상태가 표시됩니다.
 
@@ -65,7 +60,7 @@ Google Cloud 프로젝트를 만들거나 서비스 계정을 생성하거나 JS
 
 GA4가 Adobe Brand Visibility에 연결되면 다음 상황이 발생합니다.
 
-* Adobe Brand Visibility은 **지난 4주 전체 일정**&#x200B;과 **현재 일정 주 누계**&#x200B;를 다시 채웁니다.
+* Adobe Brand Visibility가 **최근 4주** 및 **현재 주의 현재 시점**&#x200B;까지 데이터를 채웁니다.
 * 데이터를 채운 후 **전일 전체 데이터**&#x200B;를 끌어와 **매일** 데이터를 업데이트합니다.
 
 >[!NOTE]
@@ -78,11 +73,11 @@ GA4가 Adobe Brand Visibility에 연결되면 다음 상황이 발생합니다.
 
 ### 연결 모델
 
-통합에서는 Google의 표준 OAuth 2.0 사용자 위임 흐름을 사용합니다. Adobe Brand Visibility은 선택한 GA4 속성에 범위가 지정된 새로 고침 토큰을 저장하며, 이 토큰을 사용하면 Adobe Brand Visibility이 Google 계정에서 해지할 때까지 GA4 데이터 API를 대신(읽기 전용 액세스 권한 포함) 호출할 수 있습니다.
+통합에서는 Google의 표준 OAuth 2.0 사용자 위임 흐름을 사용합니다. Adobe Brand Visibility는 선택한 GA4 속성에 범위가 지정된 새로 고침 토큰을 저장하며, 이 토큰을 사용하면 사용자가 Google 계정을 해지할 때까지 Adobe Brand Visibility가 사용자를 대신하여 GA4 Data API(읽기 전용 액세스 권한 포함)를 호출할 수 있습니다.
 
 ### LLM 트래픽 식별 방법
 
-Adobe Brand Visibility은 GA4 자체가 LLM 플랫폼에 기여하는 세션에 대해서만 GA4에 요청합니다. 현재 이는 `sessionSourceMedium`이 `chatgpt`, `gemini.google.com`, `copilot.microsoft.com`, `claude`, `perplexity` 중 하나와 일치하는 세션입니다. 지원되는 LLM 소스 목록은 Adobe에서 유지 관리되며 시간이 지남에 따라 확장될 수 있습니다.
+Adobe Brand Visibility는 GA4 자체가 LLM 플랫폼에 제공한 세션만 GA4에 요청합니다. 현재 이는 `sessionSourceMedium`이 `chatgpt`, `gemini.google.com`, `copilot.microsoft.com`, `claude`, `perplexity` 중 하나와 일치하는 세션입니다. 지원되는 LLM 소스 목록은 Adobe에서 유지 관리되며 시간이 지남에 따라 확장될 수 있습니다.
 
 ### 수집되는 데이터 {#data-ingested}
 
@@ -110,9 +105,9 @@ Adobe Brand Visibility은 GA4 자체가 LLM 플랫폼에 기여하는 세션에 
 | `purchaseRevenue` | 구매 매출(USD) |
 | `totalRevenue` | 총 수익(USD) |
 
-### Adobe Brand Visibility에서 이 데이터를 사용하는 방법
+### Adobe Brand Visibility가 이 데이터를 사용하는 방법
 
-Adobe Brand Visibility은 이 데이터를 사용하여 Business Impact 대시보드의 페이지 수준 성과, 소스 분류, 국가 및 장치 분할 및 시간 트렌드를 채웁니다. 어떤 데이터도 모델을 교육하는 데 사용되거나 테넌트 외부에서 공유되지 않습니다.
+Adobe Brand Visibility는 이 데이터를 사용하여 비즈니스 영향 대시보드의 페이지 수준 성과, 소스 분류, 국가 및 디바이스 분할, 시간 트렌드를 채웁니다. 어떤 데이터도 모델을 교육하는 데 사용되거나 테넌트 외부에서 공유되지 않습니다.
 
 ### 수집되지 않는 정보
 
@@ -122,19 +117,19 @@ Adobe Brand Visibility은 이 데이터를 사용하여 Business Impact 대시�
 
 Q: 체험판 사용 중에 GA4 통합을 사용할 수 있습니까?
 
-아니요. 이 통합은 유료 Adobe Brand Visibility 고객만 사용할 수 있습니다.
+아니요. 통합은 유료 Adobe Brand Visibility 고객만 사용할 수 있습니다.
 
 Q: Google Cloud 프로젝트 또는 서비스 계정을 만들어야 합니까?
 
-아니요. 연결은 표준 Google 로그인입니다. Adobe Brand Visibility은 Adobe 측에서 Google OAuth 클라이언트를 관리합니다. GA4 속성에서 뷰어 액세스 권한이 있는 Google 계정만 있으면 됩니다.
+아니요. 연결은 표준 Google 로그인입니다. Adobe Brand Visibility는 Adobe 측의 Google OAuth 클라이언트를 관리합니다. GA4 속성에서 뷰어 액세스 권한이 있는 Google 계정만 있으면 됩니다.
 
 Q: 어떤 데이터가 수집 또는 저장됩니까?
 
-Adobe Brand Visibility은 원시 이벤트 수준 데이터가 아닌 조직에서 승인한 GA4 데이터 API의 집계된 지표와 함께 작동합니다.
+Adobe Brand Visibility는 원시 이벤트 수준 데이터가 아닌 조직에서 승인한 GA4 데이터 API의 집계된 지표를 사용합니다.
 
 Q: 데이터는 어떻게 수집됩니까?
 
-조직은 Adobe Brand Visibility에 선택한 속성에 대한 GA4 데이터 API를 쿼리하도록 권한을 부여합니다. LLM 소스에 해당하는 참조 트래픽은 이러한 API를 통해 사용됩니다.
+조직은 선택한 속성에 대한 GA4 데이터 API를 조회할 권한을 Adobe Brand Visibility에 부여합니다. LLM 소스에 해당하는 참조 트래픽은 이러한 API를 통해 사용됩니다.
 
 Q: 데이터가 얼마나 자주 업데이트됩니까?
 
@@ -166,8 +161,8 @@ Q: 내역 데이터가 채워집니까?
 
 Q: 연결을 끊거나 액세스를 취소할 수 있습니까?
 
-예, 언제든지 가능합니다. Adobe Brand Visibility의 GA4 카드에서 다른 계정 또는 속성에 다시 연결하거나 [https://myaccount.google.com/permissions](https://myaccount.google.com/permissions)에서 Google 계정에서 Adobe Brand Visibility의 액세스를 완전히 취소할 수 있습니다. 액세스 취소는 새 데이터 가져오기를 중지합니다. 이전에 수집된 집계 데이터는 Adobe Brand Visibility에 유지됩니다.
+예, 언제든지 가능합니다. Adobe Brand Visibility의 GA4 카드에서 다른 계정 또는 속성에 다시 연결하거나, [https://myaccount.google.com/permissions](https://myaccount.google.com/permissions)에서 Adobe Brand Visibility의 액세스를 Google 계정에서 완전히 취소할 수 있습니다. 액세스를 취소하면 새 데이터 가져오기가 중지됩니다. 이전에 수집된 집계 데이터는 Adobe Brand Visibility에 유지됩니다.
 
 Q: 내 GA4 속성은 연결되어 있지만 비즈니스 영향은 비어 있습니다. 그 이유는 무엇입니까?
 
-Adobe Brand Visibility은 GA4 자체가 지원하는 LLM 소스/미디어에 기여하는 세션만 가져옵니다(현재: ChatGPT, Gemini, Copilot, Claude, Perplexity). GA4 속성이 이러한 소스의 참조 세션을 표시된 시간 창에 아직 기록하지 않은 경우에는 연결이 정상 상태인 경우에도 대시보드가 비어 있습니다.
+Adobe Brand Visibility는 지원되는 LLM 소스/미디어에 GA4 자체가 제공하는 세션만 가져옵니다(현재: ChatGPT, Gemini, Copilot, Claude, Perplexity). GA4 속성이 이러한 소스의 참조 세션을 표시된 시간 창에 아직 기록하지 않은 경우에는 연결이 정상 상태인 경우에도 대시보드가 비어 있습니다.

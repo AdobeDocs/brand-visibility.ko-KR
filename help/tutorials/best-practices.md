@@ -1,40 +1,29 @@
 ---
-title: Adobe Brand Visibility 우수 사례
+title: Adobe Brand Visibility 모범 사례
 description: AI 검색에서 브랜드 가시성을 높이기 위한 LLM 최적화 모범 사례를 살펴보십시오. 콘텐츠 벤치마크 및 최적화에 대한 인사이트.
 feature: Best Practices, Agentic Traffic, Brand Presence
 autotag-review: '2026-07-15T17:43:32.482Z'
 TQID: 'https://experienceleague.adobe.com/-6jlC0LzPlLvJwhl07pgeT3BDbzeP-K7LrfyhepJ5UA'
-product_v2:
-  - id: d830747e-f8f3-4fce-8eff-d53b333b1639
-feature_v2:
-  - id: c898dfb2-0885-42fb-b2af-b2d756752646
-  - id: e0828736-236a-487b-a478-5a635455eadc
-subfeature_v2:
-  - id: e06fae5f-830b-4222-a469-b5e148d36465
-role_v2:
-  - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
-  - id: f8a45b24-4be7-4f1b-909b-60d06b483a20
-  - id: b69b2659-1057-424e-8fc5-ed9e016dc554
-topic_v2:
-  - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
-  - id: cc72dcf1-72e1-48cc-b434-e7c27d62d67c
-  - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
-  - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
+product_v2: id: d830747e-f8f3-4fce-8eff-d53b333b1639
+feature_v2: id: c898dfb2-0885-42fb-b2af-b2d756752646id: e0828736-236a-487b-a478-5a635455eadc
+subfeature_v2: id: e06fae5f-830b-4222-a469-b5e148d36465
+role_v2: id: c66ffd68-0f65-42bb-aa23-b4020f12e0bdid: f8a45b24-4be7-4f1b-909b-60d06b483a20id: b69b2659-1057-424e-8fc5-ed9e016dc554
+topic_v2: id: aa2f3246-cb95-4b30-8899-fdf7d73550ccid: cc72dcf1-72e1-48cc-b434-e7c27d62d67cid: cdd65e7e-8839-44a2-bc21-0e03623b5dd1id: e1e0219c-f879-479f-8427-888ed2a6e9c2
 source-git-commit: 1037f57d6d326d1ea64274af6817e13f8b6994a2
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 1725
-ht-degree: 87%
+ht-degree: 100%
 
 ---
 
 
-# Adobe Brand Visibility 우수 사례
+# Adobe Brand Visibility 모범 사례
 
 생성형 엔진 최적화(GEO) 또는 응답 엔진 최적화(AEO) 또는 AI 최적화(AIO)라고도 하는 LLM 최적화는 ChatGPT, Perplexity, Copilot, Gemini 및 기타 LLM 기반 어시스턴트를 통해 AI 생성 응답 내에서 브랜드와 콘텐츠를 보고 신뢰할 수 있으며 검색할 수 있도록 하는 방법입니다.
 
-기존의 SEO가 1페이지 순위를 차지하는 데 도움이 되었다면 LLM 최적화는 응답 엔진 내에서 AI 인용과 가시성을 확보하는 데 도움이 됩니다. Adobe Brand Visibility을 사용하면 응답 엔진 내에서 브랜드의 가시성을 측정하고 향상시킬 수 있습니다.
+기존의 SEO가 1페이지 순위를 차지하는 데 도움이 되었다면 LLM 최적화는 응답 엔진 내에서 AI 인용과 가시성을 확보하는 데 도움이 됩니다. Adobe Brand Visibility를 사용하면 응답 엔진 내부에서 브랜드의 가시성을 측정하고 향상시킬 수 있습니다.
 
-이 문서에서는 Adobe Brand Visibility을 사용하여 AI 기반 검색 환경에서 가시성과 영향력을 측정하고 개선하기 위한 모범 사례에 대해 설명합니다.
+이 문서에서는 Adobe Brand Visibility를 사용하여 AI 기반 검색 환경에서 가시성과 영향력을 측정하고 향상시키는 모범 사례를 설명합니다.
 
 * [LLM과 SEO: 주요 차이점](#key-differences)
 * [전략 캠페인 계획 수립](#strategic-campaign-planning)
@@ -104,7 +93,7 @@ LLM의 가시성은 브랜드가 AI 생성 응답에 얼마나 자주, 얼마나
 
 >[!TIP]
 >
->Adobe Brand Visibility은 [기회](/help/dashboards/opportunities-overview.md) 대시보드에서 온사이트 및 오프사이트 최적화 기회를 제안합니다. 이러한 기회는 사이트에 따라 다릅니다. 이러한 제안 중 대부분은 Adobe Brand Visibility을 사용하여 사이트에 직접 배포할 수 있습니다.
+>Adobe Brand Visibility는 [기회](/help/dashboards/opportunities-overview.md) 대시보드에서 온사이트 및 오프사이트 최적화 기회를 제안합니다. 이러한 기회는 사이트에 따라 다릅니다. 이러한 제안 중 상당수는 Adobe Brand Visibility를 사용하여 사이트에 직접 배포할 수 있습니다.
 
 다음은 몇 가지 최적화 모범 사례입니다.
 
@@ -136,7 +125,7 @@ LLM의 가시성은 브랜드가 AI 생성 응답에 얼마나 자주, 얼마나
 
 >[!TIP]
 >
->Adobe Brand Visibility은 [기회](/help/dashboards/opportunities-overview.md) 대시보드에서 온사이트 및 오프사이트 최적화 기회를 제안합니다. 이러한 기회는 사이트에 따라 다릅니다. 이러한 제안 중 대부분은 Adobe Brand Visibility을 사용하여 사이트에 직접 배포할 수 있습니다.
+>Adobe Brand Visibility는 [기회](/help/dashboards/opportunities-overview.md) 대시보드에서 온사이트 및 오프사이트 최적화 기회를 제안합니다. 이러한 기회는 사이트에 따라 다릅니다. 이러한 제안 중 상당수는 Adobe Brand Visibility를 사용하여 사이트에 직접 배포할 수 있습니다.
 
 
 주요 오프사이트 채널:
@@ -150,7 +139,7 @@ LLM의 가시성은 브랜드가 AI 생성 응답에 얼마나 자주, 얼마나
 모범 사례:
 
 * 오프사이트 공간 다변화
-* Adobe Brand Visibility을 사용하여 인용 여부를 모니터링합니다. [브랜드 가시성 보기](/help/dashboards/brand-visibility-overview.md)를 참조하세요.
+* Adobe Brand Visibility를 사용하여 인용 여부를 모니터링합니다. [Brand Visibility 보기](/help/dashboards/brand-visibility-overview.md)를 참조하십시오.
 * 오래된 콘텐츠를 업데이트하고 새로운 포함 기회를 찾습니다.
 * PR 및 소셜 팀과 조정합니다.
 * 기여가 편향되지 않고 유익한지 확인합니다.
@@ -159,7 +148,7 @@ LLM의 가시성은 브랜드가 AI 생성 응답에 얼마나 자주, 얼마나
 
 ## LLM 가시성 측정 및 변경 내용 추적
 
-브랜드가 AI 생성 응답에 어떻게 나타나는지 이해하는 것은 LLM을 최적화하는 데 필수적입니다. Adobe Brand Visibility은 가시성을 측정하고, 성능을 벤치마킹하고, 시간에 따른 개선 사항을 추적하는 구조화된 방법을 제공합니다
+브랜드가 AI 생성 응답에 어떻게 나타나는지 이해하는 것은 LLM을 최적화하는 데 필수적입니다. Adobe Brand Visibility는 가시성을 측정하고 성능을 벤치마크하며 시간이 지남에 따라 개선 사항을 추적하는 구조화된 방법을 제공합니다.
 
 다음 주요 지표를 추적합니다.
 
@@ -168,14 +157,14 @@ LLM의 가시성은 브랜드가 AI 생성 응답에 얼마나 자주, 얼마나
 * **감정:** 브랜드에 대한 언급이 긍정, 중립 또는 부정인지 여부.
 * **위치:** 브랜드가 응답에서 언급되는 위치(예: 첫 번째, 중간 또는 마지막).
 
-이러한 지표는 **가시성** 점수로 결합되므로 LLM 응답에서 브랜드의 존재감이 얼마나 강한지 알 수 있습니다. [브랜드 가시성 보기](/help/dashboards/brand-visibility-overview.md)를 참조하세요.
+이러한 지표는 **가시성** 점수로 결합되므로 LLM 응답에서 브랜드의 존재감이 얼마나 강한지 알 수 있습니다. [Brand Visibility 보기](/help/dashboards/brand-visibility-overview.md)를 참조하십시오.
 
 ### 추적 전략
 
 다음은 진행 상황을 모니터링하기 위해 수행할 수 있는 단계입니다.
 
 1. 현재 가시성을 벤치마크합니다.
-   * 브랜드가 언급되고 인용되는 빈도와 위치, Adobe Brand Visibility의 감정이 무엇인지 식별합니다. [브랜드 가시성 보기](/help/dashboards/brand-visibility-overview.md)를 참조하세요.
+   * 브랜드가 언급되고 인용되는 빈도와 위치, Adobe Brand Visibility의 감정이 무엇인지 식별합니다. [Brand Visibility 보기](/help/dashboards/brand-visibility-overview.md)를 참조하십시오.
    * 브랜드가 표시되는 프롬프트와 표시되지 않는 프롬프트를 분석합니다.
    * 경쟁 업체를 포함한 다른 브랜드와 가시성을 비교합니다([고객 구성 대시보드](/help/dashboards/customer-configuration.md)의 **다른 브랜드 추적**&#x200B;에서).
    * Reddit, Quora, Wikipedia와 같은 사용자 생성 플랫폼에서 가시성을 검토합니다. 플랫폼별 세그먼트(ChatGPT, Google AI 모드 등)
@@ -185,16 +174,16 @@ LLM의 가시성은 브랜드가 AI 생성 응답에 얼마나 자주, 얼마나
    * 가시성 점수가 급등하거나 하락하지 않도록 주의하십시오.
    * 브랜드 인식을 파악하기 위해 감정 트렌드를 분석합니다.
 1. 가시성을 트래픽, 참여 및 전환과 상호 연관시킵니다.
-   * 기여도 기능을 사용하여 가시성 향상을 트래픽, 참여 및 전환과 연결합니다. Adobe Brand Visibility의 속성 기능을 사용하면 가시성 지표(언급, 인용, 감정)의 개선 사항을 사이트 트래픽, 사용자 참여 및 전환과 같은 실제 비즈니스 결과에 연결할 수 있습니다. 이는 최적화 노력에 대한 ROI를 입증합니다.
+   * 기여도 기능을 사용하여 가시성 향상을 트래픽, 참여 및 전환과 연결합니다. Adobe Brand Visibility의 기여도 기능은 가시성 지표(언급, 인용, 감정)의 개선을 사이트 트래픽, 사용자 참여도, 전환과 같은 실제 비즈니스 결과와 연결할 수 있습니다. 이는 최적화 노력에 대한 ROI를 입증합니다.
    * 에이전틱 및 참조 트래픽의 변화를 추적하여 최적화 ROI를 검증합니다.
 1. 콘텐츠 개선
-   * Adobe Brand Visibility의 [기회 대시보드](/help/dashboards/opportunities-overview.md)를 사용하여 사이트를 식별하고 특히 권장되는 즉각적인 변경을 수행합니다. [기회](/help/dashboards/opportunities-overview.md)를 참조하십시오(그런 다음 결과 측정). 기회 섹션을 정기적으로 검토하고 제공된 권장 사항에 대해 조치를 취합니다.
+   * Adobe Brand Visibility의 [기회 대시보드](/help/dashboards/opportunities-overview.md)를 사용하여 사이트를 식별하고 특히 권장되는 즉각적인 변경을 수행할 수 있습니다. [기회](/help/dashboards/opportunities-overview.md)를 참조하십시오(그런 다음 결과 측정). 기회 섹션을 정기적으로 검토하고 제공된 권장 사항에 대해 조치를 취합니다.
    * 가시성이 떨어지는 페이지의 우선순위를 지정합니다.
    * 웹 사이트 및 기타 콘텐츠를 업데이트하여 타기팅하려는 프롬프트와 더 관련성을 높입니다.
    * 사람이 흔히 묻는 질문에 답하는 FAQ를 페이지에 추가합니다.
    * LLM이 콘텐츠를 쉽게 찾고 읽을 수 있도록 하십시오. 차단된 페이지나 웹 사이트 코드의 문제와 같은 문제를 수정합니다.
    * Wikipedia와 Reddit과 같은 플랫폼에 대한 기여가 편향되지 않고 비상업적이며 가치를 더합니다.
-   * Adobe Brand Visibility을 사용하여 시간이 지남에 따라 가시성이 어떻게 변하는지를 추적합니다.
+   * Adobe Brand Visibility를 사용하여 시간이 지남에 따라 가시성이 어떻게 변하는지 추적합니다.
    * 경쟁 업체를 포함한 다른 브랜드들이 더 자주 언급되는 것을 발견하면 앞서가기 위해 전략을 조정합니다.
    * 사람들이 검색하고 묻는 내용에 맞게 콘텐츠를 계속 업데이트합니다.
 1. 인사이트를 기반으로 [오프사이트](#offsite-optimization---expanding-your-brand-footprint) 및 [온사이트](#onsite-optimization---strengthening-your-owned-content) 전략을 조정합니다.

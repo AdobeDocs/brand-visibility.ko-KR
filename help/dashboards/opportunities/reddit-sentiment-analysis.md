@@ -1,23 +1,18 @@
 ---
 title: Reddit 감정 분석
-description: Adobe Brand Visibility이 Reddit 스레드를 분석하여 AI 검색 결과에서 브랜드의 인식과 가시성을 개선하는 권장 사항을 표시하는 방법을 알아봅니다.
+description: Adobe Brand Visibility가 Reddit 스레드를 분석하여 AI 검색 결과에서 브랜드의 인식과 가시성을 향상시키는 권장 사항을 표시하는 방법에 대해 알아봅니다.
 feature: Opportunities
 autotag-review: '2026-07-15T18:05:47.495Z'
 TQID: 'https://experienceleague.adobe.com/trt7J6hxXtRdGat8Ohhd32JkwwIAJ26G8M98pBrN1CY'
-product_v2:
-  - id: d830747e-f8f3-4fce-8eff-d53b333b1639
-feature_v2:
-  - id: e1b649f0-0a61-46e4-9082-64d5cb2576c6
-subfeature_v2:
-  - id: fe92ae96-fc87-4fea-96a0-adc06310d4f4
-role_v2:
-  - id: b69b2659-1057-424e-8fc5-ed9e016dc554
-topic_v2:
-  - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
+product_v2: id: d830747e-f8f3-4fce-8eff-d53b333b1639
+feature_v2: id: e1b649f0-0a61-46e4-9082-64d5cb2576c6
+subfeature_v2: id: fe92ae96-fc87-4fea-96a0-adc06310d4f4
+role_v2: id: b69b2659-1057-424e-8fc5-ed9e016dc554
+topic_v2: id: e1e0219c-f879-479f-8427-888ed2a6e9c2
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 1165
-ht-degree: 95%
+ht-degree: 100%
 
 ---
 
@@ -42,7 +37,7 @@ Reddit 스레드가 브랜드 존재감 대시보드 프롬프트 세트에서 �
 
 ## 작동 방식
 
-Adobe Brand Visibility은 브랜드 존재감 대시보드 프롬프트 세트의 프롬프트에 대해 AI 시스템에서 인용한 Reddit 스레드를 모니터링합니다. 인용된 스레드가 감지되면 브랜드 언급, 감정, 언급 점유율 및 AI 인용에 대한 해당 스레드와 해당 댓글을 분석합니다. 브랜드 성과를 시장 경쟁업체와 비교하고, 감정을 유도하는 반복되는 주제를 식별하고, 인식 차이를 해결하기 위한 권장 사항을 생성합니다.
+Adobe Brand Visibility는 브랜드 존재감 대시보드 프롬프트 세트의 프롬프트에 대해 AI 시스템에서 인용한 Reddit 스레드를 모니터링합니다. 인용된 스레드가 감지되면 브랜드 언급, 감정, 언급 점유율 및 AI 인용에 대한 해당 스레드와 해당 댓글을 분석합니다. 브랜드 성과를 시장 경쟁업체와 비교하고, 감정을 유도하는 반복되는 주제를 식별하고, 인식 차이를 해결하기 위한 권장 사항을 생성합니다.
 
 프롬프트 세트에서 프롬프트에 대한 Reddit 스레드가 인용되지 않는 경우 이 기회는 대시보드에 표시되지 않습니다.
 

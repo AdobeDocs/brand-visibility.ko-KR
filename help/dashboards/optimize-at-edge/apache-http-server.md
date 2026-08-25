@@ -1,17 +1,14 @@
 ---
 title: Optimize at Edge - Apache HTTP 서버
-description: Adobe Brand Visibility의 Edge에서 최적화하기 위해 Apache HTTP Server(자체 호스팅 역방향 프록시) BYOCDN을 구성하는 방법에 대해 알아봅니다.
+description: Adobe Brand Visibility에서 Optimize at Edge를 위해 Apache HTTP 서버(자체 호스팅 역방향 프록시) BYOCDN을 구성하는 방법을 알아봅니다.
 feature: Opportunities
-product_v2:
-  - id: d830747e-f8f3-4fce-8eff-d53b333b1639
-feature_v2:
-  - id: d1956731-2adb-4bb7-8301-2b239254ac72
-subfeature_v2:
-  - id: d23587d6-14d6-4e3f-9ee1-cc18623832e1
+product_v2: id: d830747e-f8f3-4fce-8eff-d53b333b1639
+feature_v2: id: d1956731-2adb-4bb7-8301-2b239254ac72
+subfeature_v2: id: d23587d6-14d6-4e3f-9ee1-cc18623832e1
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 588
-ht-degree: 91%
+ht-degree: 100%
 
 ---
 
@@ -28,7 +25,7 @@ Apache 라우팅 규칙을 설정하기 전에 다음을 확인하십시오.
 
 * `proxy`, `proxy_http`, `ssl`, `rewrite`, `headers`, `env` 및 `setenvif` 모듈이 활성화된 Apache HTTP 서버 2.4 이상
 * Apache 구성(사이트의 `<VirtualHost>`)에 액세스하고 Apache를 다시 로드하는 기능입니다.
-* Adobe Brand Visibility UI에서 검색한 Edge Optimize API 키. 단계는 [API 키 검색](/help/dashboards/optimize-at-edge/retrieve-api-keys.md#production-api-key)을 참조하십시오.
+* Adobe Brand Visibility UI에서 가져온 Edge Optimize API 키 단계는 [API 키 검색](/help/dashboards/optimize-at-edge/retrieve-api-keys.md#production-api-key)을 참조하십시오.
 * (선택 사항) 스테이징 라우팅을 테스트하려면 [스테이징 API 키](/help/dashboards/optimize-at-edge/retrieve-api-keys.md#staging-api-key-optional)를 참조하십시오.
 
 ## 구성
@@ -47,7 +44,7 @@ Apache 라우팅 규칙을 설정하기 전에 다음을 확인하십시오.
 
 **2. 도메인 활성화 및 API 키(`domains.conf`)** 설정
 
-`domains.conf`를 편집하고 사용 설정 중인 도메인마다 한 줄을 추가합니다. 호스트를 도메인으로 바꾸고 `YOUR_API_KEY`을(를) Adobe Brand Visibility UI의 키로 바꿉니다. 목록에 없는 도메인은 변경 없이 원본으로 라우팅되므로 한 번에 하나의 도메인을 활성화할 수 있습니다.
+`domains.conf`를 편집하고 사용 설정 중인 도메인마다 한 줄을 추가합니다. 호스트를 도메인으로 바꾸고 `YOUR_API_KEY`를 Adobe Brand Visibility UI의 키로 바꿉니다. 목록에 없는 도메인은 변경 없이 원본으로 라우팅되므로 한 번에 하나의 도메인을 활성화할 수 있습니다.
 
 ```
 SetEnvIfExpr "%{HTTP_HOST} =~ m#(?i)^(www\.)?example\.com(:\d+)?$#" OAE_DOMAIN_ENABLED=1 OAE_API_KEY=YOUR_API_KEY

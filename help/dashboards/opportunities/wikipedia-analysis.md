@@ -1,24 +1,18 @@
 ---
 title: Wikipedia 분석
-description: Adobe Brand Visibility이 회사의 Wikipedia를 분석하고 AI 검색 결과에서 브랜드 가시성을 개선하기 위한 권장 사항을 제공하는 방법에 대해 알아봅니다.
+description: Adobe Brand Visibility가 회사의 Wikipedia를 분석하고 AI 검색 결과에서 브랜드 가시성을 개선하기 위한 권장 사항을 제공하는 방법에 대해 알아봅니다.
 feature: Opportunities
 autotag-review: '2026-07-15T18:00:40.599Z'
 TQID: 'https://experienceleague.adobe.com/6hIopMgj9ZrnFAV3XqzS1XIotYtBZc4GTKlcLbl8uiU'
-product_v2:
-  - id: d830747e-f8f3-4fce-8eff-d53b333b1639
-feature_v2:
-  - id: e1b649f0-0a61-46e4-9082-64d5cb2576c6
-subfeature_v2:
-  - id: fe92ae96-fc87-4fea-96a0-adc06310d4f4
-role_v2:
-  - id: b69b2659-1057-424e-8fc5-ed9e016dc554
-topic_v2:
-  - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
-  - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
+product_v2: id: d830747e-f8f3-4fce-8eff-d53b333b1639
+feature_v2: id: e1b649f0-0a61-46e4-9082-64d5cb2576c6
+subfeature_v2: id: fe92ae96-fc87-4fea-96a0-adc06310d4f4
+role_v2: id: b69b2659-1057-424e-8fc5-ed9e016dc554
+topic_v2: id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1id: e1e0219c-f879-479f-8427-888ed2a6e9c2
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 984
-ht-degree: 88%
+ht-degree: 100%
 
 ---
 
@@ -41,7 +35,7 @@ Wikipedia 분석 기회는 AI를 사용하여 업계 경쟁업체에 대해 Wiki
 
 ## 작동 방식
 
-Adobe Brand Visibility은 회사의 위키백과 페이지를 삭제하고 비즈니스 카테고리에 따라 자동으로 식별된 업계 경쟁업체 세트와 비교합니다. 각 차원에 대해 업계 평균에 대한 차이를 계산하고 지원 데이터 소스와 함께 구체적인 우선순위가 지정된 권장 사항을 생성합니다.
+Adobe Brand Visibility는 회사의 Wikipedia 페이지를 삭제하고 비즈니스 카테고리에 따라 자동으로 식별된 업계 경쟁업체 세트와 비교합니다. 각 차원에 대해 업계 평균에 대한 차이를 계산하고 지원 데이터 소스와 함께 구체적인 우선순위가 지정된 권장 사항을 생성합니다.
 
 결과는 **제안 및 지침**, **시장 비교** 및 **문서**&#x200B;의 세 가지 탭에 표시됩니다.
 
@@ -125,11 +119,11 @@ Wikipedia 페이지를 개선하면 ChatGPT(무료 및 유료), Google AI Overvi
 
 **Wikipedia 페이지를 어떻게 편집합니까?**
 
-Wikipedia를 편집하려면 [에디토리얼 지침](https://ko.wikipedia.org/wiki/Wikipedia:Editing_policy)에 따라 Wikipedia에서 직접 편집해야 합니다. Adobe Brand Visibility은 사용자가 필요한 특정 권장 사항과 데이터 소스를 제공합니다. 편집 내용은 위키백과에서 수행됩니다. 문서에 톤 문제가 플래그 지정된 경우 변경하기 전에 Wikipedia의 [보기 정책의 중립 관점](https://ko.wikipedia.org/wiki/Wikipedia:Neutral_point_of_view)을 검토합니다.
+Wikipedia를 편집하려면 [에디토리얼 지침](https://ko.wikipedia.org/wiki/Wikipedia:Editing_policy)에 따라 Wikipedia에서 직접 편집해야 합니다. Adobe Brand Visibility는 필요한 특정 권장 사항과 데이터 소스를 제공합니다. 편집 내용은 Wikipedia에서 수행됩니다. 문서에 톤 문제가 플래그 지정된 경우 변경하기 전에 Wikipedia의 [보기 정책의 중립 관점](https://ko.wikipedia.org/wiki/Wikipedia:Neutral_point_of_view)을 검토합니다.
 
 **Adobe Brand Visibility에서 바로 권장 사항을 적용할 수 있습니까?**
 
-직접 편집은 Wikipedia 자체에서 이루어져야 합니다. Adobe Brand Visibility은 수정할 사항, 수정 사항이 중요한 이유 및 변경 사항을 백업할 지원 소스를 찾을 수 있는 위치를 정확하게 알려줍니다.
+직접 편집은 Wikipedia 자체에서 이루어져야 합니다. Adobe Brand Visibility는 수정할 사항, 중요한 이유 및 변경 사항을 백업할 지원 소스를 찾을 수 있는 위치를 정확하게 알려 줍니다.
 
 **분석이 얼마나 자주 업데이트됩니까?**
 

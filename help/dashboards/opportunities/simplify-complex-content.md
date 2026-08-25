@@ -1,25 +1,18 @@
 ---
 title: 복잡한 콘텐츠 간소화
-description: Adobe Brand Visibility에서 AI 에이전트가 해석하기 어려운 고밀도 사본을 통해 트래픽이 많은 페이지를 식별하는 방법과 Edge에서 최적화로 간소화된 텍스트를 검토하고 배포하는 방법에 대해 알아봅니다.
+description: Adobe Brand Visibility에서 AI 에이전트가 해석하기 어려운 밀도 높은 사본을 통해 트래픽이 많은 페이지를 식별하는 방법과 Optimize at Edge로 간소화된 텍스트를 검토하고 배포하는 방법에 대해 알아봅니다.
 feature: Opportunities
 autotag-review: '2026-07-15T18:04:55.581Z'
 TQID: 'https://experienceleague.adobe.com/uMK9qeAGMNrtvR0TYbeg8SIOKlwKf4L5NIE9ZgsJaUw'
-product_v2:
-  - id: d830747e-f8f3-4fce-8eff-d53b333b1639
-feature_v2:
-  - id: e1b649f0-0a61-46e4-9082-64d5cb2576c6
-  - id: ef4e63f5-cb4d-462d-bf9a-1f617edf2a3a
-subfeature_v2:
-  - id: bbfc1b77-44c5-4fe8-b65f-ec160fe0d021
-role_v2:
-  - id: b69b2659-1057-424e-8fc5-ed9e016dc554
-topic_v2:
-  - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
-  - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
+product_v2: id: d830747e-f8f3-4fce-8eff-d53b333b1639
+feature_v2: id: e1b649f0-0a61-46e4-9082-64d5cb2576c6id: ef4e63f5-cb4d-462d-bf9a-1f617edf2a3a
+subfeature_v2: id: bbfc1b77-44c5-4fe8-b65f-ec160fe0d021
+role_v2: id: b69b2659-1057-424e-8fc5-ed9e016dc554
+topic_v2: id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1id: e1e0219c-f879-479f-8427-888ed2a6e9c2
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 789
-ht-degree: 89%
+ht-degree: 100%
 
 ---
 
@@ -42,7 +35,7 @@ ht-degree: 89%
 
 ## 작동 방식
 
-Adobe Brand Visibility은 높은 에이전트 트래픽을 수신하는 페이지와 콘텐츠 점수가 가독성 임계값 미만인 페이지를 식별한 다음 사본 재작성을 제안합니다. 각 페이지에 대해 다음 항목이 있습니다.
+Adobe Brand Visibility는 높은 에이전틱 트래픽을 수신하는 페이지와 콘텐츠 점수가 가독성 임계값 미만인 페이지를 식별한 다음 사본 재작성을 제안합니다. 각 페이지에 대해 다음 항목이 있습니다.
 
 **향상된 텍스트** - 페이지에 이미 있는 내용에 기반을 둔 단순화된 콘텐츠입니다.
 **미리보기** - 에이전틱 트래픽에 대한 이전 및 이후 비교입니다.
@@ -55,7 +48,7 @@ Adobe Brand Visibility은 높은 에이전트 트래픽을 수신하는 페이�
 
 - **행을 확장하여** 해당 페이지에 대한 **향상된 텍스트** 제안을 확인합니다.
 - 에이전틱 트래픽에 대한 이전 및 이후 비교를 **미리보기**&#x200B;합니다.
-- Adobe Brand Visibility 외부의 영업 기회를 해결한 경우 **고정으로 표시**.
+- Adobe Brand Visibility 외부에서 기회를 해결한 경우 **수정됨으로 표시**
 - 관련성이 없는 제안을 **무시**&#x200B;합니다.
 
 **보기**&#x200B;에는 **현재 제안**, **수정된 제안**(배포된 경우 **최적화** 상태) 및 **무시된 제안**&#x200B;이 포함됩니다. **수정된 제안**&#x200B;에서 **실시간 보기**&#x200B;를 사용하여 실시간 배포를 확인하고 언제든지 롤백할 수 있습니다.

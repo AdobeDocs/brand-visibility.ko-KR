@@ -1,33 +1,26 @@
 ---
 title: 대시보드 개요
-description: 이 문서에서는 Adobe Brand Visibility(이전 LLM Optimizer)의 각 대시보드에 대해 설명합니다. 각 링크를 클릭하여 해당 기능에 대해 자세히 알아보십시오.
+description: '이 문서에서는 Adobe Brand Visibility(이전 명칭: LLM Optimizer)의 각 대시보드에 대해 설명합니다. 기능에 대한 자세한 내용을 보려면 각 링크를 클릭하십시오.'
 feature: Onboarding
 autotag-review: '2026-07-15T17:49:14.691Z'
 TQID: 'https://experienceleague.adobe.com/tF7WvqcuYsu--kShNo215zbbVg1fFQg-TXLH-YHQw0c'
-product_v2:
-  - id: d830747e-f8f3-4fce-8eff-d53b333b1639
-feature_v2:
-  - id: a080bb92-ba2a-4e53-ba60-f5184d1a9e9a
-role_v2:
-  - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
-  - id: f8a45b24-4be7-4f1b-909b-60d06b483a20
-  - id: b69b2659-1057-424e-8fc5-ed9e016dc554
-topic_v2:
-  - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
-  - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
+product_v2: id: d830747e-f8f3-4fce-8eff-d53b333b1639
+feature_v2: id: a080bb92-ba2a-4e53-ba60-f5184d1a9e9a
+role_v2: id: c66ffd68-0f65-42bb-aa23-b4020f12e0bdid: f8a45b24-4be7-4f1b-909b-60d06b483a20id: b69b2659-1057-424e-8fc5-ed9e016dc554
+topic_v2: id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1id: e1e0219c-f879-479f-8427-888ed2a6e9c2
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 715
-ht-degree: 78%
+ht-degree: 100%
 
 ---
 
 
 # 대시보드 개요
 
-대시보드 개요를 시작합니다. Adobe Brand Visibility의 대시보드를 사용하면 마케터가 AI 검색 플랫폼 전반에서 브랜드 가시성 및 감정을 추적하고 최적화 기회를 식별하고 규범 변경을 구현하여 인용 및 성능을 향상시킬 수 있습니다.
+대시보드 개요를 시작합니다. Adobe Brand Visibility의 대시보드를 통해 마케터는 AI 검색 플랫폼 전반에서 브랜드 가시성과 감정을 추적하고 최적화 기회를 식별하며 인용과 성능을 향상시키기 위한 규범적 변경 사항을 구현할 수 있습니다.
 
-주요 보기에는 AI 가시성, 프롬프트 관리, 브랜드 가시성, 에이전트 및 참조 트래픽, URL 검사기, 기회, 브랜드 관리 및 Collaboration 등이 있습니다.
+주요 보기에는 AI 가시성, 프롬프트 관리, 브랜드 가시성, 에이전틱 및 참조 트래픽, URL 관리자, 기회, 브랜드 관리, 공동 작업 등이 포함됩니다.
 
 <!--
 CARDS
@@ -104,7 +97,7 @@ CARDS
                     <p class="headline is-size-6 has-text-weight-bold">
                         <a href="./ai-visibility.md" target="_blank" rel="referrer" title="AI 가시성 대시보드">AI 가시성 대시보드</a>
                     </p>
-                    <p class="is-size-6">Semrush에서 제공하는 AI 가시성은 즉각적인 기준선을 제공하며 브랜드에 대한 실제 수요를 볼 수 있도록 해줍니다.</p>
+                    <p class="is-size-6">Semrush에서 제공하는 AI 가시성은 즉각적인 기준선을 제시하며 브랜드에 대한 실제 수요를 파악할 수 있게 해줍니다.</p>
                 </div>
                 <a href="./ai-visibility.md" target="_blank" rel="referrer" class="spectrum-Button spectrum-Button--outline spectrum-Button--primary spectrum-Button--sizeM" style="align-self: flex-start; margin-top: 1rem;">
                     <span class="spectrum-Button-label has-no-wrap has-text-weight-bold">자세히 알아보기</span>
@@ -127,7 +120,7 @@ CARDS
                     <p class="headline is-size-6 has-text-weight-bold">
                         <a href="./prompt-management.md" target="_blank" rel="referrer" title="프롬프트 관리 대시보드">프롬프트 관리 대시보드</a>
                     </p>
-                    <p class="is-size-6">프롬프트 전략 대시보드에서는 프롬프트를 권장하고 프롬프트 라이브러리 대시보드에서는 프롬프트를 관리할 수 있습니다.</p>
+                    <p class="is-size-6">프롬프트 전략 대시보드는 프롬프트를 추천하며, 프롬프트 라이브러리 대시보드를 통해 프롬프트를 관리할 수 있습니다.</p>
                 </div>
                 <a href="./prompt-management.md" target="_blank" rel="referrer" class="spectrum-Button spectrum-Button--outline spectrum-Button--primary spectrum-Button--sizeM" style="align-self: flex-start; margin-top: 1rem;">
                     <span class="spectrum-Button-label has-no-wrap has-text-weight-bold">자세히 알아보기</span>
@@ -148,7 +141,7 @@ CARDS
             <div class="card-content is-padded-small" style="display: flex; flex-direction: column; flex-grow: 1; justify-content: space-between;">
                 <div class="top-card-content">
                     <p class="headline is-size-6 has-text-weight-bold">
-                        <a href="./brand-visibility-overview.md" target="_blank" rel="referrer" title="브랜드 가시성 대시보드">대시보드 브랜드 가시성</a>
+                        <a href="./brand-visibility-overview.md" target="_blank" rel="referrer" title="브랜드 가시성 대시보드">브랜드 가시성 대시보드</a>
                     </p>
                     <p class="is-size-6">감정 분석 및 다른 브랜드 벤치마크를 포함하여 LLM 검색 플랫폼에서 브랜드가 어떻게 표시되는지 추적합니다.</p>
                 </div>
@@ -288,7 +281,7 @@ CARDS
                     <p class="headline is-size-6 has-text-weight-bold">
                         <a href="./customer-configuration.md" target="_blank" rel="referrer" title="브랜드 관리 대시보드">브랜드 관리 대시보드</a>
                     </p>
-                    <p class="is-size-6">조직이 Adobe Brand Visibility에서 브랜드를 관리하고 CDN 및 통합을 구성할 수 있습니다.</p>
+                    <p class="is-size-6">조직이 Adobe Brand Visibility에서 브랜드를 관리하고 CDN 및 통합을 구성할 수 있게 해줍니다.</p>
                 </div>
                 <a href="./customer-configuration.md" target="_blank" rel="referrer" class="spectrum-Button spectrum-Button--outline spectrum-Button--primary spectrum-Button--sizeM" style="align-self: flex-start; margin-top: 1rem;">
                     <span class="spectrum-Button-label has-no-wrap has-text-weight-bold">자세히 알아보기</span>
