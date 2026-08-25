@@ -1,33 +1,18 @@
 ---
 title: Optimize at Edge
-description: 작성 변경 작업 없이 CDN 에지에서 Adobe Brand Visibility의 최적화를 제공하는 방법에 대해 알아봅니다.
+description: CDN 엣지에서 작성 변경 없이 Adobe Brand Visibility로 최적화를 제공하는 방법에 대해 알아봅니다.
 feature: Opportunities
 autotag-review: '2026-07-15T18:10:00.249Z'
 TQID: 'https://experienceleague.adobe.com/nRq5punuSnNb4XXIJzkO1NGF66tsyN1rdt-O9dd8tmU'
-product_v2:
-  - id: d830747e-f8f3-4fce-8eff-d53b333b1639
-feature_v2:
-  - id: d1956731-2adb-4bb7-8301-2b239254ac72
-  - id: e1b649f0-0a61-46e4-9082-64d5cb2576c6
-  - id: ef4e63f5-cb4d-462d-bf9a-1f617edf2a3a
-subfeature_v2:
-  - id: bbfc1b77-44c5-4fe8-b65f-ec160fe0d021
-  - id: a6256a78-8814-462c-9627-86699b39cee1
-  - id: e0ec491f-fe51-42b6-801c-1c0dfcc0e64f
-  - id: fe92ae96-fc87-4fea-96a0-adc06310d4f4
-role_v2:
-  - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
-  - id: f8a45b24-4be7-4f1b-909b-60d06b483a20
-  - id: b69b2659-1057-424e-8fc5-ed9e016dc554
-topic_v2:
-  - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
-  - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
-  - id: e9001ce2-5245-4a8e-8601-dd958009072f
-  - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
+product_v2: id: d830747e-f8f3-4fce-8eff-d53b333b1639
+feature_v2: id: d1956731-2adb-4bb7-8301-2b239254ac72id: e1b649f0-0a61-46e4-9082-64d5cb2576c6id: ef4e63f5-cb4d-462d-bf9a-1f617edf2a3a
+subfeature_v2: id: bbfc1b77-44c5-4fe8-b65f-ec160fe0d021id: a6256a78-8814-462c-9627-86699b39cee1id: e0ec491f-fe51-42b6-801c-1c0dfcc0e64fid: fe92ae96-fc87-4fea-96a0-adc06310d4f4
+role_v2: id: c66ffd68-0f65-42bb-aa23-b4020f12e0bdid: f8a45b24-4be7-4f1b-909b-60d06b483a20id: b69b2659-1057-424e-8fc5-ed9e016dc554
+topic_v2: id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1id: e1e0219c-f879-479f-8427-888ed2a6e9c2id: e9001ce2-5245-4a8e-8601-dd958009072fid: eddd9b14-83bd-4ff4-9072-54a4a484abb7
 source-git-commit: 40b366826935c6b760a6006f5bfce3775664e204
 workflow-type: tm+mt
 source-wordcount: 3288
-ht-degree: 86%
+ht-degree: 96%
 
 ---
 
@@ -38,11 +23,11 @@ ht-degree: 86%
 
 ## Optimize at Edge란 무엇입니까?
 
-Edge에서 최적화는 AI에게 친숙한 LLM 사용자 에이전트 변경 사항을 제공하는 Adobe Brand Visibility의 에지 기반 배포 기능입니다. 현재 컨텍스트에서 “Edge”는 최적화가 CDN 계층에서 적용됨을 의미합니다. CDN 계층에서 최적화를 제공하기 때문에 콘텐츠 관리 시스템(CMS)에서 작성 변경이 필요하지 않으므로 원본 CMS는 변경되지 않습니다. 이러한 분리를 통해 기존 게시 워크플로를 변경하지 않고 LLM 가시성을 향상시킬 수 있습니다. 에이전틱 트래픽만을 대상으로 하며, 사용자나 SEO 봇에는 영향을 미치지 않습니다. Adobe Brand Visibility이 페이지 최적화 기회를 감지하면 사용자가 CDN 에지에서 직접 수정 사항을 배포할 수 있습니다.
+Optimize at Edge는 Adobe Brand Visibility의 엣지 기반 배포 기능으로, LLM 사용자 에이전트에게 AI 친화적인 변경 사항을 제공합니다. 현재 컨텍스트에서 “Edge”는 최적화가 CDN 계층에서 적용됨을 의미합니다. CDN 계층에서 최적화를 제공하기 때문에 콘텐츠 관리 시스템(CMS)에서 작성 변경이 필요하지 않으므로 원본 CMS는 변경되지 않습니다. 이러한 분리를 통해 기존 게시 워크플로를 변경하지 않고 LLM 가시성을 향상시킬 수 있습니다. 에이전틱 트래픽만을 대상으로 하며, 사용자나 SEO 봇에는 영향을 미치지 않습니다. Adobe Brand Visibility가 페이지 최적화 기회를 감지하면 사용자는 CDN 엣지에 직접 수정 사항을 배포할 수 있습니다.
 
 Optimize at Edge는 복잡한 엔지니어링 노력이 필요한 기존 수정 사항에 대한 더 빠르고 효율적인 대안입니다. 앞서 언급했듯이, 한 번의 설정을 완료하면 변경 사항을 적용하기 위해 플랫폼 변경이나 긴 개발 주기가 필요하지 않습니다. 개발자의 참여 없이 몇 분 만에 향상된 사항을 게시할 수 있습니다. AI 에이전트용으로 웹 사이트를 최적화하는 비코드 방법입니다.
 
-Optimize at Edge는 마케팅, SEO, 콘텐츠 및 디지털 전략 팀의 비즈니스 사용자를 위해 설계되었습니다. 이를 통해 비즈니스 사용자는 Adobe Brand Visibility에서 기회 식별, 제안 사항 이해 및 수정 사항 간편한 배포와 같은 전체 여정을 완료할 수 있습니다. Optimize at Edge를 사용하면 사용자는 변경 사항을 미리 보고 CDN 에지에 빠르게 배포하여 최적화가 실행 중인지 확인할 수 있습니다. Adobe Brand Visibility 에코시스템에서 성능을 추적할 수 있습니다.
+Optimize at Edge는 마케팅, SEO, 콘텐츠 및 디지털 전략 팀의 비즈니스 사용자를 위해 설계되었습니다. 비즈니스 사용자는 기회 식별, 제안 이해, 수정 사항 간편 배포 등 Adobe Brand Visibility의 전체 여정을 완료할 수 있습니다. Optimize at Edge를 사용하면 사용자는 변경 사항을 미리 보고 CDN 엣지에 빠르게 배포하여 최적화가 실행 중인지 확인할 수 있습니다. 성능은 Adobe Brand Visibility 생태계에서 추적할 수 있습니다.
 
 ### 주요 이점
 
@@ -60,9 +45,9 @@ Optimize at Edge는 마케팅, SEO, 콘텐츠 및 디지털 전략 팀의 비즈
 
 <!--You should reach out to either your Adobe account team or the FDE team to start the onboarding process. Your IT or CDN team is also required to complete the pre-requisites and setup process. Additionally, you can also contact `llmo-at-edge@adobe.com` for further onboarding assistance.-->
 
-Adobe Brand Visibility 계정에서 온보딩 프로세스를 시작합니다.
+다음 단계를 따라 Adobe Brand Visibility 계정에서 온보딩 프로세스를 시작합니다.
 
-1. **브랜드 관리**(으)로 이동합니다.
+1. **브랜드 관리**&#x200B;로 이동합니다.
 
    ![브랜드 관리 — CDN 로그 전달](/help/assets/brand-centric-experience/brands-management-cdn.png)
 
@@ -78,7 +63,7 @@ IT/CDN 팀에 대한 요구 사항:
 * 페이지가 도메인 또는 CDN 수준에서 차단되지 않았는지 확인합니다.
 * CDN에서 Optimize at Edge 라우팅 규칙에 추가합니다.
 * CDN에 WAF 또는 Bot Manager 규칙이 있는 경우 `*AdobeEdgeOptimize/1.0*` 사용자 에이전트를 허용 목록에 추가합니다. 추가 확인이 필요한 경우 `x-edgeoptimize-fetcher-key` 헤더를 구성합니다. 아래의 각 BYOCDN 안내서에는 해당 단계가 포함되어 있습니다.
-* Adobe Brand Visibility 인터페이스에서 Edge 라우팅에서 최적화 를 확인합니다.
+* Adobe Brand Visibility 인터페이스에서 Optimize at Edge 라우팅을 확인합니다.
 
 다음 다이어그램은 Optimize at Edge를 사용한 BYOCDN 설정에서 요청이 전달되는 방식을 보여 줍니다.
 
@@ -103,7 +88,7 @@ IT/CDN 팀에 대한 요구 사항:
 
 >[!NOTE]
 >
->CDN 공급자가 위에 나열되어 있지 않거나 Adobe Brand Visibility UI에서 도메인 또는 이메일을 찾을 수 없는 경우 `abv-at-edge@adobe.com`에 연락하여 온보딩 지원을 받으십시오. 설정 구성이 완료되면 Adobe Brand Visibility에서 Edge 기회에 최적화를 위한 제안을 배포할 수 있습니다.
+>CDN 공급자가 위에 나열되어 있지 않거나 Adobe Brand Visibility UI에서 도메인이나 이메일을 찾을 수 없는 경우 `abv-at-edge@adobe.com`에 연락하여 온보딩 지원을 받으십시오. 설정 구성이 완료되면 Adobe Brand Visibility에서 Optimize at Edge 기회에 대한 제안을 배포할 수 있습니다.
 
 위의 각 CDN 설정 안내서는 에이전틱 트래픽이 올바르게 라우팅되고 있으며 사람 트래픽이 영향을 받지 않는지 확인하기 위한 자세한 검증 단계가 포함되어 있습니다.
 
@@ -125,7 +110,7 @@ IT/CDN 팀에 대한 요구 사항:
 
 [AI 콘텐츠 가시성 검사기](https://chromewebstore.google.com/detail/ai-content-visibility-che/jbjngahjjdgonbeinjlepfamjdmdcbcc) 브라우저 확장 프로그램은 LLM이 웹 페이지 콘텐츠 중 액세스할 수 있는 부분과 숨겨져 있는 부분을 보여 줍니다. 무료 독립형 진단 도구로 설계되었으며, 제품 라이선스나 설정이 필요하지 않습니다.
 
-한 번의 클릭으로 모든 사이트의 시스템 가독성을 평가할 수 있습니다. AI 에이전트가 보는 내용과 사람 사용자가 보는 내용을 나란히 비교하고 Adobe Brand Visibility을 사용하여 복구할 수 있는 콘텐츠의 양을 예측할 수 있습니다. 자세한 내용은 [AI가 웹 사이트를 읽을 수 있습니까?](https://business.adobe.com/blog/introducing-the-llm-optimizer-chrome-extension) 페이지를 참조하십시오.
+한 번의 클릭으로 모든 사이트의 시스템 가독성을 평가할 수 있습니다. AI 에이전트가 보는 내용과 사용자가 보는 내용을 나란히 비교하고 Adobe Brand Visibility를 사용하여 복구할 수 있는 콘텐츠의 양을 예측할 수 있습니다. 자세한 내용은 [AI가 웹 사이트를 읽을 수 있습니까?](https://business.adobe.com/blog/introducing-the-llm-optimizer-chrome-extension) 페이지를 참조하십시오.
 
 ## 기회 세부 정보
 
@@ -181,7 +166,7 @@ IT/CDN 팀에 대한 요구 사항:
 
 각 기회마다 에지에서 최적화를 미리 보고, 편집하고, 배포하고, 라이브를 보고, 롤백할 수 있습니다.
 
->[!VIDEO](https://video.tv.adobe.com/v/3477991/?captions=kor&learn=on&enablevpops)
+>[!VIDEO](https://video.tv.adobe.com/v/3477983/?learn=on&enablevpops)
 
 ### 미리보기
 
@@ -215,7 +200,7 @@ IT/CDN 팀에 대한 요구 사항:
 
 ## 추가 리소스
 
-Edge에서 최적화 기능에 대한 자세한 내용은 다음 재생 목록 [Adobe Brand Visibility — Edge에서 최적화](https://www.youtube.com/playlist?list=PLzbVcr6JHocVSMWBCaCw4xxjQ_VFVvFh0)를 참조하십시오.
+Optimize at Edge 기능에 대한 자세한 내용은 다음 재생 목록 [Adobe Brand Visibility — Optimize at Edge](https://www.youtube.com/playlist?list=PLzbVcr6JHocVSMWBCaCw4xxjQ_VFVvFh0)를 참조하십시오.
 
 ## 자주 묻는 질문
 
@@ -223,9 +208,9 @@ Q: 체험판 고객이 Edge에서 최적화를 시도할 수 있습니까?
 
 예. 체험판 고객은 하나의 최적화 기회에 액세스하여 이를 최대 10페이지에 배포할 수 있습니다. 기본적으로 이 기회는 AI 에이전트가 페이지 콘텐츠의 전체 버전에 액세스할 수 있는 콘텐츠 가시성 복구입니다.
 
-Q. 어떤 AI 플랫폼을 Edge에서 최적화로 타깃팅합니까?
+Q. Optimize at Edge는 어떤 AI 플랫폼을 목표로 합니까?
 
-Edge에서 최적화하면 LLM 트래픽의 가장 크고 가장 영향력 있는 부분을 다루는 ChatGPT, Perplexity 및 Claude에게 지원되는 기회를 제공합니다. AI 생태계가 발전함에 따라 의미 있는 고객 가치를 제공하는 추가적인 플랫폼에 대한 지원을 지속적으로 평가할 예정입니다.
+Optimize at Edge는 지원되는 기회를 ChatGPT, Perplexity 및 Claude에 전달하여 가장 크고 영향력 있는 LLM 트래픽 비중을 다룹니다. AI 생태계가 발전함에 따라 의미 있는 고객 가치를 제공하는 추가적인 플랫폼에 대한 지원을 지속적으로 평가할 예정입니다.
 
 <!--
 Q. What does "Edge" in Optimize at Edge mean?
@@ -243,7 +228,7 @@ The CDN is where the optimized version of the page is assembled and delivered to
 
 Q: 콘텐츠가 소스에서 업데이트되면 어떻게 됩니까?
 
-기본 소스 페이지가 변경되지 않는 한 캐시에서 최적화된 버전의 페이지를 제공합니다. 그러나 **콘텐츠 가시성 복구**&#x200B;를 위해 소스가 변경되면 시스템이 자동으로 새로 고침되므로 AI 에이전트는 항상 최신 콘텐츠를 수신합니다. 이는 사이트의 모든 콘텐츠 업데이트가 해당 창 내에서 새로운 최적화를 트리거하도록 낮은 캐시 TTL(Time to Live) 설정(분 단위)을 사용하기 때문입니다. **LLM 친화적 요약 추가**&#x200B;와 같은 콘텐츠 기회에 대해 Adobe Brand Visibility은 소스 페이지에서 변경 사항을 모니터링합니다. 변경 사항이 감지되면 에이전트가 볼 수 있는 페이지와 사람이 볼 수 있는 페이지 간의 콘텐츠 이동을 방지하기 위해 최적화를 일시 중지하고 사람이 검토할 수 있도록 플래그를 지정합니다. 업데이트를 탐지하기 위해 Adobe Brand Visibility은 원본 페이지의 `Last-Modified` HTTP 응답 헤더를 사용합니다. 페이지에 대한 최적화가 제공될 때마다 이 헤더를 확인하여 제안이 배포된 후 소스 콘텐츠가 변경되었는지 여부를 확인합니다. `Last-Modified` 헤더가 없으면 페이지가 업데이트되었음을 감지할 수 있는 신뢰할 수 있는 신호가 없으므로 최적화를 건너뜁니다.
+기본 소스 페이지가 변경되지 않는 한 캐시에서 최적화된 버전의 페이지를 제공합니다. 그러나 **콘텐츠 가시성 복구**&#x200B;를 위해 소스가 변경되면 시스템이 자동으로 새로 고침되므로 AI 에이전트는 항상 최신 콘텐츠를 수신합니다. 이는 사이트의 모든 콘텐츠 업데이트가 해당 창 내에서 새로운 최적화를 트리거하도록 낮은 캐시 TTL(Time to Live) 설정(분 단위)을 사용하기 때문입니다. **LLM 친화 요약 추가**&#x200B;와 같은 콘텐츠 기회를 위해 Adobe Brand Visibility는 소스 페이지에서 변경 사항을 모니터링합니다. 변경 사항이 감지되면 에이전트가 볼 수 있는 페이지와 사람이 볼 수 있는 페이지 간의 콘텐츠 이동을 방지하기 위해 최적화를 일시 중지하고 사람이 검토할 수 있도록 플래그를 지정합니다. 업데이트를 탐지하기 위해 Adobe Brand Visibility은 원본 페이지의 `Last-Modified` HTTP 응답 헤더를 사용합니다. 페이지에 대한 최적화가 제공될 때마다 이 헤더를 확인하여 제안이 배포된 후 소스 콘텐츠가 변경되었는지 여부를 확인합니다. `Last-Modified` 헤더가 없으면 페이지가 업데이트되었음을 감지할 수 있는 신뢰할 수 있는 신호가 없으므로 최적화를 건너뜁니다.
 <!--As there is no universal TTL that fits every site, we can configure this TTL based on your cache invalidation rules to ensure both systems stay in sync.-->
 
 Q: 최적화를 허용하려면 CDN 캐시를 제거해야 합니까?

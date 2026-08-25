@@ -1,37 +1,29 @@
 ---
 title: API 키 검색
-description: 프로덕션 및 스테이징 Edge을 검색하는 방법 Adobe Brand Visibility에서 API 키를 최적화합니다.
+description: Adobe Brand Visibility에서 프로덕션 및 스테이징 Edge Optimize API 키를 가져오는 방법.
 feature: Opportunities
 autotag-review: '2026-07-15T18:05:12.505Z'
 TQID: 'https://experienceleague.adobe.com/X3vIzxrlaqJ5Mx3K8rOpX2QqgGyxT6p8qfdLzTWC1gQ'
-product_v2:
-  - id: d830747e-f8f3-4fce-8eff-d53b333b1639
-feature_v2:
-  - id: d1956731-2adb-4bb7-8301-2b239254ac72
-  - id: e1b649f0-0a61-46e4-9082-64d5cb2576c6
-subfeature_v2:
-  - id: d23587d6-14d6-4e3f-9ee1-cc18623832e1
-role_v2:
-  - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
-topic_v2:
-  - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
-  - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
-  - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
+product_v2: id: d830747e-f8f3-4fce-8eff-d53b333b1639
+feature_v2: id: d1956731-2adb-4bb7-8301-2b239254ac72id: e1b649f0-0a61-46e4-9082-64d5cb2576c6
+subfeature_v2: id: d23587d6-14d6-4e3f-9ee1-cc18623832e1
+role_v2: id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
+topic_v2: id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
 source-git-commit: dd83de79991549ea4a5be48c1804b64b0e76140e
 workflow-type: tm+mt
 source-wordcount: 334
-ht-degree: 85%
+ht-degree: 100%
 
 ---
 
 
 # API 키 검색
 
-CDN을 구성하기 전에 Adobe Brand Visibility UI에서 Edge Optimize API 키를 검색합니다. 라이브 트래픽에는 **프로덕션** API 키가 필요합니다. 선택적으로, 스테이징 호스트 이름에서 라우팅을 먼저 테스트하기 위해 **스테이징** API 키를 검색할 수도 있습니다.
+CDN을 구성하기 전에 Adobe Brand Visibility UI에서 Edge Optimize API 키를 가져오십시오. 라이브 트래픽에는 **프로덕션** API 키가 필요합니다. 선택적으로, 스테이징 호스트 이름에서 라우팅을 먼저 테스트하기 위해 **스테이징** API 키를 검색할 수도 있습니다.
 
 ## 프로덕션 API 키
 
-1. **브랜드 관리**(으)로 이동하여 **CDN** 레이블을 클릭합니다.
+1. **브랜드 관리**&#x200B;로 이동하여 **CDN** 레이블을 클릭합니다.
 
    ![브랜드 관리 — CDN 로그 전달](/help/assets/brand-centric-experience/brands-management-cdn.png)
 
@@ -63,7 +55,7 @@ CDN을 구성하기 전에 Adobe Brand Visibility UI에서 Edge Optimize API 키
 
 **단계**
 
-1. **브랜드 관리**(으)로 이동하여 **CDN** 레이블을 클릭합니다.
+1. **브랜드 관리**&#x200B;로 이동하여 **CDN** 레이블을 클릭합니다.
 2. **AI 에이전트에 최적화 배포**&#x200B;에서 **스테이지 도메인 추가**(또는 **스테이지 도메인**&#x200B;이 이미 구성된 경우 단계 도메인 추가)를 선택합니다.
 3. `https://`를 포함한 전체 스테이징 URL을 입력하고 **도메인 설정**&#x200B;을 선택합니다.
 4. 확인 대화 상자에서 **스테이징** API 키를 복사합니다.
