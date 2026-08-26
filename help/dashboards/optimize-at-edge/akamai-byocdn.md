@@ -18,10 +18,10 @@ role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
-source-git-commit: 40b366826935c6b760a6006f5bfce3775664e204
+source-git-commit: 0ddc796d1683e40259ac967afd6ea53969eb3faa
 workflow-type: tm+mt
-source-wordcount: 1218
-ht-degree: 96%
+source-wordcount: 1252
+ht-degree: 95%
 
 ---
 
@@ -46,6 +46,8 @@ Optimize at Edge를 위해 Akamai를 구성하는 방법은 두 가지입니다.
 * [**옵션 2: 수동 설정**](#option-2-manual-setup) — Akamai Property Manager에서 라우팅을 구성합니다.
 
 ## 옵션 1: Adobe Brand Visibility의 가이드 설정
+
+>[!VIDEO](https://video.tv.adobe.com/v/3497592/?captions=kor&quality=12&learn=on){transcript=true}
 
 가이드 설정을 진행하려면 사용자의 Akamai 계정에 대상 속성의 그룹 및 계약에 대한 **PAPI(속성 관리자) — 읽기-쓰기** 액세스와 Akamai Staging 및 프로덕션에서 속성 버전을 활성화할 수 있는 권한을 가진 Akamai EdgeGrid API 클라이언트가 필요합니다. Adobe Brand Visibility는 이러한 자격 증명을 설정 시에만 사용하며 저장하지 않습니다.
 
@@ -133,7 +135,7 @@ Akamai Property Manager 규칙을 수동으로 구성하려면 다음 단계를 
 ### &#x200B;5. 수신 요청 헤더 수정
 
 다음 수신 요청 헤더를 설정합니다.
-`x-edgeoptimize-api-key`를 LLMO에서 가져온 API 키로 설정하고,
+Adobe Brand Visibility에서 검색한 API 키에 대한 `x-edgeoptimize-api-key`
 `x-edgeoptimize-config`를 `LLMCLIENT=TRUE;`로 설정하며, 
 `x-edgeoptimize-url`을 `{{builtin.AK_URL}}`로 설정합니다.
 
@@ -262,6 +264,8 @@ curl -svo /dev/null https://www.example.com/page.html \
 | `x-edgeoptimize-request-id` | 있음 - 고유한 요청 ID가 포함되어 있습니다. | 없음 |
 | `x-edgeoptimize-fo` | 장애 조치가 발생한 경우에만 표시됩니다(값: `true`). | 없음 |
 
-{{verify-routing-status-in-ui}}
+Adobe Brand Visibility UI에서 트래픽 라우팅 상태를 확인할 수도 있습니다. **고객 구성**&#x200B;으로 이동하여 **CDN 구성** 탭을 선택합니다.
+
+![AI 에이전트에 최적화 배포 — 완료됨](/help/assets/optimize-at-edge/byocdn-CDN-traffic-routed-tick-akamai.png)
 
 {{return-to-overview}}

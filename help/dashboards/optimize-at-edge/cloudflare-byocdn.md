@@ -20,9 +20,9 @@ topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
   - id: d095671a-1355-40aa-8b5f-06c33c68080b
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
-source-git-commit: dd83de79991549ea4a5be48c1804b64b0e76140e
+source-git-commit: be8055daa845f59d08726a067200614b5e1656cd
 workflow-type: tm+mt
-source-wordcount: 1706
+source-wordcount: 1738
 ht-degree: 99%
 
 ---
@@ -78,6 +78,8 @@ Optimize at Edge를 위해 Cloudflare를 구성하는 방법은 두 가지입니
 수동 설정의 경우 작업자를 도메인에 수동으로 연결해야 합니다. [도메인에 경로 추가](#add-a-route-to-your-domain)를 참조하십시오.
 
 ## 옵션 1: Adobe Brand Visibility의 가이드 설정
+
+>[!VIDEO](https://video.tv.adobe.com/v/3502229/?captions=kor&quality=12&learn=on){transcript=true}
 
 1. 구성하려는 URL에 대한 **CDN 구성**&#x200B;을 엽니다.
 2. **AI 에이전트에 최적화 배포**&#x200B;에서 필요한 경우 **활성화**&#x200B;를 선택합니다.
@@ -303,6 +305,8 @@ curl -svo /dev/null https://www.example.com/page.html \
 | `x-edgeoptimize-request-id` | 있음 - 고유한 요청 ID가 포함되어 있습니다. | 없음 |
 | `x-edgeoptimize-fo` | 장애 조치가 발생한 경우에만 표시됩니다(값: `1`). | 없음 |
 
-{{verify-routing-status-in-ui}}
+Adobe Brand Visibility UI에서 트래픽 라우팅 상태를 확인할 수도 있습니다. **고객 구성**&#x200B;으로 이동하여 **CDN 구성** 탭을 선택합니다.
+
+![AI 에이전트에 최적화 배포 — 완료됨](/help/assets/optimize-at-edge/byocdn-CDN-traffic-routed-tick-cloudflare.png)
 
 {{return-to-overview}}
