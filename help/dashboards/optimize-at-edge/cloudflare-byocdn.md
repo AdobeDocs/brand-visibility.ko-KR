@@ -4,25 +4,14 @@ description: Adobe Brand Visibility의 Optimize at Edge를 위해 Cloudflare BYO
 feature: Opportunities
 autotag-review: '2026-07-15T17:46:02.378Z'
 TQID: 'https://experienceleague.adobe.com/ZgOX0yC8qyb13Y7YNCg3Y1A6Q3TSk9-mUQ8gthzQvLM'
-product_v2:
-  - id: d830747e-f8f3-4fce-8eff-d53b333b1639
-feature_v2:
-  - id: d1956731-2adb-4bb7-8301-2b239254ac72
-  - id: e0828736-236a-487b-a478-5a635455eadc
-  - id: e1b649f0-0a61-46e4-9082-64d5cb2576c6
-  - id: ef4e63f5-cb4d-462d-bf9a-1f617edf2a3a
-subfeature_v2:
-  - id: d23587d6-14d6-4e3f-9ee1-cc18623832e1
-  - id: e06fae5f-830b-4222-a469-b5e148d36465
-role_v2:
-  - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
-topic_v2:
-  - id: c1579802-ddd4-4214-8a91-97b2066abe11
-  - id: d095671a-1355-40aa-8b5f-06c33c68080b
-  - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
-source-git-commit: dd83de79991549ea4a5be48c1804b64b0e76140e
+product_v2: id: d830747e-f8f3-4fce-8eff-d53b333b1639
+feature_v2: id: d1956731-2adb-4bb7-8301-2b239254ac72id: e0828736-236a-487b-a478-5a635455eadcid: e1b649f0-0a61-46e4-9082-64d5cb2576c6id: ef4e63f5-cb4d-462d-bf9a-1f617edf2a3a
+subfeature_v2: id: d23587d6-14d6-4e3f-9ee1-cc18623832e1id: e06fae5f-830b-4222-a469-b5e148d36465
+role_v2: id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
+topic_v2: id: c1579802-ddd4-4214-8a91-97b2066abe11id: d095671a-1355-40aa-8b5f-06c33c68080bid: eddd9b14-83bd-4ff4-9072-54a4a484abb7
+source-git-commit: be8055daa845f59d08726a067200614b5e1656cd
 workflow-type: tm+mt
-source-wordcount: 1706
+source-wordcount: 1738
 ht-degree: 99%
 
 ---
@@ -78,6 +67,8 @@ Optimize at Edge를 위해 Cloudflare를 구성하는 방법은 두 가지입니
 수동 설정의 경우 작업자를 도메인에 수동으로 연결해야 합니다. [도메인에 경로 추가](#add-a-route-to-your-domain)를 참조하십시오.
 
 ## 옵션 1: Adobe Brand Visibility의 가이드 설정
+
+>[!VIDEO](https://video.tv.adobe.com/v/3502223/?quality=12&learn=on){transcript=true}
 
 1. 구성하려는 URL에 대한 **CDN 구성**&#x200B;을 엽니다.
 2. **AI 에이전트에 최적화 배포**&#x200B;에서 필요한 경우 **활성화**&#x200B;를 선택합니다.
@@ -303,6 +294,8 @@ curl -svo /dev/null https://www.example.com/page.html \
 | `x-edgeoptimize-request-id` | 있음 - 고유한 요청 ID가 포함되어 있습니다. | 없음 |
 | `x-edgeoptimize-fo` | 장애 조치가 발생한 경우에만 표시됩니다(값: `1`). | 없음 |
 
-{{verify-routing-status-in-ui}}
+Adobe Brand Visibility UI에서 트래픽 라우팅 상태를 확인할 수도 있습니다. **고객 구성**&#x200B;으로 이동하여 **CDN 구성** 탭을 선택합니다.
+
+![AI 에이전트에 최적화 배포 — 완료됨](/help/assets/optimize-at-edge/byocdn-CDN-traffic-routed-tick-cloudflare.png)
 
 {{return-to-overview}}
