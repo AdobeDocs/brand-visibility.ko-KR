@@ -79,7 +79,7 @@ Optimize at Edge를 위해 Cloudflare를 구성하는 방법은 두 가지입니
 
 ## 옵션 1: Adobe Brand Visibility의 가이드 설정
 
->[!VIDEO](https://video.tv.adobe.com/v/3502223/?quality=12&learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/3502229/?captions=kor&quality=12&learn=on){transcript=true}
 
 1. 구성하려는 URL에 대한 **CDN 구성**&#x200B;을 엽니다.
 2. **AI 에이전트에 최적화 배포**&#x200B;에서 필요한 경우 **활성화**&#x200B;를 선택합니다.
