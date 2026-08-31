@@ -23,7 +23,7 @@ topic_v2:
 source-git-commit: be8055daa845f59d08726a067200614b5e1656cd
 workflow-type: tm+mt
 source-wordcount: 1738
-ht-degree: 99%
+ht-degree: 100%
 
 ---
 
@@ -92,7 +92,7 @@ Optimize at Edge를 위해 Cloudflare를 구성하는 방법은 두 가지입니
 
 >[!NOTE]
 >
->가이드 설정은 적격한 계정을 위한 조기 액세스 기능으로 제공됩니다. 온보딩 지원이 필요하면 Adobe 계정 팀에 문의하거나 [abv-at-edge@adobe.com](mailto:abv-at-edge@adobe.com)로 전자 메일을 보내십시오.
+>가이드 설정은 적격한 계정을 위한 조기 액세스 기능으로 제공됩니다. 온보딩 지원을 받으려면 Adobe 계정 팀에 문의하거나 [abv-at-edge@adobe.com](mailto:abv-at-edge@adobe.com)으로 이메일을 보내십시오.
 
 ## 옵션 2: 수동 설정
 

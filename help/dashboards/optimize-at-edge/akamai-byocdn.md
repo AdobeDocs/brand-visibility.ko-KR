@@ -21,7 +21,7 @@ topic_v2:
 source-git-commit: 0ddc796d1683e40259ac967afd6ea53969eb3faa
 workflow-type: tm+mt
 source-wordcount: 1252
-ht-degree: 95%
+ht-degree: 99%
 
 ---
 
@@ -80,7 +80,7 @@ Optimize at Edge를 위해 Akamai를 구성하는 방법은 두 가지입니다.
 
 >[!NOTE]
 >
->가이드 설정은 적격한 계정을 위한 조기 액세스 기능으로 제공됩니다. 온보딩 지원이 필요하면 Adobe 계정 팀에 문의하거나 [abv-at-edge@adobe.com](mailto:abv-at-edge@adobe.com)로 전자 메일을 보내십시오.
+>가이드 설정은 적격한 계정을 위한 조기 액세스 기능으로 제공됩니다. 온보딩 지원을 받으려면 Adobe 계정 팀에 문의하거나 [abv-at-edge@adobe.com](mailto:abv-at-edge@adobe.com)으로 이메일을 보내십시오.
 
 ## 옵션 2: 수동 설정
 
@@ -169,14 +169,14 @@ Adobe Brand Visibility에서 검색한 API 키에 대한 `x-edgeoptimize-api-key
 
 사이트 장애 조치(Failover) 구성에는 장애 조치 비헤이비어(기본 optimize-at-edge 라우팅 규칙 내에서 구성됨)과 별도의 장애 조치 테스트 헤더 규칙이 있습니다.
 
-#### 9a. 사이트 페일오버 동작(기본 optimize-at-edge 라우팅 규칙 내)
+#### 9a. 사이트 장애 조치(Failover) 비헤이비어(기본 optimize-at-edge 라우팅 규칙 내)
 
-기본 Optimize at Edge 라우팅 규칙 내부에 **사이트 장애 조치 동작**&#x200B;이라는 하위 규칙을 생성합니다. **모두 일치**&#x200B;로 설정하고 다음 기준을 추가하십시오.
+기본 Optimize at Edge 라우팅 규칙 내부에 **사이트 장애 조치 비헤이비어**&#x200B;라는 하위 규칙을 생성합니다. **모두 일치**&#x200B;로 설정하고 다음 기준을 추가하십시오.
 
 * **응답 상태 코드**&#x200B;의 범위는 `400`에서 `599`까지입니다.
 * **원본 시간 제한**&#x200B;은 `Yes`입니다.
 
-사이트 장애 조치(Failover) 동작과 고급 XML 코드 조각을 해당 하위 규칙에 추가합니다.
+사이트 장애 조치(Failover) 비헤이비어와 고급 XML 스니펫을 해당 하위 규칙에 추가합니다.
 
 >[!IMPORTANT]
 >
@@ -198,7 +198,7 @@ Adobe Brand Visibility에서 검색한 API 키에 대한 `x-edgeoptimize-api-key
 
 ![장애 조치(Failover) 동작](/help/assets/optimize-at-edge/akamai-step9-failover-behaviors.png)
 
-#### 9b. 장애 조치(failover) 테스트 헤더 규칙(동일 규칙)
+#### 9b. 장애 조치(Failover) 테스트 헤더 규칙(형제 규칙)
 
 >[!IMPORTANT]
 >

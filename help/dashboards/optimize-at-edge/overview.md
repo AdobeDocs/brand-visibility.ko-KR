@@ -27,7 +27,7 @@ topic_v2:
 source-git-commit: 5fccad27de627c8685a0cfe51de3ce78205ab8e2
 workflow-type: tm+mt
 source-wordcount: 3288
-ht-degree: 96%
+ht-degree: 100%
 
 ---
 
@@ -243,12 +243,12 @@ The CDN is where the optimized version of the page is assembled and delivered to
 
 Q: 콘텐츠가 소스에서 업데이트되면 어떻게 됩니까?
 
-기본 소스 페이지가 변경되지 않는 한 캐시에서 최적화된 버전의 페이지를 제공합니다. 그러나 **콘텐츠 가시성 복구**&#x200B;를 위해 소스가 변경되면 시스템이 자동으로 새로 고침되므로 AI 에이전트는 항상 최신 콘텐츠를 수신합니다. 이는 사이트의 모든 콘텐츠 업데이트가 해당 창 내에서 새로운 최적화를 트리거하도록 낮은 캐시 TTL(Time to Live) 설정(분 단위)을 사용하기 때문입니다. **LLM 친화 요약 추가**&#x200B;와 같은 콘텐츠 기회를 위해 Adobe Brand Visibility는 소스 페이지에서 변경 사항을 모니터링합니다. 변경 사항이 감지되면 에이전트가 볼 수 있는 페이지와 사람이 볼 수 있는 페이지 간의 콘텐츠 이동을 방지하기 위해 최적화를 일시 중지하고 사람이 검토할 수 있도록 플래그를 지정합니다. 업데이트를 탐지하기 위해 Adobe Brand Visibility은 원본 페이지의 `Last-Modified` HTTP 응답 헤더를 사용합니다. 페이지에 대한 최적화가 제공될 때마다 이 헤더를 확인하여 제안이 배포된 후 소스 콘텐츠가 변경되었는지 여부를 확인합니다. `Last-Modified` 헤더가 없으면 페이지가 업데이트되었음을 감지할 수 있는 신뢰할 수 있는 신호가 없으므로 최적화를 건너뜁니다.
+기본 소스 페이지가 변경되지 않는 한 캐시에서 최적화된 버전의 페이지를 제공합니다. 그러나 **콘텐츠 가시성 복구**&#x200B;를 위해 소스가 변경되면 시스템이 자동으로 새로 고침되므로 AI 에이전트는 항상 최신 콘텐츠를 수신합니다. 이는 사이트의 모든 콘텐츠 업데이트가 해당 창 내에서 새로운 최적화를 트리거하도록 낮은 캐시 TTL(Time to Live) 설정(분 단위)을 사용하기 때문입니다. **LLM 친화 요약 추가**&#x200B;와 같은 콘텐츠 기회를 위해 Adobe Brand Visibility는 소스 페이지에서 변경 사항을 모니터링합니다. 변경 사항이 감지되면 에이전트가 볼 수 있는 페이지와 사람이 볼 수 있는 페이지 간의 콘텐츠 이동을 방지하기 위해 최적화를 일시 중지하고 사람이 검토할 수 있도록 플래그를 지정합니다. 업데이트를 탐지하기 위해 Adobe Brand Visibility는 소스 페이지의 `Last-Modified` HTTP 응답 헤더를 사용합니다. 페이지에 대해 최적화가 제공될 때마다 이 헤더가 확인되어 제안이 배포된 후 소스 콘텐츠가 변경되었는지 여부를 확인합니다. `Last-Modified` 헤더가 없는 경우, 페이지가 업데이트되었음을 감지할 수 있는 신뢰할 수 있는 신호가 없으므로 최적화를 건너뛰게 됩니다.
 <!--As there is no universal TTL that fits every site, we can configure this TTL based on your cache invalidation rules to ensure both systems stay in sync.-->
 
-Q: 최적화를 허용하려면 CDN 캐시를 제거해야 합니까?
+Q: 최적화를 허용하려면 CDN 캐시를 삭제해야 합니까?
 
-일반적으로, 아니요. CDN 수준의 캐시 정책으로 인해 Edge에서 최적화 서비스를 우회하여 오래된 콘텐츠가 강제로 제공되는 경우에만 지우기가 필요합니다. 이 경우 제안이 배포되면 LLM 트래픽에 대해서만 CDN 캐시를 제거하십시오.
+일반적으로는 그렇지 않습니다. CDN 수준의 캐시 정책으로 인해 Optimize at Edge 서비스를 우회하여 오래된 콘텐츠가 강제로 제공되고 있는 경우에만 삭제가 필요합니다. 이 경우, 제안이 배포되면 LLM 트래픽에 대해서만 CDN 캐시를 삭제해 주십시오.
 
 질문. Optimize at Edge는 Adobe Edge Delivery Service(EDS)를 사용하는 사이트에만 적용됩니까?
 
