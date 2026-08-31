@@ -4,24 +4,15 @@ description: Adobe Brand Visibility의 Optimize at Edge를 위해 Akamai BYOCDN�
 feature: Opportunities
 autotag-review: '2026-07-15T17:40:02.356Z'
 TQID: 'https://experienceleague.adobe.com/XlHpXbtxqPl-XQQKWeQc3rbsizCT7U0TF1bQkyv0iM8'
-product_v2:
-  - id: d830747e-f8f3-4fce-8eff-d53b333b1639
-feature_v2:
-  - id: d1956731-2adb-4bb7-8301-2b239254ac72
-  - id: e1b649f0-0a61-46e4-9082-64d5cb2576c6
-  - id: ef4e63f5-cb4d-462d-bf9a-1f617edf2a3a
-  - id: e0828736-236a-487b-a478-5a635455eadc
-subfeature_v2:
-  - id: d23587d6-14d6-4e3f-9ee1-cc18623832e1
-  - id: e06fae5f-830b-4222-a469-b5e148d36465
-role_v2:
-  - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
-topic_v2:
-  - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
+product_v2: id: d830747e-f8f3-4fce-8eff-d53b333b1639
+feature_v2: id: d1956731-2adb-4bb7-8301-2b239254ac72id: e1b649f0-0a61-46e4-9082-64d5cb2576c6id: ef4e63f5-cb4d-462d-bf9a-1f617edf2a3aid: e0828736-236a-487b-a478-5a635455eadc
+subfeature_v2: id: d23587d6-14d6-4e3f-9ee1-cc18623832e1id: e06fae5f-830b-4222-a469-b5e148d36465
+role_v2: id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
+topic_v2: id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
 source-git-commit: 0ddc796d1683e40259ac967afd6ea53969eb3faa
 workflow-type: tm+mt
 source-wordcount: 1252
-ht-degree: 95%
+ht-degree: 99%
 
 ---
 
@@ -47,7 +38,7 @@ Optimize at Edge를 위해 Akamai를 구성하는 방법은 두 가지입니다.
 
 ## 옵션 1: Adobe Brand Visibility의 가이드 설정
 
->[!VIDEO](https://video.tv.adobe.com/v/3497592/?captions=kor&quality=12&learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/3497578/?quality=12&learn=on){transcript=true}
 
 가이드 설정을 진행하려면 사용자의 Akamai 계정에 대상 속성의 그룹 및 계약에 대한 **PAPI(속성 관리자) — 읽기-쓰기** 액세스와 Akamai Staging 및 프로덕션에서 속성 버전을 활성화할 수 있는 권한을 가진 Akamai EdgeGrid API 클라이언트가 필요합니다. Adobe Brand Visibility는 이러한 자격 증명을 설정 시에만 사용하며 저장하지 않습니다.
 
@@ -80,7 +71,7 @@ Optimize at Edge를 위해 Akamai를 구성하는 방법은 두 가지입니다.
 
 >[!NOTE]
 >
->가이드 설정은 적격한 계정을 위한 조기 액세스 기능으로 제공됩니다. 온보딩 지원이 필요하면 Adobe 계정 팀에 문의하거나 [abv-at-edge@adobe.com](mailto:abv-at-edge@adobe.com)로 전자 메일을 보내십시오.
+>가이드 설정은 적격한 계정을 위한 조기 액세스 기능으로 제공됩니다. 온보딩 지원을 받으려면 Adobe 계정 팀에 문의하거나 [abv-at-edge@adobe.com](mailto:abv-at-edge@adobe.com)으로 이메일을 보내십시오.
 
 ## 옵션 2: 수동 설정
 
@@ -169,14 +160,14 @@ Adobe Brand Visibility에서 검색한 API 키에 대한 `x-edgeoptimize-api-key
 
 사이트 장애 조치(Failover) 구성에는 장애 조치 비헤이비어(기본 optimize-at-edge 라우팅 규칙 내에서 구성됨)과 별도의 장애 조치 테스트 헤더 규칙이 있습니다.
 
-#### 9a. 사이트 페일오버 동작(기본 optimize-at-edge 라우팅 규칙 내)
+#### 9a. 사이트 장애 조치(Failover) 비헤이비어(기본 optimize-at-edge 라우팅 규칙 내)
 
-기본 Optimize at Edge 라우팅 규칙 내부에 **사이트 장애 조치 동작**&#x200B;이라는 하위 규칙을 생성합니다. **모두 일치**&#x200B;로 설정하고 다음 기준을 추가하십시오.
+기본 Optimize at Edge 라우팅 규칙 내부에 **사이트 장애 조치 비헤이비어**&#x200B;라는 하위 규칙을 생성합니다. **모두 일치**&#x200B;로 설정하고 다음 기준을 추가하십시오.
 
 * **응답 상태 코드**&#x200B;의 범위는 `400`에서 `599`까지입니다.
 * **원본 시간 제한**&#x200B;은 `Yes`입니다.
 
-사이트 장애 조치(Failover) 동작과 고급 XML 코드 조각을 해당 하위 규칙에 추가합니다.
+사이트 장애 조치(Failover) 비헤이비어와 고급 XML 스니펫을 해당 하위 규칙에 추가합니다.
 
 >[!IMPORTANT]
 >
@@ -198,7 +189,7 @@ Adobe Brand Visibility에서 검색한 API 키에 대한 `x-edgeoptimize-api-key
 
 ![장애 조치(Failover) 동작](/help/assets/optimize-at-edge/akamai-step9-failover-behaviors.png)
 
-#### 9b. 장애 조치(failover) 테스트 헤더 규칙(동일 규칙)
+#### 9b. 장애 조치(Failover) 테스트 헤더 규칙(형제 규칙)
 
 >[!IMPORTANT]
 >
