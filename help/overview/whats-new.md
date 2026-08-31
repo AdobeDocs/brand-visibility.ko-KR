@@ -5,16 +5,12 @@ feature: Onboarding
 jira: KT-22200
 autotag-review: '2026-07-30T20:08:00.803Z'
 TQID: 'https://experienceleague.adobe.com/6U9z42S6oCyMI3Jg8rgUGmpbTxgaOw10jAe7HyaC9l8'
-product_v2:
-  - id: d830747e-f8f3-4fce-8eff-d53b333b1639
+product_v2: id: d830747e-f8f3-4fce-8eff-d53b333b1639
 usetq: true
-feature_v2:
-  - id: a080bb92-ba2a-4e53-ba60-f5184d1a9e9a
-role_v2:
-  - id: b69b2659-1057-424e-8fc5-ed9e016dc554
-  - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
+feature_v2: id: a080bb92-ba2a-4e53-ba60-f5184d1a9e9a
+role_v2: id: b69b2659-1057-424e-8fc5-ed9e016dc554id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
 source-git-commit: 996d3f49558b5955667946722be051805039634f
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 459
 ht-degree: 100%
 
@@ -25,7 +21,7 @@ ht-degree: 100%
 
 LLM Optimizer에서 Adobe의 최적화 기능과 Semrush의 시장 인텔리전스를 단일 워크플로로 결합한 Adobe Brand Visibility로 어떻게 새롭게 거듭났는지 알아봅니다. 고객은 이제 AI 가시성 격차가 어디에 있는지 아는 것에서부터 브랜드 가시성을 개선하는 기회에 우선순위를 지정하고 최적화 배포에 이르기까지 모든 과정을 원활하게 이어 나갈 수 있습니다.
 
->[!VIDEO](https://video.tv.adobe.com/v/3496520/?captions=kor&learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/3496515/?learn=on){transcript=true}
 
 ## 자주 묻는 질문
 
