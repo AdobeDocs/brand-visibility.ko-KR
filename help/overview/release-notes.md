@@ -3,9 +3,19 @@ title: 릴리스 정보
 description: 각 릴리스의 새로운 기능, 개선 사항 및 버그 수정 사항을 포함하여 Adobe Brand Visibility에 대한 릴리스 정보를 검토하십시오.
 autotag-review: '2026-09-04T18:57:21.759Z'
 TQID: 'https://experienceleague.adobe.com/Is6-9GeRsgT-OURiwEVBQw7dktz0DpBGgs4OIrWbUKc'
-product_v2: id: d830747e-f8f3-4fce-8eff-d53b333b1639
-feature_v2: id: c898dfb2-0885-42fb-b2af-b2d756752646id: ce425a62-d677-4226-bccd-fea5dcf04388id: e1b649f0-0a61-46e4-9082-64d5cb2576c6id: ef4e63f5-cb4d-462d-bf9a-1f617edf2a3a
-topic_v2: id: c2be0313-b3ae-45e0-b454-d20bf54b23f2id: cc72dcf1-72e1-48cc-b434-e7c27d62d67cid: cdd65e7e-8839-44a2-bc21-0e03623b5dd1id: e1e0219c-f879-479f-8427-888ed2a6e9c2id: f8667931-f646-4dd3-af2a-b9d0cb8098ad
+product_v2:
+  - id: d830747e-f8f3-4fce-8eff-d53b333b1639
+feature_v2:
+  - id: c898dfb2-0885-42fb-b2af-b2d756752646
+  - id: ce425a62-d677-4226-bccd-fea5dcf04388
+  - id: e1b649f0-0a61-46e4-9082-64d5cb2576c6
+  - id: ef4e63f5-cb4d-462d-bf9a-1f617edf2a3a
+topic_v2:
+  - id: c2be0313-b3ae-45e0-b454-d20bf54b23f2
+  - id: cc72dcf1-72e1-48cc-b434-e7c27d62d67c
+  - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
+  - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
+  - id: f8667931-f646-4dd3-af2a-b9d0cb8098ad
 source-git-commit: a62895eac19cd3c94377f96db247ad1a834004c5
 workflow-type: tm+mt
 source-wordcount: 2044
@@ -176,7 +186,7 @@ Adobe Brand Visibility은 새로운 기능, 개선 사항 및 버그 수정으�
 * **URL 수준 최적화 기회** - [URL 검사기](/help/dashboards/url-inspector.md)의 시각적 표시기가 최적화 기회가 있는 URL을 표시하며 URL 세부 정보 대화 상자를 통해 보다 심층적인 통찰력을 얻을 수 있습니다.
 * **향상된 &quot;기타 BYOCDN&quot; 온보딩** - 모든 고객 CDN 구성에 대한 지원이 확장되었습니다. [기타(수동 업로드)](/help/overview/log-forwarding/other.md)를 참조하십시오.
 * **URL 세부 정보의 실행 횟수** - [URL 검사기](/help/dashboards/url-inspector.md) URL 세부 정보 대화 상자에서 주제 및 프롬프트에 대한 실행 횟수를 봅니다.
-* **에이전트 트래픽의 고유 에이전트](/help/dashboards/agentic-traffic.md) 인사이트** - 새 고유 에이전트 열에 팝오버를 통해 에이전트 수와 이름이 표시됩니다.[
+* **에이전트 트래픽의 고유 에이전트[&#128279;](/help/dashboards/agentic-traffic.md) 인사이트** - 새 고유 에이전트 열에 팝오버를 통해 에이전트 수와 이름이 표시됩니다.
 * **독일의 Google AI 모드 지원** - [브랜드 존재감](/help/dashboards/brand-visibility-overview.md) 추적에 독일의 Google AI 모드 지원이 포함됩니다.
 * **향상된 브랜드 존재감 내보내기** - 이제 Data Insights 내보내기에 가시성 점수, 언급 및 자체 소유 인용에 대한 트렌드 데이터가 포함됩니다. [브랜드 가시성 개요](/help/dashboards/brand-visibility-overview.md)를 참조하세요.
 * **주제 이유 팝오버 추가됨** - 팝오버는 주제가 특정 방식으로 인기 있거나 분류되는 이유를 설명합니다. [프롬프트 관리](/help/dashboards/prompt-management.md)를 참조하십시오.
