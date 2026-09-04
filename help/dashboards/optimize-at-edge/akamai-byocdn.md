@@ -4,24 +4,15 @@ description: Adobe Brand Visibility의 Optimize at Edge를 위해 Akamai BYOCDN�
 feature: Opportunities
 autotag-review: '2026-07-15T17:40:02.356Z'
 TQID: 'https://experienceleague.adobe.com/XlHpXbtxqPl-XQQKWeQc3rbsizCT7U0TF1bQkyv0iM8'
-product_v2:
-  - id: d830747e-f8f3-4fce-8eff-d53b333b1639
-feature_v2:
-  - id: d1956731-2adb-4bb7-8301-2b239254ac72
-  - id: e1b649f0-0a61-46e4-9082-64d5cb2576c6
-  - id: ef4e63f5-cb4d-462d-bf9a-1f617edf2a3a
-  - id: e0828736-236a-487b-a478-5a635455eadc
-subfeature_v2:
-  - id: d23587d6-14d6-4e3f-9ee1-cc18623832e1
-  - id: e06fae5f-830b-4222-a469-b5e148d36465
-role_v2:
-  - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
-topic_v2:
-  - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
+product_v2: id: d830747e-f8f3-4fce-8eff-d53b333b1639
+feature_v2: id: d1956731-2adb-4bb7-8301-2b239254ac72id: e1b649f0-0a61-46e4-9082-64d5cb2576c6id: ef4e63f5-cb4d-462d-bf9a-1f617edf2a3aid: e0828736-236a-487b-a478-5a635455eadc
+subfeature_v2: id: d23587d6-14d6-4e3f-9ee1-cc18623832e1id: e06fae5f-830b-4222-a469-b5e148d36465
+role_v2: id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
+topic_v2: id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
 source-git-commit: 0ddc796d1683e40259ac967afd6ea53969eb3faa
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 1252
-ht-degree: 99%
+ht-degree: 100%
 
 ---
 
@@ -47,7 +38,7 @@ Optimize at Edge를 위해 Akamai를 구성하는 방법은 두 가지입니다.
 
 ## 옵션 1: Adobe Brand Visibility의 가이드 설정
 
->[!VIDEO](https://video.tv.adobe.com/v/3497592/?captions=kor&quality=12&learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/3497578/?quality=12&learn=on){transcript=true}
 
 가이드 설정을 진행하려면 사용자의 Akamai 계정에 대상 속성의 그룹 및 계약에 대한 **PAPI(속성 관리자) — 읽기-쓰기** 액세스와 Akamai Staging 및 프로덕션에서 속성 버전을 활성화할 수 있는 권한을 가진 Akamai EdgeGrid API 클라이언트가 필요합니다. Adobe Brand Visibility는 이러한 자격 증명을 설정 시에만 사용하며 저장하지 않습니다.
 
@@ -135,7 +126,7 @@ Akamai Property Manager 규칙을 수동으로 구성하려면 다음 단계를 
 ### &#x200B;5. 수신 요청 헤더 수정
 
 다음 수신 요청 헤더를 설정합니다.
-Adobe Brand Visibility에서 검색한 API 키에 대한 `x-edgeoptimize-api-key`
+`x-edgeoptimize-api-key`를 Adobe Brand Visibility에서 가져온 API 키로 설정합니다.
 `x-edgeoptimize-config`를 `LLMCLIENT=TRUE;`로 설정하며, 
 `x-edgeoptimize-url`을 `{{builtin.AK_URL}}`로 설정합니다.
 
