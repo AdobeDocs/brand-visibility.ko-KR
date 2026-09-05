@@ -20,9 +20,9 @@ topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
 source-git-commit: 5fccad27de627c8685a0cfe51de3ce78205ab8e2
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 2589
-ht-degree: 98%
+ht-degree: 100%
 
 ---
 
@@ -44,7 +44,7 @@ CloudFront 구성을 설정하기 전에 다음이 있는지 확인하십시오.
 
 Optimize at Edge를 위해 CloudFront를 구성하는 방법은 두 가지입니다.
 
-* [**옵션 1: Adobe Brand Visibility의 안내 설정(권장)**](#option-1-guided-setup-in-adobe-brand-visibility) - Adobe Brand Visibility을 사용하여 라우팅 구성을 배포합니다.
+* [**옵션 1: Adobe Brand Visibility의 가이드 설정(권장)**](#option-1-guided-setup-in-adobe-brand-visibility) - Adobe Brand Visibility를 사용하여 라우팅 구성을 배포합니다.
 * [**옵션 2: 수동 설정**](#option-2-manual-setup) - AWS 콘솔에서 라우팅을 구성합니다.
 
 ## 옵션 1: Adobe Brand Visibility의 가이드 설정
@@ -298,10 +298,10 @@ CloudFront를 수동으로 구성하려면 다음 단계를 따르십시오.
 
 2. 설명을 추가합니다.
 
-3. **게시**&#x200B;를 클릭합니다.
+3. **게시**를 클릭합니다.
    ![Lambda 게시](/help/assets/optimize-at-edge/cloudfront-lambda-publish.png)
 
-4. **함수 ARN**&#x200B;을 복사하거나 기록하십시오. 다음 단계에서 이 정보가 필요합니다.
+4. **함수 ARN**을 복사하거나 기록하십시오. 다음 단계에서 이 정보가 필요합니다.
    ![Lambda ARN](/help/assets/optimize-at-edge/cloudfront-lambda-arn.png)
 
 ### 5단계: 함수 및 캐시 정책을 동작과 연결

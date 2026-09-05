@@ -1,9 +1,18 @@
 ---
 title: 브랜드 존재감(Semrush 제공)
 description: Semrush에서 제공하는 브랜드 존재감이 경쟁력 높은 인텔리전스와 광범위한 AI 플랫폼 적용 범위 및 심층 분석을 제공하는 방법에 대해 알아봅니다.
-source-git-commit: 0bdb46552db4e3762f4e5389bf5384ca1ac066fa
-workflow-type: ht
-source-wordcount: '258'
+autotag-review: '2026-09-04T18:59:12.843Z'
+TQID: 'https://experienceleague.adobe.com/lwz9kbu2knkCuvet60Ch8VsC-6VuVucY4m2q3hUqvnI'
+product_v2:
+  - id: d830747e-f8f3-4fce-8eff-d53b333b1639
+role_v2:
+  - id: b69b2659-1057-424e-8fc5-ed9e016dc554
+topic_v2:
+  - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
+  - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
+source-git-commit: a62895eac19cd3c94377f96db247ad1a834004c5
+workflow-type: tm+mt
+source-wordcount: 258
 ht-degree: 100%
 
 ---

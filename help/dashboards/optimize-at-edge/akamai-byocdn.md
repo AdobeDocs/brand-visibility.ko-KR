@@ -19,9 +19,9 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
 source-git-commit: 0ddc796d1683e40259ac967afd6ea53969eb3faa
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 1252
-ht-degree: 99%
+ht-degree: 100%
 
 ---
 
@@ -135,7 +135,7 @@ Akamai Property Manager 규칙을 수동으로 구성하려면 다음 단계를 
 ### &#x200B;5. 수신 요청 헤더 수정
 
 다음 수신 요청 헤더를 설정합니다.
-Adobe Brand Visibility에서 검색한 API 키에 대한 `x-edgeoptimize-api-key`
+`x-edgeoptimize-api-key`를 Adobe Brand Visibility에서 가져온 API 키로 설정합니다.
 `x-edgeoptimize-config`를 `LLMCLIENT=TRUE;`로 설정하며, 
 `x-edgeoptimize-url`을 `{{builtin.AK_URL}}`로 설정합니다.
 
