@@ -3,15 +3,11 @@ title: 브랜드 존재감(Semrush 제공)
 description: Semrush에서 제공하는 브랜드 존재감이 경쟁력 높은 인텔리전스와 광범위한 AI 플랫폼 적용 범위 및 심층 분석을 제공하는 방법에 대해 알아봅니다.
 autotag-review: '2026-09-04T18:59:12.843Z'
 TQID: 'https://experienceleague.adobe.com/lwz9kbu2knkCuvet60Ch8VsC-6VuVucY4m2q3hUqvnI'
-product_v2:
-  - id: d830747e-f8f3-4fce-8eff-d53b333b1639
-role_v2:
-  - id: b69b2659-1057-424e-8fc5-ed9e016dc554
-topic_v2:
-  - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
-  - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
+product_v2: id: d830747e-f8f3-4fce-8eff-d53b333b1639
+role_v2: id: b69b2659-1057-424e-8fc5-ed9e016dc554
+topic_v2: id: aa2f3246-cb95-4b30-8899-fdf7d73550ccid: e1e0219c-f879-479f-8427-888ed2a6e9c2
 source-git-commit: a62895eac19cd3c94377f96db247ad1a834004c5
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 258
 ht-degree: 100%
 
@@ -42,7 +38,7 @@ Semrush에서 제공하는 브랜드 존재감은 경쟁력 높은 인텔리전�
 
 시장에 국한되는 보고 대신 시장-언어 조합(예: **US-en**)을 사용하여 성과를 분석합니다.
 
-![시장-언어 조합과 언급 점유율, 브랜드 가시성 및 Source 가시성 지표가 있는 필터 표시줄](/help/dashboards/assets/brand-presence-semrush-market-language.png)
+![시장-언어 조합과 언급 점유율, 브랜드 가시성 및 소스 가시성 지표가 있는 필터 표시줄](/help/dashboards/assets/brand-presence-semrush-market-language.png)
 
 ## 보다 풍부한 프롬프트 수준 인사이트 {#prompt-level-insights}
 

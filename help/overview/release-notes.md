@@ -3,21 +3,11 @@ title: 릴리스 정보
 description: 각 릴리스의 새로운 기능, 개선 사항 및 버그 수정 사항을 포함하여 Adobe Brand Visibility에 대한 릴리스 정보를 검토하십시오.
 autotag-review: '2026-09-04T18:57:21.759Z'
 TQID: 'https://experienceleague.adobe.com/Is6-9GeRsgT-OURiwEVBQw7dktz0DpBGgs4OIrWbUKc'
-product_v2:
-  - id: d830747e-f8f3-4fce-8eff-d53b333b1639
-feature_v2:
-  - id: c898dfb2-0885-42fb-b2af-b2d756752646
-  - id: ce425a62-d677-4226-bccd-fea5dcf04388
-  - id: e1b649f0-0a61-46e4-9082-64d5cb2576c6
-  - id: ef4e63f5-cb4d-462d-bf9a-1f617edf2a3a
-topic_v2:
-  - id: c2be0313-b3ae-45e0-b454-d20bf54b23f2
-  - id: cc72dcf1-72e1-48cc-b434-e7c27d62d67c
-  - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
-  - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
-  - id: f8667931-f646-4dd3-af2a-b9d0cb8098ad
+product_v2: id: d830747e-f8f3-4fce-8eff-d53b333b1639
+feature_v2: id: c898dfb2-0885-42fb-b2af-b2d756752646id: ce425a62-d677-4226-bccd-fea5dcf04388id: e1b649f0-0a61-46e4-9082-64d5cb2576c6id: ef4e63f5-cb4d-462d-bf9a-1f617edf2a3a
+topic_v2: id: c2be0313-b3ae-45e0-b454-d20bf54b23f2id: cc72dcf1-72e1-48cc-b434-e7c27d62d67cid: cdd65e7e-8839-44a2-bc21-0e03623b5dd1id: e1e0219c-f879-479f-8427-888ed2a6e9c2id: f8667931-f646-4dd3-af2a-b9d0cb8098ad
 source-git-commit: a62895eac19cd3c94377f96db247ad1a834004c5
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 2044
 ht-degree: 100%
 
@@ -160,7 +150,7 @@ Adobe Brand Visibility은 새로운 기능, 개선 사항 및 버그 수정으�
 
 **새로운 기능:**
 
-* **주요 지표를 포함한 주간 이메일 요약** - Adobe 브랜드 가시성의 주요 지표를 강조하는 주간 요약(선택 사항)입니다.
+* **주요 지표를 포함한 주간 이메일 요약** - Adobe Brand Visibility의 주요 지표를 강조하는 주간 요약(선택 사항)입니다.
 * **제품 내 짧은 동영상 튜토리얼** - 빠른 학습을 위해 제품 전반에 걸쳐 상황에 맞는 동영상이 추가되었습니다.
 * **UI 용어 업데이트: &quot;지역&quot;을 &quot;시장&quot;으로 변경** - UI 전반에 걸쳐 용어가 업데이트되었습니다.
 * **자동 CDN 구성 검사** - 페이지 액세차단을 확인하고, 이에 대한 단계별 권장 사항을 제공합니다. [BYOCDN 로그 전달 개요](/help/overview/log-forwarding/log-forwarding-overview.md)를 참조하십시오.
@@ -188,7 +178,7 @@ Adobe Brand Visibility은 새로운 기능, 개선 사항 및 버그 수정으�
 * **URL 세부 정보의 실행 횟수** - [URL 검사기](/help/dashboards/url-inspector.md) URL 세부 정보 대화 상자에서 토픽 및 프롬프트에 대한 실행 횟수를 표시합니다.
 * **에이전틱 트래픽의 고유 에이전트](/help/dashboards/agentic-traffic.md) 인사이트** - 새로운 고유 에이전트 열에 팝오버를 통해 에이전트 수와 이름이 표시됩니다.[
 * **독일의 Google AI 모드 지원** - [브랜드 존재감](/help/dashboards/brand-visibility-overview.md) 추적에 독일의 Google AI 모드 지원이 포함됩니다.
-* **향상된 브랜드 존재감 내보내기** - 이제 데이터 인사이트 내보내기에 가시성 점수, 언급 및 자체 소유 인용에 대한 트렌드 데이터가 포함됩니다. [Brand Visibility 개요](/help/dashboards/brand-visibility-overview.md)를 참조하십시오.
+* **향상된 브랜드 존재감 내보내기** - 이제 데이터 인사이트 내보내기에 가시성 점수, 언급 및 자체 소유 인용에 대한 트렌드 데이터가 포함됩니다. [브랜드 가시성 개요](/help/dashboards/brand-visibility-overview.md)를 참조하십시오.
 * **토픽 근거 팝오버 추가** - 팝오버는 토픽이 특정 방식으로 인기 있거나 분류되는 이유를 설명합니다. [프롬프트 관리](/help/dashboards/prompt-management.md)를 참조하십시오.
 
 ## 2025-12-15
