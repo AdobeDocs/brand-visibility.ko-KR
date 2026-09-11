@@ -1,19 +1,19 @@
 ---
-user-guide-title: Adobe 브랜드 가시성
-breadcrumb-title: Adobe 브랜드 가시성
+user-guide-title: Adobe Brand Visibility
+breadcrumb-title: Adobe Brand Visibility
 user-guide-description: Adobe Brand Visibility를 통해 브랜드를 성장시키십시오. 언급을 추적하고, 인사이트를 발견하며, AI 기반 검색을 주도하십시오. 가시성을 제어하고, 지금 최적화를 시작하십시오!
 color: red
 source-git-commit: 7758252b2bbb4acd1b95595996008c348df310a7
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '225'
 ht-degree: 100%
 
 ---
 
 
-# Adobe 브랜드 가시성 {#using}
+# Adobe Brand Visibility {#using}
 
-+ [Adobe 브랜드 가시성](/help/home.md)
++ [Adobe Brand Visibility](/help/home.md)
 + Adobe Brand Visibility 기본 사항{#essentials}
   + [Adobe Brand Visibility의 새로운 기능](/help/overview/whats-new.md)
   + [Adobe Brand Visibility 개요](/help/overview/overview.md)
