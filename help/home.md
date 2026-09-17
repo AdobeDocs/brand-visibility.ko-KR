@@ -30,9 +30,9 @@ topic_v2:
     internal-label: Insights
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: e4078758b9bc067e1e6fde330964f82d48730d85
+source-git-commit: 3876c8fade2e1123a73f90109855030c929df4f9
 workflow-type: tm+mt
-source-wordcount: '717'
+source-wordcount: '719'
 ht-degree: 95%
 ---
 # Adobe Brand Visibility
@@ -281,8 +281,6 @@ CARDS
 </div>
 <!-- END CARDS HTML - DO NOT MODIFY BY HAND -->
 
-<div style="height: 2.5rem;"></div>
+## 추가 리소스
 
->[!NOTE]
->
->AI 답변의 AI 검색 및 학습 브랜드 가시성에 대한 간단한 실제 비디오 튜토리얼을 보려면 [Adobe Brand Visibility University](https://experienceleague.adobe.com/ko/docs/brand-visibility-learn/tutorials/overview)를 방문하십시오.
+AI 답변의 AI 검색 및 학습 브랜드 가시성에 대한 간단한 실제 비디오 튜토리얼을 보려면 [Adobe Brand Visibility University](https://experienceleague.adobe.com/en/docs/brand-visibility-learn/tutorials/overview)를 방문하십시오.
