@@ -2,12 +2,10 @@
 title: 브랜드 클레임
 description: Adobe Brand Visibility의 브랜드 클레임이 브랜드에 대한 AI 시스템의 의견을 표시하는 방법에 대해 알아보고, 인식을 식별하고, 클레임의 우선 순위를 지정하고, 작업을 수행할 수 있습니다.
 source-git-commit: 7758252b2bbb4acd1b95595996008c348df310a7
-workflow-type: ht
+workflow-type: tm+mt
 source-wordcount: '1234'
 ht-degree: 100%
-
 ---
-
 
 # 브랜드 클레임 {#brand-claims}
 
