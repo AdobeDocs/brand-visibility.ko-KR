@@ -1,32 +1,35 @@
 ---
-title: Reddit 감정 분석
+title: 인용한 Reddit 가시성 및 신뢰도 분석
 description: Adobe Brand Visibility가 Reddit 스레드를 분석하여 AI 검색 결과에서 브랜드의 인식과 가시성을 향상시키는 권장 사항을 표시하는 방법에 대해 알아봅니다.
 feature: Opportunities
 autotag-review: '2026-07-15T18:05:47.495Z'
 TQID: 'https://experienceleague.adobe.com/trt7J6hxXtRdGat8Ohhd32JkwwIAJ26G8M98pBrN1CY'
 product_v2:
   - id: d830747e-f8f3-4fce-8eff-d53b333b1639
+    internal-label: Brand Visibility
 feature_v2:
   - id: e1b649f0-0a61-46e4-9082-64d5cb2576c6
+    internal-label: Opportunities
 subfeature_v2:
   - id: fe92ae96-fc87-4fea-96a0-adc06310d4f4
+    internal-label: Offsite
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
+    internal-label: User
 topic_v2:
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
-source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: ht
-source-wordcount: 1165
-ht-degree: 100%
-
+    internal-label: Insights
+source-git-commit: 8923d42111aed3ad3cfea333925b386e50737c9f
+workflow-type: tm+mt
+source-wordcount: '1138'
+ht-degree: 84%
 ---
 
-
-# Reddit 감정 분석
+# 인용한 Reddit 가시성 및 신뢰도 분석
 
 Reddit는 대규모 언어 모델의 중요한 데이터 소스입니다. 사용자가 AI 어시스턴트에게 브랜드에 대해 문의하면 응답은 Reddit 콘텐츠 감정의 영향을 받습니다. 브랜드가 subreddits에서 논의되는 방식은 AI 시스템이 이를 이해하고 생성된 응답으로 표현하는 방식을 직접적으로 형성합니다.
 
-Reddit 스레드가 브랜드 존재감 대시보드 프롬프트 세트에서 프롬프트의 인용으로 감지되면 Reddit 감정 분석 기회가 나타납니다. 감정, 언급 점유율 및 반복 주제에 대해 인용된 스레드와 해당 댓글을 분석합니다. 그런 다음 AI 시스템에서 브랜드를 인식하고 인용하는 방법을 개선하기 위해 우선순위가 지정된 권장 사항이 제공됩니다.
+인용된 Reddit 가시성 및 신뢰도 분석 기회는 Reddit 스레드가 브랜드 존재감 대시보드 프롬프트 세트의 프롬프트에 대한 인용으로 감지되면 나타납니다. 감정, 언급 점유율 및 반복 주제에 대해 인용된 스레드와 해당 댓글을 분석합니다. 그런 다음 AI 시스템에서 브랜드를 인식하고 인용하는 방법을 개선하기 위해 우선순위가 지정된 권장 사항이 제공됩니다.
 
 네 가지 차원에서 브랜드를 분석합니다.
 
@@ -35,14 +38,11 @@ Reddit 스레드가 브랜드 존재감 대시보드 프롬프트 세트에서 �
 - **브랜드 언급(스레드)** - 분석된 스레드에서 브랜드가 언급되는 빈도입니다.
 - **전반적인 감정(스레드)** - 분석된 스레드에서 브랜드를 향해 집계된 감정.
 
->[!NOTE]
->Reddit 감정 분석은 현재 Beta 버전입니다. 기능이 계속 발전함에 따라 기능과 가용성이 변경될 수 있습니다.
-
-![Reddit 감정 분석 대시보드](/help/dashboards/opportunities/assets/reddit-sentiment-overview.png)
+![인용된 Reddit 가시성 및 신뢰도 분석 대시보드](/help/dashboards/opportunities/assets/reddit-sentiment-overview.png)
 
 ## 작동 방식
 
-Adobe Brand Visibility는 브랜드 존재감 대시보드 프롬프트 세트의 프롬프트에 대해 AI 시스템에서 인용한 Reddit 스레드를 모니터링합니다. 인용된 스레드가 감지되면 브랜드 언급, 감정, 언급 점유율 및 AI 인용에 대한 해당 스레드와 해당 댓글을 분석합니다. 브랜드 성과를 시장 경쟁업체와 비교하고, 감정을 유도하는 반복되는 주제를 식별하고, 인식 차이를 해결하기 위한 권장 사항을 생성합니다.
+Adobe Brand Visibility는 브랜드 존재감 대시보드 프롬프트 세트의 프롬프트에 대해 AI 시스템에서 인용한 Reddit 스레드를 모니터링합니다. 인용된 스레드가 감지되면 브랜드 언급, 감정, 언급 점유율 및 AI 인용에 대한 해당 스레드와 해당 댓글을 분석합니다. 시장 내 다른 브랜드에 비해 브랜드 성과를 비교하고 감정 동인을 파악한다.
 
 프롬프트 세트에서 프롬프트에 대한 Reddit 스레드가 인용되지 않는 경우 이 기회는 대시보드에 표시되지 않습니다.
 
@@ -71,7 +71,6 @@ Adobe Brand Visibility는 브랜드 존재감 대시보드 프롬프트 세트�
 
 - **스레드** - Reddit 스레드의 제목 및 링크입니다.
 - **Subreddit** - 스레드가 게시된 subreddit입니다.
-- **참여** - 참여 수준입니다(낮음, 보통, 높음).
 - **브랜드 언급** - 브랜드 언급 수와 스레드의 총 언급 수 비교입니다.
 - **언급 점유율** - 언급된 모든 브랜드와 관련된 브랜드의 언급 점유율입니다.
 - **상위 5개 브랜드** - 스레드에서 가장 많이 언급된 브랜드입니다.
@@ -84,14 +83,14 @@ Adobe Brand Visibility는 브랜드 존재감 대시보드 프롬프트 세트�
 
 ### 시장 환경
 
-스레드에서의 언급을 기반으로 브랜드의 성과를 관련 브랜드 및 시장 경쟁업체와 비교합니다.
+시장 전망: 시장에서 다른 브랜드와 브랜드 언급을 비교합니다.
 
 ![시장 환경](/help/dashboards/opportunities/assets/reddit-sentiment-landscape.png)
 
 여기에는 다음이 표시됩니다.
 
-- **스레드의 브랜드 언급** - 언급 점유율과 관련 브랜드 및 시장 경쟁업체 비교.
-- **시장 추적** - 스레드에서 언급 점유율 정보를 비교할 최대 5개의 경쟁업체 브랜드를 선택할 수 있는 필터링 가능한 차트.
+- **스레드의 브랜드 언급** - 언급 점유율과 시중에 있는 관련 브랜드 및 기타 브랜드.
+- **시장 언급 점유율** — 스레드 간 추적을 비교하기 위해 최대 5개의 다른 브랜드를 선택할 수 있는 필터링 가능한 차트입니다.
 
 ### 감정 분석
 
@@ -105,7 +104,6 @@ Adobe Brand Visibility는 브랜드 존재감 대시보드 프롬프트 세트�
 
 - **스레드** - Reddit 스레드의 제목 및 링크입니다.
 - **Subreddit** - 스레드가 게시된 subreddit입니다.
-- **참여** - 참여 수준입니다(낮음, 보통, 높음).
 - **브랜드 언급** - 브랜드 언급 수와 스레드의 총 언급 수 비교입니다.
 - **언급 점유율** - 언급된 모든 브랜드와 관련된 브랜드의 언급 점유율입니다.
 - **상위 5개 브랜드** - 스레드에서 가장 많이 언급된 브랜드입니다.
@@ -127,9 +125,9 @@ Adobe Brand Visibility는 브랜드 존재감 대시보드 프롬프트 세트�
 
 ## 데모에서 사용해 보기
 
-Frescopa 데모 환경을 사용하여 액션에서 Reddit 감정 분석 기회를 확인하십시오.
+Frescopa 데모 환경을 사용하여 Reddit 가시성 및 신뢰도 분석 영업 기회를 참조하십시오.
 
-[Frescopa 데모에서 Reddit 감정 분석 보기](https://play.bv.now/org/demo-org/opportunities/reddit-analysis/b7e4d9a0-3c1f-4e2b-9d5a-8f2c1e0a7b4d?siteId=frescopa-demo)
+[Frescopa 데모에서 인용된 Reddit 가시성 및 신뢰도 분석 보기](https://play.bv.now/org/demo-org/opportunities/reddit-analysis/b7e4d9a0-3c1f-4e2b-9d5a-8f2c1e0a7b4d?siteId=frescopa-demo)
 
 ## 자주 묻는 질문
 
@@ -147,15 +145,15 @@ Reddit은 LLM 교육 데이터 및 실시간 검색에서 가장 가중치가 �
 
 **언급 점유율이란 무엇입니까?**
 
-언급 점유율은 특정 스레드 내 또는 분석된 모든 스레드에서 언급된 다른 모든 브랜드에 비해 브랜드가 총 브랜드에서 언급된 비율입니다.
+스레드에 포함된 총 브랜드 언급 중 시중의 다른 브랜드와 비교한 브랜드 비율입니다.
 
 **AI 인용은 무엇입니까?**
 
 AI 인용은 해당 스레드를 인용한 AI 답변 수를 보여 줍니다. AI 인용 횟수가 많을수록 관련 주제에 대한 응답을 생성할 때 해당 스레드가 AI 시스템에서 적극적으로 사용되고 있음을 나타내므로 해당 스레드의 감정이 브랜드의 AI 표현에 특히 중요합니다.
 
-**시장 경쟁업체는 어떻게 식별됩니까?**
+**시장의 다른 브랜드는 어떻게 식별됩니까?**
 
-경쟁업체는 브랜드의 산업과 분석된 스레드에서 가장 자주 공동 언급한 브랜드를 기반으로 자동으로 식별됩니다. 시장 추적 차트에서 비교할 최대 5개의 브랜드를 수동으로 선택할 수도 있습니다.
+시중의 다른 브랜드는 브랜드의 산업과 분석된 스레드에서 가장 자주 공동 언급된 브랜드를 기반으로 자동으로 식별됩니다. 시장 추적 차트에서 비교할 최대 5개의 브랜드를 수동으로 선택할 수도 있습니다.
 
 **분석이 얼마나 자주 업데이트됩니까?**
 

@@ -1,33 +1,37 @@
 ---
-title: 인용된 감정 분석
+title: 인용된 웹 소스 가시성 및 평판 분석
 description: Adobe Brand Visibility가 상위 인용 URL을 분석하여 AI 검색 결과에서 브랜드의 인식과 가시성을 향상시키는 권장 사항을 표시하는 방법에 대해 알아봅니다.
 feature: Opportunities
 autotag-review: '2026-07-15T17:45:11.828Z'
 TQID: 'https://experienceleague.adobe.com/B-gDBklZ7XjMCQx-HaYx8H8yr9eZbXBvuRTAUfqJ-QU'
 product_v2:
   - id: d830747e-f8f3-4fce-8eff-d53b333b1639
+    internal-label: Brand Visibility
 feature_v2:
   - id: e1b649f0-0a61-46e4-9082-64d5cb2576c6
+    internal-label: Opportunities
   - id: ab7fdb62-bd53-4cfd-8c2c-169f7e47f20e
+    internal-label: Brand intelligence
 subfeature_v2:
   - id: cd42f7fa-7c4e-41cf-ba86-6e0de16ed456
+    internal-label: Market intelligence
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
+    internal-label: User
 topic_v2:
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
-source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: ht
-source-wordcount: 1032
-ht-degree: 100%
-
+    internal-label: Insights
+source-git-commit: 8923d42111aed3ad3cfea333925b386e50737c9f
+workflow-type: tm+mt
+source-wordcount: '1041'
+ht-degree: 83%
 ---
 
-
-# 인용된 감정 분석
+# 인용된 웹 소스 가시성 및 평판 분석
 
 AI 시스템이 브랜드에 대한 질문에 답변할 때는 AI 생성 응답에서 자주 참조되는 상위 인용 URL, 즉 서드파티 웹 페이지에 의존합니다. 해당 페이지에서 브랜드를 묘사하는 방식은 AI 시스템이 사용자에게 브랜드를 어떻게 표현하는지 직접적으로 결정합니다.
 
-인용된 감정 분석 기회는 브랜드 존재감 대시보드 프롬프트 세트에서 프롬프트에 대해 감지된 상위 인용 URL을 분석합니다. 해당 페이지의 브랜드 언급, 감정, 언급 점유율 및 반복 주제를 평가합니다. 그 후 AI 시스템이 가장 많이 의존하는 콘텐츠에 대한 브랜드 인식을 개선하기 위해 우선순위가 지정된 권장 사항이 표시됩니다.
+인용된 웹 소스 가시성 및 신뢰도 분석 영업 기회는 브랜드 존재감 대시보드 프롬프트 세트의 프롬프트에 대해 감지된 상위 인용 URL을 분석합니다. 해당 페이지의 브랜드 언급, 감정, 언급 점유율 및 반복 주제를 평가합니다. 그 후 AI 시스템이 가장 많이 의존하는 콘텐츠에 대한 브랜드 인식을 개선하기 위해 우선순위가 지정된 권장 사항이 표시됩니다.
 
 여기에는 네 가지 주요 지표가 표시됩니다.
 
@@ -36,14 +40,11 @@ AI 시스템이 브랜드에 대한 질문에 답변할 때는 AI 생성 응답�
 - **브랜드 언급(페이지)** - 분석된 페이지에서 브랜드가 언급되는 빈도입니다.
 - **전반적인 감정(페이지)** - 분석된 페이지에서 브랜드에 대한 종합적인 감정입니다.
 
->[!NOTE]
->인용된 감정 분석은 현재 Beta 버전입니다. 기능이 계속 발전함에 따라 기능과 가용성이 변경될 수 있습니다.
-
-![인용된 감정 분석 대시보드](/help/dashboards/opportunities/assets/cited-sentiment-overview.png)
+![인용된 웹 소스 가시성 및 신뢰도 분석 대시보드](/help/dashboards/opportunities/assets/cited-sentiment-overview.png)
 
 ## 작동 방식
 
-Adobe Brand Visibility는 브랜드 존재감 대시보드 프롬프트 세트에서 프롬프트에 대한 AI 생성 응답에 나타나는 상위 인용 URL을 식별합니다. 브랜드 언급, 감정, 언급 점유율 및 AI 인용에 대해 해당 페이지를 분석합니다. 브랜드의 성과를 시장 경쟁업체와 비교하고, 반복되는 주제를 식별하며, AI 시스템에서 가장 중요한 페이지의 인식 차이를 해결하기 위한 권장 사항을 생성합니다.
+Adobe Brand Visibility는 브랜드 존재감 대시보드 프롬프트 세트에서 프롬프트에 대한 AI 생성 응답에 나타나는 상위 인용 URL을 식별합니다. 브랜드 언급, 감정, 언급 점유율 및 AI 인용에 대해 해당 페이지를 분석합니다. 브랜드의 성과를 시장의 다른 브랜드와 비교하고, 반복되는 주제를 식별하고 권장 사항을 생성하여 AI 시스템에 가장 중요한 페이지의 인식 차이를 해결합니다.
 
 프롬프트 세트에서 프롬프트에 대한 인용 URL이 감지되지 않는 경우 이 기회는 대시보드에 표시되지 않습니다.
 
@@ -73,14 +74,14 @@ Adobe Brand Visibility는 브랜드 존재감 대시보드 프롬프트 세트�
 
 ### 시장 환경
 
-인용된 페이지에서의 언급을 기반으로 브랜드의 성과를 관련 브랜드 및 시장 경쟁업체와 비교합니다.
+공동 언급 빈도를 기반으로 시장에서 다른 브랜드에 대한 벤치마킹.
 
 ![시장 환경](/help/dashboards/opportunities/assets/cited-sentiment-landscape.png)
 
 여기에는 다음이 표시됩니다.
 
-- **페이지의 브랜드 언급** - 언급 점유율과 관련 브랜드 및 시장 경쟁업체 비교입니다.
-- **시장 추적** - 분석된 페이지에서 언급 점유율 정보를 비교할 최대 5개의 경쟁업체 브랜드를 선택할 수 있는 필터링 가능한 차트입니다.
+- **페이지의 브랜드 언급** - 언급 점유율과 마켓에 있는 관련 브랜드 및 기타 브랜드.
+- **시장 언급 점유율** — 분석된 페이지 간의 추적 결과를 비교할 최대 5개의 다른 브랜드를 선택할 수 있는 필터링 가능한 차트입니다.
 
 ### 감정 분석
 
@@ -111,7 +112,7 @@ Adobe Brand Visibility는 브랜드 존재감 대시보드 프롬프트 세트�
 
 ## 데모에서 사용해 보기
 
-Frescopa 데모 환경을 사용하여 인용된 감정 분석 기회를 확인하십시오. - [Frescopa 데모에서 인용된 감정 분석 보기](https://play.bv.now/org/demo-org/opportunities/cited-analysis/d3a8b217-9f4c-4e88-a612-6b7f91e5c044?siteId=frescopa-demo).
+Frescopa 데모 환경을 사용하여 Recipient Web Sources 가시성 및 신뢰도 분석 영업 기회를 참조하십시오. - [Frescopa 데모에서 Recipient Web Sources 가시성 및 신뢰도 분석 보기](https://play.bv.now/org/demo-org/opportunities/cited-analysis/d3a8b217-9f4c-4e88-a612-6b7f91e5c044?siteId=frescopa-demo).
 
 ## 자주 묻는 질문
 
@@ -135,9 +136,9 @@ Frescopa 데모 환경을 사용하여 인용된 감정 분석 기회를 확인�
 
 AI 인용은 해당 페이지를 인용한 AI 답변 수를 보여 줍니다. AI 인용 횟수가 많을수록 관련 토픽에 대한 응답을 생성할 때 해당 페이지가 AI 시스템에서 적극적으로 사용되고 있음을 나타내므로 해당 페이지의 감정이 브랜드의 AI 표현에 특히 중요합니다.
 
-**시장 경쟁업체는 어떻게 식별됩니까?**
+**시장의 다른 브랜드는 어떻게 식별됩니까?**
 
-경쟁업체는 브랜드의 산업과 분석된 페이지에서 가장 자주 공동 언급한 브랜드를 기반으로 자동으로 식별됩니다. 시장 추적 차트에서 비교할 최대 5개의 브랜드를 수동으로 선택할 수도 있습니다.
+시중의 다른 브랜드는 브랜드의 업계 및 분석된 페이지에서 가장 자주 공동 언급한 브랜드를 기반으로 자동으로 식별됩니다. 시장 추적 차트에서 비교할 최대 5개의 브랜드를 수동으로 선택할 수도 있습니다.
 
 **분석이 얼마나 자주 업데이트됩니까?**
 
