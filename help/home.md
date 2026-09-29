@@ -31,9 +31,9 @@ topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
 source-git-commit: 3876c8fade2e1123a73f90109855030c929df4f9
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '719'
-ht-degree: 99%
+ht-degree: 100%
 ---
 # Adobe Brand Visibility
 
@@ -281,6 +281,6 @@ CARDS
 </div>
 <!-- END CARDS HTML - DO NOT MODIFY BY HAND -->
 
-## 추가 리소스
+## 기타 리소스
 
 AI 검색 및 AI 답변을 통한 브랜드 가시성 확보에 대한 짧고 실용적인 비디오 튜토리얼을 보려면 [Adobe Brand Visibility University](https://experienceleague.adobe.com/ko/docs/brand-visibility-learn/tutorials/overview)를 방문하십시오.
