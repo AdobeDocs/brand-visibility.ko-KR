@@ -2,9 +2,9 @@
 title: 브랜드 클레임
 description: Adobe Brand Visibility의 브랜드 클레임이 브랜드에 대한 AI 시스템의 의견을 표시하는 방법에 대해 알아보고, 인식을 식별하고, 클레임의 우선 순위를 지정하고, 작업을 수행할 수 있습니다.
 source-git-commit: 8923d42111aed3ad3cfea333925b386e50737c9f
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '1236'
-ht-degree: 97%
+ht-degree: 100%
 ---
 
 # 브랜드 클레임 {#brand-claims}
@@ -126,4 +126,4 @@ AI가 생성한 인식은 조직의 소유한 속성 외부에 있는 콘텐츠�
 
 ![인용된 YouTube 비디오의 영향을 받은 클레임을 표시하는, 기회 있음 사전 설정으로 필터링된 브랜드 클레임 목록](/help/dashboards/assets/brand-claims-offsite-opportunities.png)
 
-예를 들어, 높은 도달 범위의 YouTube 컨텐츠에 영향을 받는 클레임은 **인용된 YouTube 가시성 및 신뢰도 분석**&#x200B;으로 이어질 수 있으며, 여기서 우선 순위가 지정된 제안, 지원 증거 및 인식을 해결하기 위한 권장 작업을 검토할 수 있습니다.
+예를 들어, 도달 범위가 높은 YouTube 콘텐츠의 영향을 받는 클레임은 우선순위가 지정된 제안, 지원 증거 및 인식을 해결하기 위한 권장 작업을 검토할 수 있는 **인용된 YouTube 가시성 및 평판 분석**&#x200B;을 초래할 수 있습니다.

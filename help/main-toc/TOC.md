@@ -4,9 +4,9 @@ breadcrumb-title: Adobe Brand Visibility
 user-guide-description: Adobe Brand Visibility를 통해 브랜드를 성장시키십시오. 언급을 추적하고, 인사이트를 발견하며, AI 기반 검색을 주도하십시오. 가시성을 제어하고, 지금 최적화를 시작하십시오!
 color: red
 source-git-commit: 8923d42111aed3ad3cfea333925b386e50737c9f
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '232'
-ht-degree: 95%
+ht-degree: 100%
 ---
 
 # Adobe Brand Visibility {#using}
@@ -43,8 +43,8 @@ ht-degree: 95%
     + [목차 추가](/help/dashboards/opportunities/add-table-of-contents.md)
     + [복잡한 콘텐츠 간소화](/help/dashboards/opportunities/simplify-complex-content.md)
     + [Wikipedia 분석](/help/dashboards/opportunities/wikipedia-analysis.md)
-    + [인용한 YouTube 가시성 및 신뢰도 분석](/help/dashboards/opportunities/youtube-sentiment-analysis.md)
-    + [인용한 Reddit 가시성 및 신뢰도 분석](/help/dashboards/opportunities/reddit-sentiment-analysis.md)
+    + [인용된 YouTube 가시성 및 평판 분석](/help/dashboards/opportunities/youtube-sentiment-analysis.md)
+    + [인용된 Reddit 가시성 및 평판 분석](/help/dashboards/opportunities/reddit-sentiment-analysis.md)
     + [인용된 웹 소스 가시성 및 평판 분석](/help/dashboards/opportunities/cited-sentiment-analysis.md)
     + [제품 카탈로그 강화](/help/dashboards/opportunities/enrich-product-catalog.md)
     + [제품 세부 정보 페이지 보강](/help/dashboards/opportunities/enrich-product-detail-pages.md)
@@ -78,6 +78,6 @@ ht-degree: 95%
   + [Customer Journey Analytics 통합](/help/dashboards/customer-journey-analytics-integration.md)
   + [Semrush 제안](/help/dashboards/semrush-suggestions.md)
   + [인용 시도 횟수](/help/dashboards/citation-attempt.md)
-  + [생성된 페르소나](/help/dashboards/synthetic-personas.md)
+  + [합성 페르소나](/help/dashboards/synthetic-personas.md)
 + {hide-from-toc}[숨겨진 사용 v1](hidden-use-v1.md)
 + {hide-from-toc}[숨겨진 사용 v2](hidden-use-v2.md)
