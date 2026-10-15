@@ -30,7 +30,7 @@ ht-degree: 100%
 # Adobe Brand Visibility 개요
 
 <!--
->[!VIDEO](https://video.tv.adobe.com/v/3492471/?learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/3492476/?captions=kor&learn=on){transcript=true}
 
 -->
 

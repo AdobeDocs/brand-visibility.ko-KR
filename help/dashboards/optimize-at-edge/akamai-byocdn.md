@@ -54,7 +54,7 @@ Optimize at Edge를 위해 Akamai를 구성하는 방법은 두 가지입니다.
 
 ## 옵션 1: Adobe Brand Visibility의 가이드 설정
 
->[!VIDEO](https://video.tv.adobe.com/v/3497578/?quality=12&learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/3497592/?captions=kor&quality=12&learn=on){transcript=true}
 
 가이드 설정을 진행하려면 사용자의 Akamai 계정에 대상 속성의 그룹 및 계약에 대한 **PAPI(속성 관리자) — 읽기-쓰기** 액세스와 Akamai Staging 및 프로덕션에서 속성 버전을 활성화할 수 있는 권한을 가진 Akamai EdgeGrid API 클라이언트가 필요합니다. Adobe Brand Visibility는 이러한 자격 증명을 설정 시에만 사용하며 저장하지 않습니다.
 
