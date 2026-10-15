@@ -2,12 +2,10 @@
 title: 브랜드 가시성 개요
 description: 브랜드 가시성이 구성한 프롬프트 전략에 대해 조직의 AI 가시성을 측정하는 방법을 알아봅니다.
 source-git-commit: 996d3f49558b5955667946722be051805039634f
-workflow-type: ht
+workflow-type: tm+mt
 source-wordcount: '771'
 ht-degree: 100%
-
 ---
-
 
 # 브랜드 가시성 개요
 

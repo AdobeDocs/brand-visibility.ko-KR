@@ -2,12 +2,10 @@
 title: 브랜드 관리
 description: 브랜드 관리를 사용하여 브랜드를 만들고 시장을 구성하며 URL 및 연결을 관리하고 프롬프트를 구성하는 방법을 알아봅니다.
 source-git-commit: 298beffb28570abcd06cc760fa624826d8a6809d
-workflow-type: ht
+workflow-type: tm+mt
 source-wordcount: '1121'
 ht-degree: 100%
-
 ---
-
 
 # 브랜드 관리
 

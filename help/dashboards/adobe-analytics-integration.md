@@ -6,24 +6,30 @@ autotag-review: '2026-07-15T16:46:49.693Z'
 TQID: 'https://experienceleague.adobe.com/H0p8HV2bf1KuKYqF1ByAF2BpGlb4YScsWDQU5mMkTRY'
 product_v2:
   - id: d830747e-f8f3-4fce-8eff-d53b333b1639
+    internal-label: Brand Visibility
 feature_v2:
   - id: d1956731-2adb-4bb7-8301-2b239254ac72
+    internal-label: Administration
 subfeature_v2:
   - id: e69d5a42-0217-4ca5-9396-a9a826a170da
+    internal-label: Configuration
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
+    internal-label: Admin
 topic_v2:
   - id: c2be0313-b3ae-45e0-b454-d20bf54b23f2
+    internal-label: Measurement
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
+    internal-label: Optimization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
+    internal-label: Insights
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
+    internal-label: Administration
 source-git-commit: 080ca6ca28d213a151ce524f7fb4056ea0e57c9e
-workflow-type: ht
-source-wordcount: 1175
+workflow-type: tm+mt
+source-wordcount: '1175'
 ht-degree: 100%
-
 ---
-
 
 # Adobe Analytics 통합
 
@@ -109,7 +115,7 @@ AI 가시성은 이야기의 일부일 뿐입니다. 최적화 노력이 비즈�
 
 이 비디오에서는 Adobe Brand Visibility를 Adobe Analytics와 결합하여 AI 참조 트래픽이 참여, 전환 및 매출로 전환되는 방식을 보여주는 **비즈니스 영향** 보기를 소개합니다. 이를 통해 AI 존재의 진정한 가치를 측정할 수 있습니다.
 
->[!VIDEO](https://video.tv.adobe.com/v/3492510/?captions=kor&learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/3492503/?learn=on){transcript=true}
 
 ## 작동 방식 {#how-it-works}
 

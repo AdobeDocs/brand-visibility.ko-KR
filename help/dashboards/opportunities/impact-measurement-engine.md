@@ -2,12 +2,10 @@
 title: 영향 측정 엔진
 description: 영향 측정 엔진이 기회 작업 영역을 통해 배포된 최적화의 실제 영향을 확인하는 방법에 대해 알아봅니다.
 source-git-commit: d06acac997675bce05c7e314f9a5a3916343f065
-workflow-type: ht
+workflow-type: tm+mt
 source-wordcount: '769'
 ht-degree: 100%
-
 ---
-
 
 # 영향 측정 엔진
 
