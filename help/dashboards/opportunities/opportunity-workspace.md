@@ -2,12 +2,10 @@
 title: 기회 작업 영역
 description: 기회 작업 영역을 사용하여 AI 가시성 최적화 이니셔티브를 계획하고 실행 및 추적하며, 영향 추적 엔진을 통해 결과를 측정하는 방법을 알아봅니다.
 source-git-commit: d06acac997675bce05c7e314f9a5a3916343f065
-workflow-type: ht
+workflow-type: tm+mt
 source-wordcount: '492'
 ht-degree: 100%
-
 ---
-
 
 # 기회 작업 영역
 
@@ -54,7 +52,7 @@ ht-degree: 100%
 
 최적화가 진행되면 기회 작업 영역이 자동으로 전략을 업데이트하고 최적화 라이프사이클의 각 단계를 추적합니다.
 
-* 수집된 기준선
+* 기준선 수집됨
 * 최적화 배포됨
 * 영향 측정
 * 실험 완료

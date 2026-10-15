@@ -3,12 +3,10 @@ title: Customer Journey Analytics 통합
 description: CJA(Customer Journey Analytics)를 Adobe Brand Visibility와 연결하여 참조 트래픽 대시보드에서 AI 기반 검색, 사이트 참여 및 비즈니스 결과를 측정하는 방법에 대해 알아봅니다.
 feature: Referral Traffic
 source-git-commit: 5fbf99d1003739eb239cd7ad725c858ba5d7c853
-workflow-type: ht
+workflow-type: tm+mt
 source-wordcount: '1534'
 ht-degree: 100%
-
 ---
-
 
 # Customer Journey Analytics 통합
 

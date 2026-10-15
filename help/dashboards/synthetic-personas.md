@@ -1,15 +1,13 @@
 ---
-title: 생성된 페르소나
+title: 합성 페르소나
 description: 다양한 대상 세그먼트가 AI 검색과 상호 작용하는 방식을 반영하는 프롬프트로 프롬프트 라이브러리를 확장하는 데 생성된 페르소나 제안이 어떤 도움을 주는지에 대해 알아봅니다.
 source-git-commit: bef16c314ff90f929b2510f781d186bcc24299fe
-workflow-type: ht
+workflow-type: tm+mt
 source-wordcount: '434'
 ht-degree: 100%
-
 ---
 
-
-# 생성된 페르소나
+# 합성 페르소나
 
 생성된 페르소나 제안은 다양한 대상 세그먼트가 AI 검색과 상호 작용하는 방식을 반영하는 프롬프트를 생성하여 프롬프트 라이브러리를 확장하는 데 도움을 줍니다.
 

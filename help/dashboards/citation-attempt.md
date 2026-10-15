@@ -2,12 +2,10 @@
 title: 인용 시도 횟수
 description: AI 시스템이 이미 인용하고 있는 페이지에 프롬프트를 추천하여 프롬프트 라이브러리 격차를 식별하는 데 인용 시도 제안이 어떤 도움이 되는지 알아봅니다.
 source-git-commit: ec95f76ba93fe891f748a03772e2bda206c3fd6a
-workflow-type: ht
+workflow-type: tm+mt
 source-wordcount: '433'
 ht-degree: 100%
-
 ---
-
 
 # 인용 시도 횟수
 

@@ -2,12 +2,10 @@
 title: Semrush 제안
 description: 프롬프트 전략의 Semrush 제안을 통해 Semrush의 AI 가시성 데이터를 추적할 가치가 있는 엄선된 주제 집합으로 전환하는 방법을 알아봅니다.
 source-git-commit: 7dc90f58c399218153bd1014b9d058998b0bd6a6
-workflow-type: ht
+workflow-type: tm+mt
 source-wordcount: '767'
 ht-degree: 100%
-
 ---
-
 
 # Semrush 제안
 

@@ -2,12 +2,10 @@
 title: 프롬프트 관리
 description: 'Adobe Brand Visibility(이전 명칭: LLM Optimizer)에서 프롬프트 관리를 사용하여 AI 플랫폼 전반에서 브랜드의 가시성을 측정하는 데 사용되는 프롬프트를 정의하고 구성 및 유지 관리하는 방법을 알아봅니다.'
 source-git-commit: 63b6d18ba7584e9a822aabeabe6f3f21c2c7a4fe
-workflow-type: ht
+workflow-type: tm+mt
 source-wordcount: '1249'
 ht-degree: 100%
-
 ---
-
 
 # 프롬프트 관리 {#prompt-management}
 
