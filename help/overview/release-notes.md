@@ -26,15 +26,33 @@ topic_v2:
     internal-label: Insights
   - id: f8667931-f646-4dd3-af2a-b9d0cb8098ad
     internal-label: Taxonomy
-source-git-commit: 949dd9469d14fc81a231996fbec702a42bca5a18
-workflow-type: ht
-source-wordcount: '3369'
-ht-degree: 100%
+source-git-commit: 8e3bbe89acd73a3ae67b81b39c44d53e326222ec
+workflow-type: tm+mt
+source-wordcount: '3516'
+ht-degree: 96%
 ---
 
 # 릴리스 정보
 
 Adobe Brand Visibility은 새로운 기능, 개선 사항 및 버그 수정으로 정기적으로 업데이트됩니다. 아래 릴리스 노트를 검토하여 각 릴리스에서 변경된 사항을 알아보십시오.
+
+## 2026-10-23
+
+**새로운 기능:**
+
+* **프롬프트 라이브러리**
+  * **결제 고객을 위한 사용자 지정 태그** - 이제 프롬프트 라이브러리의 사용자 지정 태그를 모든 결제 Adobe Brand Visibility 고객이 사용할 수 있으므로 프롬프트에 태그를 지정하여 자체 분류법에 따라 큰 프롬프트 라이브러리를 구성할 수 있습니다.
+* **기회 및 기회 작업 영역**
+  * **실험 완료 알림** - Opportunity Workspace에서 이제 실험이 완료되면 알림이 전송되며 결과로 바로 연결되므로 다시 확인할 필요가 없습니다.
+
+## 버그 수정
+
+* 스프레드시트 인코딩으로 프롬프트 라이브러리 CSV 파일의 중첩된 태그 계층이 손상되는 문제를 해결했습니다.
+* 호스트 이름을 공유하는 지역 사이트의 요청에 잘못된 브랜드를 사용하는 URL 검사기를 수정했습니다.
+* 잘못된 잠재적 URL 필터링 및 카운트를 보여주는 요약 기회를 수정하고 목록의 표시 상한을 제거했습니다. 이제 배포 및 롤백 제한은 고유 URL을 계산합니다.
+* Opportunity Workspace 의 롤백된 제안 사항이 Fixed 상태로 잘못 반환되는 문제가 해결되었습니다.
+* 여러 지역화 수정 사항입니다.
+
 
 ## 2026-10-09
 
@@ -325,7 +343,7 @@ Adobe Brand Visibility은 새로운 기능, 개선 사항 및 버그 수정으�
 * **URL 수준 최적화 기회** - [URL 검사기](/help/dashboards/url-inspector.md) 의 시각적 표시기는 최적화 기회가 있는 URL을 보여주고, URL 세부 정보 대화 상자는 더 자세한 정보를 제공합니다.
 * **향상된 &quot;기타 BYOCDN&quot; 온보딩** - 모든 고객 CDN 구성에 대한 지원이 확장되었습니다. [기타(수동 업로드)](/help/overview/log-forwarding/other.md)를 참조하십시오.
 * **URL 세부 정보의 실행 횟수** - [URL 검사기](/help/dashboards/url-inspector.md) URL 세부 정보 대화 상자에서 토픽 및 프롬프트에 대한 실행 횟수를 표시합니다.
-* **에이전틱 트래픽의 고유 에이전트](/help/dashboards/agentic-traffic.md) 인사이트** - 새로운 고유 에이전트 열에 팝오버를 통해 에이전트 수와 이름이 표시됩니다.[
+* **에이전틱 트래픽의 고유 에이전트[&#128279;](/help/dashboards/agentic-traffic.md) 인사이트** - 새로운 고유 에이전트 열에 팝오버를 통해 에이전트 수와 이름이 표시됩니다.
 * **독일의 Google AI 모드 지원** - [브랜드 존재감](/help/dashboards/brand-visibility-overview.md) 추적에 독일의 Google AI 모드 지원이 포함됩니다.
 * **향상된 브랜드 존재감 내보내기** - 이제 데이터 인사이트 내보내기에 가시성 점수, 언급 및 자체 소유 인용에 대한 트렌드 데이터가 포함됩니다. [브랜드 가시성 개요](/help/dashboards/brand-visibility-overview.md)를 참조하십시오.
 * **토픽 근거 팝오버 추가** - 팝오버는 토픽이 특정 방식으로 인기 있거나 분류되는 이유를 설명합니다. [프롬프트 관리](/help/dashboards/prompt-management.md)를 참조하십시오.
