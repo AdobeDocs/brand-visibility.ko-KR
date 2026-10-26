@@ -26,15 +26,33 @@ topic_v2:
     internal-label: Insights
   - id: f8667931-f646-4dd3-af2a-b9d0cb8098ad
     internal-label: Taxonomy
-source-git-commit: 949dd9469d14fc81a231996fbec702a42bca5a18
-workflow-type: ht
-source-wordcount: '3369'
-ht-degree: 100%
+source-git-commit: 8e3bbe89acd73a3ae67b81b39c44d53e326222ec
+workflow-type: tm+mt
+source-wordcount: '3516'
+ht-degree: 96%
 ---
 
 # 릴리스 정보
 
 Adobe Brand Visibility은 새로운 기능, 개선 사항 및 버그 수정으로 정기적으로 업데이트됩니다. 아래 릴리스 노트를 검토하여 각 릴리스에서 변경된 사항을 알아보십시오.
+
+## 2026-10-23
+
+**새로운 기능:**
+
+* **프롬프트 라이브러리**
+  * **결제 고객을 위한 사용자 지정 태그** - 이제 프롬프트 라이브러리의 사용자 지정 태그를 모든 결제 Adobe Brand Visibility 고객이 사용할 수 있으므로 프롬프트에 태그를 지정하여 자체 분류법에 따라 큰 프롬프트 라이브러리를 구성할 수 있습니다.
+* **기회 및 기회 작업 영역**
+  * **실험 완료 알림** - Opportunity Workspace에서 이제 실험이 완료되면 알림이 전송되며 결과로 바로 연결되므로 다시 확인할 필요가 없습니다.
+
+## 버그 수정
+
+* 스프레드시트 인코딩으로 프롬프트 라이브러리 CSV 파일의 중첩된 태그 계층이 손상되는 문제를 해결했습니다.
+* 호스트 이름을 공유하는 지역 사이트의 요청에 잘못된 브랜드를 사용하는 URL 검사기를 수정했습니다.
+* 잘못된 잠재적 URL 필터링 및 카운트를 보여주는 요약 기회를 수정하고 목록의 표시 상한을 제거했습니다. 이제 배포 및 롤백 제한은 고유 URL을 계산합니다.
+* Opportunity Workspace 의 롤백된 제안 사항이 Fixed 상태로 잘못 반환되는 문제가 해결되었습니다.
+* 여러 지역화 수정 사항입니다.
+
 
 ## 2026-10-09
 
