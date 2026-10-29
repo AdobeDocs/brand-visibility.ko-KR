@@ -251,7 +251,7 @@ Analytics 통합을 사용하면 AI 생성 트래픽으로 인한 참조 트래�
 
 테이블 위의 검색 필드를 사용하여 이름별로 태그를 찾습니다.
 
-![Brands Management의 태그 탭에 프롬프트 수, 시장, 편집 및 삭제 작업이 포함된 태그와 하위 태그가 나열됩니다.1}](/help/dashboards/assets/brands-management-tags-tab.png)
+![Brands Management의 태그 탭에 프롬프트 수, 시장, 편집 및 삭제 작업이 포함된 태그와 하위 태그가 나열됩니다.1&rbrace;](/help/dashboards/assets/brands-management-tags-tab.png)
 
 #### 태그 만들기 {#create-a-tag}
 
