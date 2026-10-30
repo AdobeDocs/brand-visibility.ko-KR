@@ -19,7 +19,7 @@ ht-degree: 69%
 1. 최적화 전후의 결과 비교
 1. 기회 작업 영역에 영향 분석 생성
 
-이 워크플로는 최소한의 수동 노력으로 추천부터 측정 가능한 영향에 이르기까지의 전체적인 최적화 경험을 제공합니다. [데모 연습 보기](https://experienceleague.adobe.com/en/docs/brand-visibility-learn/tutorials/measurement/how-does-the-impact-measurement-engine-work).
+이 워크플로는 최소한의 수동 노력으로 추천부터 측정 가능한 영향에 이르기까지의 전체적인 최적화 경험을 제공합니다. [데모 연습 보기](https://experienceleague.adobe.com/ko/docs/brand-visibility-learn/tutorials/measurement/how-does-the-impact-measurement-engine-work).
 
 ![완료된 콘텐츠 가시성 복구 전략에 대한 주요 결과 및 최적화 프로세스를 보여주는 기회 작업 영역의 전략 카드](/help/dashboards/opportunities/assets/impact-measurement-engine-overview.png)
 
