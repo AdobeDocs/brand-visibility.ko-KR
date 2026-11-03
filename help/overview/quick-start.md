@@ -27,9 +27,9 @@ topic_v2:
     internal-label: Customer journeys
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 84fb5f9c8c30ef1d8f781350e8891b17b62c46bf
+source-git-commit: ba8633ee723c87e2a36d0f6e25f9ff47fc425353
 workflow-type: tm+mt
-source-wordcount: '1365'
+source-wordcount: '1366'
 ht-degree: 83%
 ---
 
@@ -59,7 +59,7 @@ Adobe Brand Visibility를 시작하려면 온보딩 프로세스를 완료하십
 #### 구성 요구 사항
 
 * 사이트의 허용 목록에 추가하다.txt 파일 또는 보트 트래픽 관리 규칙에 `Spacecat/1.0` 사용자 에이전트를 robots에 추가합니다.
-* 허용 목록에 추가하다는 CDN, 방화벽 또는 봇 트래픽 관리 구성 아래에 나열된 IP 주소 및 CIDR 범위를 사용하여 Adobe Brand Visibility 서비스가 공개 페이지에 액세스할 수 있도록 합니다.
+* 허용 목록에 추가하다는 CDN, 방화벽 또는 봇 트래픽 관리 구성 아래에 나열된 IP 주소 및 CIDR 범위를 통해 Adobe Brand Visibility 서비스가 공개 페이지에 액세스할 수 있도록 합니다.
 * 공개 페이지가 도메인 또는 CDN 수준에서 차단되지 않았는지 확인합니다. 제한된 액세스는 Adobe Brand Visibility이 콘텐츠를 분석하고 통찰력 및 최적화 권장 사항을 생성하지 못하도록 할 수 있습니다.
 
 #### IP 주소 허용 목록
@@ -91,11 +91,9 @@ Adobe Brand Visibility에서 공개 콘텐츠에 액세스할 수 있도록 다�
 
 #### 액세스 문제 해결
 
-콘텐츠 가시성이 대시보드에 낮게 나타나거나 예상 권장 사항이 누락된 경우 Adobe Brand Visibility에서 공개 페이지에 액세스할 수 있는지 확인하십시오.
+콘텐츠 가시성이 대시보드에 낮게 나타나거나 예상 권장 사항이 누락된 경우 Adobe Brand Visibility에서 공개 페이지에 액세스할 수 있는지 확인하십시오.제한된 액세스는 불완전한 색인화의 일반적인 원인이며 FAQ 기회, 브랜드 클레임 팩트 확인 및 콘텐츠 권장 사항과 같은 기능에 영향을 줄 수 있습니다.
 
-제한된 액세스는 불완전한 색인화의 일반적인 원인이며 FAQ 기회, 브랜드 클레임 팩트 확인 및 콘텐츠 권장 사항과 같은 기능에 영향을 줄 수 있습니다.
-
-위에 나열된 `Spacecat/1.0` 사용자 에이전트와 IP 주소가 사이트의 해당 액세스 제어 구성에서 허용되는지 확인하십시오.
+또한 위에 나열된 `Spacecat/1.0` 사용자 에이전트와 IP 주소가 사이트의 해당 액세스 제어 구성에서 허용되는지 확인하십시오.
 
 ## 1단계: 브랜드 이름 및 도메인 온보딩 {#step-1-onboard-your-domain}
 
