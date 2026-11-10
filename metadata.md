@@ -8,7 +8,7 @@ usetq: true
 type: Documentation
 description: 브랜드 가시성 설명서입니다.
 mini-toc-levels: 2
-git-repo: https://github.com/AdobeDocs/brand-visibility.en
+git-repo: https://github.com/AdobeDocs/brand-visibility.ko-KR
 index: true
 recommendations: noDisplay
 source-git-commit: 5659bb14cb4d2140a780164b8583f99b6260d694
