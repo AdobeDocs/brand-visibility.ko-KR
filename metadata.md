@@ -8,11 +8,10 @@ usetq: true
 type: Documentation
 description: 브랜드 가시성 설명서입니다.
 mini-toc-levels: 2
-feature-set: LLM Optimizer
 git-repo: https://github.com/AdobeDocs/brand-visibility.ko-KR
 index: true
 recommendations: noDisplay
-source-git-commit: b5b71bffaa355d7e90d640cabf3bec49455aa00e
+source-git-commit: 5659bb14cb4d2140a780164b8583f99b6260d694
 workflow-type: tm+mt
 source-wordcount: '67'
 ht-degree: 0%
