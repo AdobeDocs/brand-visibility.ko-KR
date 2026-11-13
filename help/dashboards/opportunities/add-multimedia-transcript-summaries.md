@@ -25,17 +25,13 @@ topic_v2:
     internal-label: Optimization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
+source-git-commit: 3ac176f6fb8f593a826b2bc721f8c3b0fadee327
 workflow-type: tm+mt
-source-wordcount: '779'
+source-wordcount: '744'
 ht-degree: 100%
 ---
 
 # 멀티미디어 트랜스크립트 요약 추가
-
->[!NOTE]
->
-> **얼리 액세스** - 멀티미디어 트랜스크립트 요약 추가는 얼리 액세스에서 사용할 수 있습니다. 기능이 향상되면 가용성, 적격성 및 워크플로의 일부가 변경될 수 있습니다. 액세스에 대한 질문이 있는 경우 Adobe 계정 팀에 문의하십시오.
 
 멀티미디어 트랜스크립트 요약 추가 기회는 AI 에이전트가 읽을 수 있는 트랜스크립트나 짧은 텍스트 요약이 없는 중요한 정보가 비디오나 다른 미디어에 있는 페이지를 식별합니다. 미디어와 주변 페이지 컨텍스트에 기반을 둔 **AI 생성 트랜스크립트 요약**&#x200B;을 소개합니다. 멀티미디어 콘텐츠를 AI 에이전트가 이해할 수 있도록 만들어 놓치는 주요 브랜드 정보를 복구하는 데 도움이 됩니다.
 
