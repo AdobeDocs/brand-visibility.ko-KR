@@ -3,9 +3,9 @@ user-guide-title: Adobe Brand Visibility
 breadcrumb-title: Adobe Brand Visibility
 user-guide-description: Adobe Brand Visibility를 통해 브랜드를 성장시키십시오. 언급을 추적하고, 인사이트를 발견하며, AI 기반 검색을 주도하십시오. 가시성을 제어하고, 지금 최적화를 시작하십시오!
 color: red
-source-git-commit: 51e3a72230d690ae84e92512f4d4272d2ead5d6c
+source-git-commit: 436cbb368799083eadcb0d6a75c42cbd4538d42d
 workflow-type: tm+mt
-source-wordcount: '236'
+source-wordcount: '238'
 ht-degree: 98%
 ---
 
@@ -42,6 +42,7 @@ ht-degree: 98%
     + [멀티미디어 트랜스크립트 요약 추가](/help/dashboards/opportunities/add-multimedia-transcript-summaries.md)
     + [목차 추가](/help/dashboards/opportunities/add-table-of-contents.md)
     + [복잡한 콘텐츠 간소화](/help/dashboards/opportunities/simplify-complex-content.md)
+    + [콘텐츠 새로 고침](/help/dashboards/opportunities/content-freshness.md)
     + [Wikipedia 분석](/help/dashboards/opportunities/wikipedia-analysis.md)
     + [인용된 YouTube 가시성 및 평판 분석](/help/dashboards/opportunities/youtube-sentiment-analysis.md)
     + [인용된 Reddit 가시성 및 평판 분석](/help/dashboards/opportunities/reddit-sentiment-analysis.md)
