@@ -19,19 +19,15 @@ topic_v2:
     internal-label: Optimization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 51e3a72230d690ae84e92512f4d4272d2ead5d6c
+source-git-commit: 88dec749b0c30e7f86b28209f865e5a327788033
 workflow-type: tm+mt
-source-wordcount: '1630'
+source-wordcount: '1613'
 ht-degree: 0%
 ---
 
 # H1 및 Meta 태그
 
 H1 제목, 페이지 제목 및 메타 설명은 검색 엔진이 페이지에 대한 내용을 파악하기 위해 가장 먼저 읽는 항목 중 하나입니다. 잘 타기팅된 태그를 지우면 페이지에 중요한 검색 등급이 지정되고 검색 결과에서 더 많은 클릭 수를 얻을 수 있습니다. AI 답변에도 등급이 중요할 수 있습니다. 일부 프롬프트의 경우 AI 답변 엔진이 자체 웹 검색을 실행하여 소스를 검색하므로 해당 검색에 대한 등급을 매기는 페이지를 쉽게 찾을 수 있습니다. 이러한 태그가 누락되거나 너무 길고 모호한 경우 중요한 페이지도 간과할 수 있습니다. H1 및 Meta 태그는 개선의 여지가 가장 많은 페이지를 찾고 태그에 대한 재작성을 제안합니다. SEO(기존 검색의 순위)와 GEO(생성 엔진 최적화: AI 응답 엔진이 웹을 검색할 때 검색) 모두를 지원합니다.
-
->[!NOTE]
->
->이 영업 기회는 현재 Beta 버전입니다. Adobe Brand Visibility에서는 **[Beta] H1 및 메타태그 최적화**&#x200B;로 표시됩니다.
 
 ## H1 및 Meta 태그 사용 요구 사항
 
