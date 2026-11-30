@@ -1,9 +1,9 @@
 ---
 title: 브랜드 클레임
 description: Adobe Brand Visibility의 브랜드 클레임이 브랜드에 대한 AI 시스템의 설명 및 증거에 대한 팩트 확인 클레임을 표시하는 방법에 대해 알아보고, 인식을 식별하고, 클레임의 우선 순위를 지정하고, 조치를 취할 수 있습니다.
-source-git-commit: 32edaa22039f2ef284f9ca010d3dc890f3c12231
+source-git-commit: 986d237443f7c1abc785db0c71624825d7277a18
 workflow-type: tm+mt
-source-wordcount: '3092'
+source-wordcount: '3078'
 ht-degree: 11%
 ---
 
@@ -54,7 +54,7 @@ AI 생성 응답은 원래 프롬프트의 주제를 벗어난 정보를 포함�
 
 이러한 신호는 주의를 요할 수 있는 반복 인식으로부터 개별 진술을 구별하는 데 도움이 된다.
 
-### 팩트 확인 작동 방식 {#how-fact-checking-works}
+## 팩트 확인 작동 방식 {#how-fact-checking-works}
 
 팩트 검사는 AI 시스템이 브랜드에 대해 주장하는 내용이 증거에 의해 뒷받침되는지 파악하는 데 도움이 됩니다.
 
