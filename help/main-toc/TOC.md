@@ -3,10 +3,10 @@ user-guide-title: Adobe Brand Visibility
 breadcrumb-title: Adobe Brand Visibility
 user-guide-description: Adobe Brand Visibility를 통해 브랜드를 성장시키십시오. 언급을 추적하고, 인사이트를 발견하며, AI 기반 검색을 주도하십시오. 가시성을 제어하고, 지금 최적화를 시작하십시오!
 color: red
-source-git-commit: 436cbb368799083eadcb0d6a75c42cbd4538d42d
+source-git-commit: 2ca46fa9167d0a39c25f4f73915f33578efa831b
 workflow-type: tm+mt
-source-wordcount: '238'
-ht-degree: 98%
+source-wordcount: '250'
+ht-degree: 94%
 ---
 
 # Adobe Brand Visibility {#using}
@@ -23,6 +23,10 @@ ht-degree: 98%
   + [대시보드 개요](/help/dashboards/dashboards-overview.md)
   + [AI 가시성](/help/dashboards/ai-visibility.md)
   + [프롬프트 관리](/help/dashboards/prompt-management.md)
+  + [개요 대시보드](/help/dashboards/overview-dashboard.md)
+  + ABV MCP{#mcp}
+    + [ABV MCP](/help/dashboards/abv-mcp.md)
+    + [ABV에게 작업 요청](/help/dashboards/abv-mcp/ask-abv-in-action.md)
   + 브랜드 가시성{#brand-visibility}
     + [브랜드 가시성 개요](/help/dashboards/brand-visibility-overview.md)
     + [브랜드 존재감(Semrush 제공)](/help/dashboards/brand-presence-semrush.md)
@@ -50,6 +54,7 @@ ht-degree: 98%
     + [제품 카탈로그 강화](/help/dashboards/opportunities/enrich-product-catalog.md)
     + [제품 세부 정보 페이지 보강](/help/dashboards/opportunities/enrich-product-detail-pages.md)
     + [H1 및 Meta 태그](/help/dashboards/opportunities/h1-meta-tags.md)
+  + [사용자 지정 보기](/help/dashboards/custom-views.md)
   + [브랜드 관리](/help/dashboards/brands-management.md)
   + [고객 구성](/help/dashboards/customer-configuration.md)
   + [공동 작업](/help/dashboards/collaboration.md)
