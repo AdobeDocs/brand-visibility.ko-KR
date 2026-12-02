@@ -1,11 +1,11 @@
 ---
 title: Adobe Commerce 통합
-description: Adobe Commerce Cloud 또는 온-프레미스, Adobe Commerce Optimizer 또는 서드파티 카탈로그를 [!DNL Adobe Brand Visibility]에 연결하는 방법에 대해 알아봅니다.
+description: Adobe Commerce Cloud 또는 온-프레미스, [!DNL Adobe Commerce as a Cloud Service], Adobe Commerce Optimizer 또는 서드파티 카탈로그를 [!DNL Adobe Brand Visibility]에 연결하는 방법에 대해 알아봅니다.
 role: Admin, User
 recommendations: noCatalog
-source-git-commit: 447eb4a4791d1dfca6d378bc4f1e3433fcd2867b
+source-git-commit: d30d8e3a0003dfea811590b3e56868a2b3f1a6cb
 workflow-type: tm+mt
-source-wordcount: '934'
+source-wordcount: '952'
 ht-degree: 2%
 ---
 
@@ -17,7 +17,9 @@ ht-degree: 2%
 
 카탈로그 소스와 일치하는 작업 사용:
 
-- [[!DNL Adobe Commerce Cloud] 또는 온-프레미스 배포](#connect-your-adobe-commerce-cloud-or-on-premises-catalog)
+[!DNL Adobe Commerce Optimizer]에 수집된 클라우드 인프라 또는 온-프레미스 카탈로그, [!DNL Adobe Commerce Optimizer] 카탈로그 또는 타사 카탈로그의 [!DNL Adobe Commerce]
+
+- [[!DNL Adobe Commerce Cloud] 또는 온-프레미스 배포 또는 [!DNL Adobe Commerce as a Cloud Service]](#connect-your-adobe-commerce-cloud-or-on-premises-catalog)
 - [[!DNL Adobe Commerce Optimizer]](#connect-your-adobe-commerce-optimizer-or-third-party-commerce-catalog)
 - [서드파티 상거래 플랫폼](https://experienceleague.adobe.com/en/docs/commerce/abv-integration/third-party-commerce/third-party-commerce)
 
@@ -31,7 +33,7 @@ ht-degree: 2%
 - 샌드박스를 구성하는지 프로덕션 환경을 구성하는지 알 수 있으며, 카탈로그 및 [!DNL Adobe Brand Visibility]이(가) 의도한 환경을 사용합니다.
 - Commerce 관리자는 아키텍처별 액세스 세부 사항을 제공할 수 있습니다. [!DNL Adobe Commerce Optimizer]의 경우 기술 계정 관리자에게 문의하여 테넌트 연결을 완료하십시오.
 
-## Adobe Commerce Cloud 또는 온프레미스 카탈로그 연결
+## Adobe Commerce Cloud, 온-프레미스 또는 [!DNL Adobe Commerce as a Cloud Service] 카탈로그 연결 {#connect-your-adobe-commerce-cloud-or-on-premises-catalog}
 
 [!DNL Adobe Brand Visibility]이(가) [!DNL Adobe Commerce] 카탈로그에 액세스할 수 있도록 저장소 보기 연결을 구성하십시오. 스토어 보기 URL, 환경 ID, 웹 사이트 코드, 스토어 코드 및 스토어 보기 코드가 준비됩니다.
 
@@ -140,7 +142,7 @@ ht-degree: 2%
 
 ## 다음 단계
 
-클라우드 또는 온프레미스의 [!DNL Adobe Commerce], [!DNL Adobe Commerce Optimizer] 또는 타사 카탈로그를 [!DNL Adobe Brand Visibility]에 연결한 후 카탈로그 및 제품 페이지 목록 기회를 잠금 해제할 수 있습니다.
+클라우드 또는 온-프레미스, [!DNL Adobe Commerce as a Cloud Service], [!DNL Adobe Commerce Optimizer] 또는 타사 카탈로그를 [!DNL Adobe Brand Visibility]에 연결한 후 카탈로그 및 제품 페이지 목록 기회를 잠금 해제할 수 있습니다.[!DNL Adobe Commerce]
 
 - [카탈로그 강화 기회](./opportunities/enrich-product-catalog.md)
 - [제품 세부 사항 페이지 영업 기회](./opportunities/enrich-product-detail-pages.md)
