@@ -73,7 +73,7 @@ Adobe Commerce 카탈로그 에이전트는 제품 카탈로그 데이터를 읽
 
 선택한 제품에 대한 제안을 검토하고 선택적으로 편집했으면 **최적화 배포**&#x200B;를 클릭하여 업데이트된 제품 이름과 설명을 Adobe Commerce 카탈로그에 게시합니다. 확인 대화 상자에 선택한 제품과 적용 중인 변경 사항이 표시됩니다. 확인 후 결과 화면에서 성공적으로 업데이트된 제품을 확인합니다.
 
-보강은 Adobe Commerce 카탈로그에 직접 적용되기 때문에 상점, 광고 피드 및 직접적인 LLM 제품 통합을 포함하여 카탈로그를 사용하는 모든 채널에서 업데이트된 제품 이름과 설명을 즉시 사용할 수 있습니다. 이렇게 하면 제품이 나타나는 모든 면에서 일관되고 고품질의 정보가 전달됩니다. Commerce 관리자의 카탈로그 보강에 대한 자세한 내용은 [Adobe Commerce 설명서](https://experienceleague.adobe.com/en/docs/commerce/abv-integration/enrich-products/enrich-product-catalog)를 참조하세요.
+보강은 Adobe Commerce 카탈로그에 직접 적용되기 때문에 상점, 광고 피드 및 직접적인 LLM 제품 통합을 포함하여 카탈로그를 사용하는 모든 채널에서 업데이트된 제품 이름과 설명을 즉시 사용할 수 있습니다. 이렇게 하면 제품이 나타나는 모든 면에서 일관되고 고품질의 정보가 전달됩니다. Commerce 관리자의 카탈로그 보강에 대한 자세한 내용은 [Adobe Commerce 설명서](https://experienceleague.adobe.com/ko/docs/commerce/abv-integration/enrich-products/enrich-product-catalog)를 참조하세요.
 
 >[!NOTE]
 >
