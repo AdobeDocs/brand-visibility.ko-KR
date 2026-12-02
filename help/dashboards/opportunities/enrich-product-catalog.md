@@ -21,10 +21,10 @@ topic_v2:
     internal-label: Optimization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
+source-git-commit: 4919b6b556b3357a054ae01a3f7c15cfa6821afc
 workflow-type: tm+mt
-source-wordcount: '1270'
-ht-degree: 100%
+source-wordcount: '1288'
+ht-degree: 96%
 ---
 
 # 제품 카탈로그 강화
@@ -39,10 +39,6 @@ LLM은 제품 속성을 실제 가치, 사용 사례 및 쇼핑객 의도에 연
 - **에이전틱 트래픽** - 콘텐츠를 탐색, 검색 또는 참여하기 위해 사용자를 대신하여 동작하는 자율 AI 에이전트(예: LLM 기반 어시스턴트 또는 봇)에 의해 시작 및 구동되는 사이트에서의 총 방문 횟수 및 상호 작용 수입니다.
 
 ![제품 카탈로그 강화 대시보드](/help/dashboards/opportunities/assets/enrich-product-catalog-overview.png)
-
->[!NOTE]
->
->이 기회는 현재 Beta에 있으며 Adobe Commerce 고객이 활성화할 수 있습니다. Beta에 액세스하려면 계정 관리자에게 문의하십시오.
 
 ## 작동 방식
 
@@ -77,11 +73,11 @@ Adobe Commerce 카탈로그 에이전트는 제품 카탈로그 데이터를 읽
 
 선택한 제품에 대한 제안을 검토하고 선택적으로 편집했으면 **최적화 배포**&#x200B;를 클릭하여 업데이트된 제품 이름과 설명을 Adobe Commerce 카탈로그에 게시합니다. 확인 대화 상자에 선택한 제품과 적용 중인 변경 사항이 표시됩니다. 확인 후 결과 화면에서 성공적으로 업데이트된 제품을 확인합니다.
 
-보강은 Adobe Commerce 카탈로그에 직접 적용되기 때문에 상점, 광고 피드 및 직접적인 LLM 제품 통합을 포함하여 카탈로그를 사용하는 모든 채널에서 업데이트된 제품 이름과 설명을 즉시 사용할 수 있습니다. 이렇게 하면 제품이 나타나는 모든 면에서 일관되고 고품질의 정보가 전달됩니다.
+보강은 Adobe Commerce 카탈로그에 직접 적용되기 때문에 상점, 광고 피드 및 직접적인 LLM 제품 통합을 포함하여 카탈로그를 사용하는 모든 채널에서 업데이트된 제품 이름과 설명을 즉시 사용할 수 있습니다. 이렇게 하면 제품이 나타나는 모든 면에서 일관되고 고품질의 정보가 전달됩니다. Commerce 관리자의 카탈로그 보강에 대한 자세한 내용은 [Adobe Commerce 설명서](https://experienceleague.adobe.com/ko/docs/commerce/abv-integration/enrich-products/enrich-product-catalog)를 참조하세요.
 
 >[!NOTE]
 >
->카탈로그 보강은 Adobe Brand Visibility가 Adobe Commerce에 연결되어 있어야 합니다. Commerce 인스턴스가 아직 Adobe Brand Visibility에 연결되어 있지 않은 경우 보강 기능이 적용되기 전에 연결 설정으로 이동합니다.
+>카탈로그 보강은 Adobe Brand Visibility가 Adobe Commerce에 연결되어 있어야 합니다. Commerce 인스턴스가 아직 Adobe Brand Visibility에 연결되어 있지 않은 경우 보강 기능이 적용되기 전에 연결 설정으로 이동합니다. Cloud의 Adobe Commerce 또는 Adobe Commerce Optimizer을 Adobe Brand Visibility에 연결하는 방법에 대해 [자세히 알아보기](../adobe-commerce-integration.md).
 
 ![보강 적용 대화 상자](/help/dashboards/opportunities/assets/enrich-product-catalog-deploy.png)
 
