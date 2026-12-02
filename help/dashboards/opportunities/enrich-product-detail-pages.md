@@ -25,10 +25,10 @@ topic_v2:
     internal-label: Optimization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
+source-git-commit: 2d7e602237eaca26edfca66190c0afac2302bcbe
 workflow-type: tm+mt
-source-wordcount: '1216'
-ht-degree: 100%
+source-wordcount: '1234'
+ht-degree: 98%
 ---
 
 # 제품 세부 정보 페이지 보강
@@ -78,7 +78,7 @@ Adobe Commerce 카탈로그 에이전트는 변형, 더 깊은 제품 관계, �
 >
 >최적화를 배포하려면 (1) Adobe Brand Visibility를 Adobe Commerce에 연결하고 (2) Edge 온보딩 프로세스에서 최적화해야 합니다.
 
-Commerce 인스턴스가 아직 Adobe Brand Visibility에 연결되어 있지 않은 경우 보강 기능이 적용되기 전에 연결 설정으로 이동합니다.
+Commerce 인스턴스가 아직 Adobe Brand Visibility에 연결되어 있지 않은 경우 보강 기능이 적용되기 전에 연결 설정으로 이동합니다. Cloud의 Adobe Commerce 또는 Adobe Commerce Optimizer을 Adobe Brand Visibility에 연결하는 방법에 대해 [자세히 알아보기](../adobe-commerce-integration.md).
 
 아직 온보딩하지 않은 경우 **최적화 배포**&#x200B;를 클릭하면 온보딩 프로세스로 이동합니다. Optimize at Edge 작동 방법, 지원되는 CDN 공급자 및 온보딩 프로세스에 대한 자세한 내용은 [Optimize at Edge](https://experienceleague.adobe.com/ko/docs/llm-optimizer/using/resources/optimize-at-edge/overview#what-is-optimize-at-edge) 페이지를 참조하십시오.
 
