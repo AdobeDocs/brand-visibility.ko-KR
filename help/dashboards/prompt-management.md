@@ -1,10 +1,10 @@
 ---
 title: 프롬프트 관리
 description: 'Adobe Brand Visibility(이전 명칭: LLM Optimizer)에서 프롬프트 관리를 사용하여 AI 플랫폼 전반에서 브랜드의 가시성을 측정하는 데 사용되는 프롬프트를 정의하고 구성 및 유지 관리하는 방법을 알아봅니다.'
-source-git-commit: 63b6d18ba7584e9a822aabeabe6f3f21c2c7a4fe
+source-git-commit: c89be284f69762d1c0c5b394bb5a87427c74c85e
 workflow-type: tm+mt
-source-wordcount: '1249'
-ht-degree: 100%
+source-wordcount: '1288'
+ht-degree: 96%
 ---
 
 # 프롬프트 관리 {#prompt-management}
@@ -22,6 +22,12 @@ ht-degree: 100%
 * 프롬프트 전략 수립 및 개선
 * 가시성 측정에 사용되는 프롬프트 관리
 * 카테고리, 의도 및 추적된 URL에 대한 프롬프트 적용 범위 모니터링
+
+## 프롬프트 전략 - 추측 건너뛰기
+
+이 비디오는 프롬프트 전략이 무엇인지, 처음부터 합성 프롬프트 세트를 작성하는 대신 브랜드 가시성의 프롬프트 전략에 의존하는 방법 및 Adobe Brand Visibility에서 프롬프트 전략을 사용하는 방법을 보여 줍니다.
+
+>[!VIDEO](https://video.tv.adobe.com/v/3507102/?learn=on){transcript=true}
 
 ## 프롬프트 관리의 기능 {#capabilities}
 

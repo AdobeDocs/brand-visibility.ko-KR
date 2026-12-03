@@ -21,18 +21,13 @@ topic_v2:
     internal-label: Insights
   - id: fc314d1d-7cb9-4a38-8dbd-8f9b6478f40d
     internal-label: Content strategy
-source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
+source-git-commit: f498e583c354701acc33f9a8a4208c1f3711e7f5
 workflow-type: tm+mt
 source-wordcount: '681'
 ht-degree: 100%
 ---
 
 # Adobe Brand Visibility 개요
-
-<!--
->[!VIDEO](https://video.tv.adobe.com/v/3492476/?captions=kor&learn=on){transcript=true}
-
--->
 
 이 페이지에서는 도구 사용을 시작하기 전에 Adobe Brand Visibility에 대해 알아야 할 모든 사항을 설명합니다.
 
