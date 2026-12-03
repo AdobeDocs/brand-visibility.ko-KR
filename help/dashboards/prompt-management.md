@@ -27,7 +27,7 @@ ht-degree: 96%
 
 이 비디오는 프롬프트 전략이 무엇인지, 처음부터 합성 프롬프트 세트를 작성하는 대신 브랜드 가시성의 프롬프트 전략에 의존하는 방법 및 Adobe Brand Visibility에서 프롬프트 전략을 사용하는 방법을 보여 줍니다.
 
->[!VIDEO](https://video.tv.adobe.com/v/3507102/?learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/3507136/?captions=kor&learn=on){transcript=true}
 
 ## 프롬프트 관리의 기능 {#capabilities}
 
