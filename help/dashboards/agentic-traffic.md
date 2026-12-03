@@ -21,10 +21,10 @@ topic_v2:
     internal-label: Reporting
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
+source-git-commit: 6564f05c06d147d2d0535c02899bc0cd673f8866
 workflow-type: tm+mt
-source-wordcount: '1253'
-ht-degree: 100%
+source-wordcount: '1298'
+ht-degree: 96%
 ---
 
 # 에이전틱 트래픽 {#agentic-traffic}
@@ -41,6 +41,12 @@ ht-degree: 100%
 * [에이전틱 트래픽 트렌드](#agentic-trends)
 * [상단 및 하단 증가 항목](#top-bottom-movers)
 * [사용자 에이전트 및 URL 성능 분석](#user-url-performance)
+
+## 마케터에게 CDN 로그 전달이 중요한 이유
+
+이 비디오는 봇과 AI 에이전트가 사람이 읽는 것처럼 페이지를 읽을 수 없는 이유를 이해하고, CDN 로그 전달이 에이전트/AI 트래픽에 대한 가시성을 잠금 해제하는 이유를 확인하고, 가시성이 Edge에서 최적화를 가능하게 하는 방법을 이해하는 데 도움이 됩니다.
+
+>[!VIDEO](https://video.tv.adobe.com/v/3507116/?captions=kor&learn=on){transcript=true}
 
 ## CDN 로그 전달 {#cdn-setup}
 
