@@ -2,6 +2,7 @@
 title: 콘텐츠 가시성 복구
 description: Adobe Brand Visibility가 AI 에이전트에서 중요한 콘텐츠가 숨겨져 있는 페이지를 식별하는 방법과 엣지 기반 최적화를 사용하여 해당 가시성을 복구하는 방법에 대해 알아봅니다.
 feature: Opportunities
+nudge: edit
 autotag-review: '2026-07-15T18:06:12.342Z'
 TQID: 'https://experienceleague.adobe.com/ILtulZHGNjX0Qes77aNZMe-Fs66BLryK3kHcORZ58A8'
 product_v2:
@@ -25,7 +26,7 @@ topic_v2:
     internal-label: Optimization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: b7b137f02dfeec2c57c03d8aef961b56370d71f9
+source-git-commit: 48f036b083651e9e05d7f931106306a7e50a42e0
 workflow-type: tm+mt
 source-wordcount: '971'
 ht-degree: 95%
@@ -45,7 +46,7 @@ AI 에이전트들은 자신이 액세스할 수 있는 콘텐츠만 인용할 �
 
 ![콘텐츠 가시성 복구 대시보드](/help/dashboards/opportunities/assets/recover-content-visibility-overview.png)
 
-이 기회에 대한 비디오 개요는 [콘텐츠 가시성 복구](https://experienceleague.adobe.com/ko/docs/brand-visibility-learn/tutorials/technical/what-is-optimize-at-the-edge)를 볼 수 있습니다.
+이 기회에 대한 비디오 개요는 [콘텐츠 가시성 복구](https://experienceleague.adobe.com/en/docs/brand-visibility-learn/tutorials/technical/what-is-optimize-at-the-edge)를 볼 수 있습니다.
 
 [Optimize at Edge](/help/dashboards/optimize-at-edge/overview.md)를 사용하여 이 기회를 최적화할 수 있습니다. 최적화는 사람 방문자에게 영향을 주지 않고 AI 에이전트에게만 제공됩니다(봇 전용 게재). 최적화는 CMS 변경 필요 없이 CDN 계층에서 적용되며, 개발자 참여 없이 몇 분 안에 적용되므로 빠르고 위험도가 낮은 배포가 가능합니다.
 
@@ -91,7 +92,7 @@ Adobe Brand Visibility에서는 영향을 받는 각 URL에 대해 다음을 제
 
 이 비디오에서는 복구 가시성이 작동하기 위해 볼륨(20개 이상의 URL)이 필요한 이유와 이를 올바르게 설정하는 방법에 대해 알아봅니다.
 
->[!VIDEO](https://video.tv.adobe.com/v/3509017/?captions=kor&learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/3509011/?learn=on){transcript=true}
 
 ## 데모에서 사용해 보기
 
