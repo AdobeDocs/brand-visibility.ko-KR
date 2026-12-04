@@ -92,7 +92,7 @@ Adobe Brand Visibility에서는 영향을 받는 각 URL에 대해 다음을 제
 
 이 비디오에서는 복구 가시성이 작동하기 위해 볼륨(20개 이상의 URL)이 필요한 이유와 이를 올바르게 설정하는 방법에 대해 알아봅니다.
 
->[!VIDEO](https://video.tv.adobe.com/v/3509011/?learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/3509017/?captions=kor&learn=on){transcript=true}
 
 ## 데모에서 사용해 보기
 
