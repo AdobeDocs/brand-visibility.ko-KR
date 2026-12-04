@@ -25,10 +25,10 @@ topic_v2:
     internal-label: Optimization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
+source-git-commit: b7b137f02dfeec2c57c03d8aef961b56370d71f9
 workflow-type: tm+mt
-source-wordcount: '933'
-ht-degree: 100%
+source-wordcount: '971'
+ht-degree: 95%
 ---
 
 # 콘텐츠 가시성 복구
@@ -45,7 +45,7 @@ AI 에이전트들은 자신이 액세스할 수 있는 콘텐츠만 인용할 �
 
 ![콘텐츠 가시성 복구 대시보드](/help/dashboards/opportunities/assets/recover-content-visibility-overview.png)
 
-이 기회에 대한 비디오 개요는 [콘텐츠 가시성 복구](https://www.youtube.com/watch?v=BigPyJssFCw)를 볼 수 있습니다.
+이 기회에 대한 비디오 개요는 [콘텐츠 가시성 복구](https://experienceleague.adobe.com/en/docs/brand-visibility-learn/tutorials/technical/what-is-optimize-at-the-edge)를 볼 수 있습니다.
 
 [Optimize at Edge](/help/dashboards/optimize-at-edge/overview.md)를 사용하여 이 기회를 최적화할 수 있습니다. 최적화는 사람 방문자에게 영향을 주지 않고 AI 에이전트에게만 제공됩니다(봇 전용 게재). 최적화는 CMS 변경 필요 없이 CDN 계층에서 적용되며, 개발자 참여 없이 몇 분 안에 적용되므로 빠르고 위험도가 낮은 배포가 가능합니다.
 
@@ -86,6 +86,12 @@ Adobe Brand Visibility에서는 영향을 받는 각 URL에 대해 다음을 제
 >최적화를 배포하려면 Optimize at Edge 온보딩 프로세스를 완료해야 합니다. 아직 온보딩하지 않은 경우 **최적화 배포**&#x200B;를 클릭하면 온보딩 프로세스로 이동합니다. Optimize at Edge 작동 방법, 지원되는 CDN 공급자 및 온보딩 프로세스에 대한 자세한 내용은 [Optimize at Edge](/help/dashboards/optimize-at-edge/overview.md) 페이지를 참조하십시오.
 
 ![Edge에 배포 대화 상자](/help/dashboards/opportunities/assets/recover-content-visibility-deploy.png)
+
+## 콘텐츠 가시성 복구 - 적합한 페이지 선택
+
+이 비디오에서는 복구 가시성이 작동하기 위해 볼륨(20개 이상의 URL)이 필요한 이유와 이를 올바르게 설정하는 방법에 대해 알아봅니다.
+
+>[!VIDEO](https://video.tv.adobe.com/v/3509011/?learn=on){transcript=true}
 
 ## 데모에서 사용해 보기
 
