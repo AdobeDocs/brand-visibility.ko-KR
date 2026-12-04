@@ -45,7 +45,7 @@ AI 에이전트들은 자신이 액세스할 수 있는 콘텐츠만 인용할 �
 
 ![콘텐츠 가시성 복구 대시보드](/help/dashboards/opportunities/assets/recover-content-visibility-overview.png)
 
-이 기회에 대한 비디오 개요는 [콘텐츠 가시성 복구](https://experienceleague.adobe.com/en/docs/brand-visibility-learn/tutorials/technical/what-is-optimize-at-the-edge)를 볼 수 있습니다.
+이 기회에 대한 비디오 개요는 [콘텐츠 가시성 복구](https://experienceleague.adobe.com/ko/docs/brand-visibility-learn/tutorials/technical/what-is-optimize-at-the-edge)를 볼 수 있습니다.
 
 [Optimize at Edge](/help/dashboards/optimize-at-edge/overview.md)를 사용하여 이 기회를 최적화할 수 있습니다. 최적화는 사람 방문자에게 영향을 주지 않고 AI 에이전트에게만 제공됩니다(봇 전용 게재). 최적화는 CMS 변경 필요 없이 CDN 계층에서 적용되며, 개발자 참여 없이 몇 분 안에 적용되므로 빠르고 위험도가 낮은 배포가 가능합니다.
 
