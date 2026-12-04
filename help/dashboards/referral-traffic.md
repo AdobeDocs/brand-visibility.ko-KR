@@ -23,10 +23,10 @@ topic_v2:
     internal-label: Insights
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: 3877e274f257e284b62a9623202f0d5b3d5cf059
+source-git-commit: 4a47e88d009cd24d87cd9940ca4278ec10cf7026
 workflow-type: tm+mt
-source-wordcount: '741'
-ht-degree: 100%
+source-wordcount: '743'
+ht-degree: 97%
 ---
 
 # 참조 트래픽
@@ -90,7 +90,7 @@ ht-degree: 100%
 
 대시보드는 다음과 같은 주요 지표를 표시하여 전체 참조 성능을 강조 표시합니다.
 
-* **LLM의 참조 트래픽** - AI로 생성된 답변에서 인용 링크를 클릭한 인간 사용자에서 기인한 총 트래픽입니다.
+* **LLM의 참조 트래픽** - AI가 생성한 답변에서 인용 링크 또는 광고를 클릭한 사람 사용자의 총 트래픽입니다.
 * **동의율** - 동의 프롬프트를 수락하는 방문자의 비율입니다.
 * **바운스 비율** - 참여 이벤트가 없는 참조 소스의 세션 비율입니다.
 
