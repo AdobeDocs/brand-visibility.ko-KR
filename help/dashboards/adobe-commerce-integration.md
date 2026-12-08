@@ -21,7 +21,7 @@ ht-degree: 2%
 
 - [[!DNL Adobe Commerce Cloud] 또는 온-프레미스 배포 또는 [!DNL Adobe Commerce as a Cloud Service]](#connect-your-adobe-commerce-cloud-or-on-premises-catalog)
 - [[!DNL Adobe Commerce Optimizer]](#connect-your-adobe-commerce-optimizer-or-third-party-commerce-catalog)
-- [서드파티 상거래 플랫폼](https://experienceleague.adobe.com/en/docs/commerce/abv-integration/overview)
+- [서드파티 상거래 플랫폼](https://experienceleague.adobe.com/ko/docs/commerce/abv-integration/overview)
 
 ## 일반 사전 요구 사항
 
