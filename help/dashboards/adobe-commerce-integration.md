@@ -3,9 +3,9 @@ title: Adobe Commerce 통합
 description: Adobe Commerce Cloud 또는 온-프레미스, [!DNL Adobe Commerce as a Cloud Service], Adobe Commerce Optimizer 또는 서드파티 카탈로그를 [!DNL Adobe Brand Visibility]에 연결하는 방법에 대해 알아봅니다.
 role: Admin, User
 recommendations: noCatalog
-source-git-commit: d30d8e3a0003dfea811590b3e56868a2b3f1a6cb
+source-git-commit: 957b4455fa1fa01ac788bc92fa688426513b79b6
 workflow-type: tm+mt
-source-wordcount: '952'
+source-wordcount: '947'
 ht-degree: 2%
 ---
 
@@ -21,7 +21,7 @@ ht-degree: 2%
 
 - [[!DNL Adobe Commerce Cloud] 또는 온-프레미스 배포 또는 [!DNL Adobe Commerce as a Cloud Service]](#connect-your-adobe-commerce-cloud-or-on-premises-catalog)
 - [[!DNL Adobe Commerce Optimizer]](#connect-your-adobe-commerce-optimizer-or-third-party-commerce-catalog)
-- [서드파티 상거래 플랫폼](https://experienceleague.adobe.com/en/docs/commerce/abv-integration/third-party-commerce/third-party-commerce)
+- [서드파티 상거래 플랫폼](https://experienceleague.adobe.com/en/docs/commerce/abv-integration/overview)
 
 ## 일반 사전 요구 사항
 
