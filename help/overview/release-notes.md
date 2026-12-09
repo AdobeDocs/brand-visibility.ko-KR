@@ -26,15 +26,22 @@ topic_v2:
     internal-label: Insights
   - id: f8667931-f646-4dd3-af2a-b9d0cb8098ad
     internal-label: Taxonomy
-source-git-commit: 5395b0268b9387be29f2f5e0c047b1f448dcdcf3
+source-git-commit: a5c9d0734c65763c16d1d1db1e67323d6925e86e
 workflow-type: tm+mt
-source-wordcount: '4344'
-ht-degree: 81%
+source-wordcount: '4435'
+ht-degree: 80%
 ---
 
 # 릴리스 정보
 
 Adobe Brand Visibility은 새로운 기능, 개선 사항 및 버그 수정으로 정기적으로 업데이트됩니다. 아래 릴리스 노트를 검토하여 각 릴리스에서 변경된 사항을 알아보십시오.
+
+## 2026-12-02
+
+**새로운 기능:**
+
+* **프롬프트 제한**
+  * 이제 Adobe Brand Visibility은 조직 내의 모든 브랜드 및 시장에서 공유되는 고객의 계약된 신속한 할당에 따라 신속한 제한을 적용합니다. 고객은 프롬프트 라이브러리에서 즉시 사용, 남은 용량 및 브랜드 및 시장별 할당 분류를 바로 볼 수 있습니다. 빠른 라이브러리의 제품 내 배너는 고객에게 접근하거나 빠른 제한에 도달하면 알립니다. 제한에 도달하면 고객이 기존 프롬프트를 삭제하거나 추가 프롬프트 용량을 구입해야 새 프롬프트를 추가하거나 가져올 수 있습니다.
 
 ## 2026-11-30
 
@@ -401,7 +408,7 @@ Adobe Brand Visibility은 새로운 기능, 개선 사항 및 버그 수정으�
 * **URL 수준 최적화 기회** - [URL 검사기](/help/dashboards/url-inspector.md) 의 시각적 표시기는 최적화 기회가 있는 URL을 보여주고, URL 세부 정보 대화 상자는 더 자세한 정보를 제공합니다.
 * **향상된 &quot;기타 BYOCDN&quot; 온보딩** - 모든 고객 CDN 구성에 대한 지원이 확장되었습니다. [기타(수동 업로드)](/help/overview/log-forwarding/other.md)를 참조하십시오.
 * **URL 세부 정보의 실행 횟수** - [URL 검사기](/help/dashboards/url-inspector.md) URL 세부 정보 대화 상자에서 토픽 및 프롬프트에 대한 실행 횟수를 표시합니다.
-* **에이전틱 트래픽의 고유 에이전트[&#128279;](/help/dashboards/agentic-traffic.md) 인사이트** - 새로운 고유 에이전트 열에 팝오버를 통해 에이전트 수와 이름이 표시됩니다.
+* **에이전틱 트래픽의 고유 에이전트](/help/dashboards/agentic-traffic.md) 인사이트** - 새로운 고유 에이전트 열에 팝오버를 통해 에이전트 수와 이름이 표시됩니다.[
 * **독일의 Google AI 모드 지원** - [브랜드 존재감](/help/dashboards/brand-visibility-overview.md) 추적에 독일의 Google AI 모드 지원이 포함됩니다.
 * **향상된 브랜드 존재감 내보내기** - 이제 데이터 인사이트 내보내기에 가시성 점수, 언급 및 자체 소유 인용에 대한 트렌드 데이터가 포함됩니다. [브랜드 가시성 개요](/help/dashboards/brand-visibility-overview.md)를 참조하십시오.
 * **토픽 근거 팝오버 추가** - 팝오버는 토픽이 특정 방식으로 인기 있거나 분류되는 이유를 설명합니다. [프롬프트 관리](/help/dashboards/prompt-management.md)를 참조하십시오.
