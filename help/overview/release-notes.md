@@ -408,7 +408,7 @@ Adobe Brand Visibility은 새로운 기능, 개선 사항 및 버그 수정으�
 * **URL 수준 최적화 기회** - [URL 검사기](/help/dashboards/url-inspector.md) 의 시각적 표시기는 최적화 기회가 있는 URL을 보여주고, URL 세부 정보 대화 상자는 더 자세한 정보를 제공합니다.
 * **향상된 &quot;기타 BYOCDN&quot; 온보딩** - 모든 고객 CDN 구성에 대한 지원이 확장되었습니다. [기타(수동 업로드)](/help/overview/log-forwarding/other.md)를 참조하십시오.
 * **URL 세부 정보의 실행 횟수** - [URL 검사기](/help/dashboards/url-inspector.md) URL 세부 정보 대화 상자에서 토픽 및 프롬프트에 대한 실행 횟수를 표시합니다.
-* **에이전틱 트래픽의 고유 에이전트](/help/dashboards/agentic-traffic.md) 인사이트** - 새로운 고유 에이전트 열에 팝오버를 통해 에이전트 수와 이름이 표시됩니다.[
+* **에이전틱 트래픽의 고유 에이전트[&#128279;](/help/dashboards/agentic-traffic.md) 인사이트** - 새로운 고유 에이전트 열에 팝오버를 통해 에이전트 수와 이름이 표시됩니다.
 * **독일의 Google AI 모드 지원** - [브랜드 존재감](/help/dashboards/brand-visibility-overview.md) 추적에 독일의 Google AI 모드 지원이 포함됩니다.
 * **향상된 브랜드 존재감 내보내기** - 이제 데이터 인사이트 내보내기에 가시성 점수, 언급 및 자체 소유 인용에 대한 트렌드 데이터가 포함됩니다. [브랜드 가시성 개요](/help/dashboards/brand-visibility-overview.md)를 참조하십시오.
 * **토픽 근거 팝오버 추가** - 팝오버는 토픽이 특정 방식으로 인기 있거나 분류되는 이유를 설명합니다. [프롬프트 관리](/help/dashboards/prompt-management.md)를 참조하십시오.
