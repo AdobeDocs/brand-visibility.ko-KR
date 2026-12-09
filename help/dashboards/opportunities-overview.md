@@ -29,10 +29,10 @@ topic_v2:
     internal-label: Optimization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 2d7e602237eaca26edfca66190c0afac2302bcbe
+source-git-commit: a37190f4b75d5cedb2269669429357324bbbc08c
 workflow-type: tm+mt
-source-wordcount: '1501'
-ht-degree: 89%
+source-wordcount: '1586'
+ht-degree: 86%
 ---
 
 # 최적화 기회
@@ -66,6 +66,7 @@ ht-degree: 89%
 | [Wikipedia 분석](/help/dashboards/opportunities/wikipedia-analysis.md) | 오프사이트 | 참조, 섹션, 콘텐츠 길이, 이미지 및 정보 상자 완성도 전반에 걸쳐 업계 경쟁업체와 비교하여 회사의 Wikipedia 페이지를 분석합니다. 페이지가 업계 벤치마크보다 낮은 특정 간격을 파악합니다. | 참조 추가, 정보 상자 강화, 섹션 확장 및 문서 품질 개선을 포함하여 Wikipedia의 존재를 개선하기 위해 AI가 생성한 전략적 권장 사항을 검토합니다. |
 | [인용된 YouTube 가시성 및 평판 분석](/help/dashboards/opportunities/youtube-sentiment-analysis.md) | 오프사이트, 소셜 및 커뮤니티 | AI 엔진이 브랜드 존재감 프롬프트 세트를 위해 인용하는 YouTube 비디오를 분석합니다. 이 기회는 브랜드 언급, 감정, 언급 점유율, 반복되는 주제를 기준으로 시장에 있는 타 브랜드와 비교했을 때 브랜드가 어떻게 언급되고 묘사되며 경쟁 구도를 형성하고 있는지 측정합니다. YouTube 비디오가 인용으로 감지되는 경우에만 표시됩니다. | 제안된 조치와 담당 팀을 포함하여 우선순위가 지정된 권장 사항을 검토하여 AI가 인용하는 비디오에서 브랜드가 노출되는 방식을 강화하십시오. |
 | [인용된 Reddit 가시성 및 평판 분석](/help/dashboards/opportunities/reddit-sentiment-analysis.md) | 오프사이트, 소셜 및 커뮤니티 | AI 엔진이 브랜드 존재감 프롬프트 세트를 위해 인용하는 Reddit 스레드를 분석합니다. 이 기회는 브랜드 언급, 감정, 언급 점유율, 반복되는 주제를 기준으로 시장에 있는 타 브랜드와 비교했을 때 브랜드가 어떻게 언급되고 묘사되며 경쟁 구도를 형성하고 있는지 측정합니다. Reddit 스레드가 인용으로 감지되는 경우에만 표시됩니다. | 제안된 조치와 담당 팀을 포함하여 우선순위가 지정된 권장 사항을 검토하여 AI가 인용하는 스레드에서 브랜드가 노출되는 방식을 강화합니다. |
+| [LinkedIn 가시성 및 신뢰도 분석 인용됨](/help/dashboards/opportunities/linkedin-sentiment-analysis.md) | 오프사이트, 소셜 및 커뮤니티 | AI 엔진이 브랜드 존재감 프롬프트 집합에 대해 인용하는 LinkedIn 게시물과 기사를 분석합니다. 이 기회는 브랜드 언급, 감정, 언급 점유율, 반복되는 주제를 기준으로 시장에 있는 타 브랜드와 비교했을 때 브랜드가 어떻게 언급되고 묘사되며 경쟁 구도를 형성하고 있는지 측정합니다. LinkedIn 게시물 또는 문서가 인용으로 검색될 때만 나타납니다. | 우선 순위가 지정된 권장 사항을 검토하여 AI가 인용하는 게시물에 브랜드가 표시되는 방식을 강화하고, 제안된 작업 및 책임 팀을 검토하십시오. |
 | [인용된 웹 소스 가시성 및 평판 분석](/help/dashboards/opportunities/cited-sentiment-analysis.md) | 오프사이트, 소셜 및 커뮤니티 | AI 엔진이 브랜드 존재감 프롬프트 세트를 위해 가장 많이 인용하는 웹 페이지를 분석합니다. 해당 페이지가 브랜드를 완전하고 우호적으로 표현하는지 여부와 인용을 수정하거나 강화, 확보할 수 있는 지점을 확인합니다. 가장 권위 있는 인용된 페이지에서 브랜드 언급, 언급 점유율, 반복되는 테마를 검토합니다. | 제안된 조치와 담당 팀을 포함하여 우선순위가 지정된 권장 사항을 검토하여 AI가 인용하는 페이지에서 브랜드가 노출되는 방식을 강화합니다. |
 | [제품 카탈로그 보강](/help/dashboards/opportunities/enrich-product-catalog.md) | 콘텐츠(온사이트), Adobe Commerce | LLM이 해석하기에 이름이나 설명이 너무 일반적이거나, 기술적으로 밀도가 높거나, 모호한 Commerce 카탈로그 제품을 식별합니다. 평가된 PDP, 에이전틱 트래픽 컨텍스트 및 AI가 생성한 내러티브 보강을 표시합니다. | 제안된 제품 이름 및 설명을 검토하고 편집한 다음 최적화를 배포하여 업데이트를 Adobe Commerce 카탈로그에 직접 게시합니다(수정된 제안에서 롤백 포함). |
 | [제품 세부 정보 페이지 보강](/help/dashboards/opportunities/enrich-product-detail-pages.md) | 테크니컬 GEO, Adobe Commerce | Adobe Commerce 상점의 경우, 전체 카탈로그 데이터를 AI 에이전트가 각 제품 세부 정보 페이지에서 액세스할 수 있는 데이터와 비교합니다. 즉, 에이전틱 트래픽별로 우선순위가 지정된 에이전트가 표시하는 HTML에서 변형, 사양, 속성 및 관련 카탈로그 필드가 누락된 PDP를 표시합니다. | 에이전트 보기에서 누락된 복구 가능한 카탈로그 정보와 LLM 기반 제품 검색이 중요한 이유를 강조 표시합니다. Optimize at Edge를 사용하여 배포하면 완전히 사전 렌더링된 AI 친화적인 HTML 스냅샷을 CDN 에지의 에이전틱 트래픽에 제공하므로 에이전트는 CMS 또는 카탈로그 변경 없이 카탈로그에서 풍부한 제품 컨텍스트를 받습니다. |
