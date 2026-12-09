@@ -26,15 +26,22 @@ topic_v2:
     internal-label: Insights
   - id: f8667931-f646-4dd3-af2a-b9d0cb8098ad
     internal-label: Taxonomy
-source-git-commit: 5395b0268b9387be29f2f5e0c047b1f448dcdcf3
+source-git-commit: a5c9d0734c65763c16d1d1db1e67323d6925e86e
 workflow-type: tm+mt
-source-wordcount: '4344'
-ht-degree: 81%
+source-wordcount: '4435'
+ht-degree: 80%
 ---
 
 # 릴리스 정보
 
 Adobe Brand Visibility은 새로운 기능, 개선 사항 및 버그 수정으로 정기적으로 업데이트됩니다. 아래 릴리스 노트를 검토하여 각 릴리스에서 변경된 사항을 알아보십시오.
+
+## 2026-12-02
+
+**새로운 기능:**
+
+* **프롬프트 제한**
+  * 이제 Adobe Brand Visibility은 조직 내의 모든 브랜드 및 시장에서 공유되는 고객의 계약된 신속한 할당에 따라 신속한 제한을 적용합니다. 고객은 프롬프트 라이브러리에서 즉시 사용, 남은 용량 및 브랜드 및 시장별 할당 분류를 바로 볼 수 있습니다. 빠른 라이브러리의 제품 내 배너는 고객에게 접근하거나 빠른 제한에 도달하면 알립니다. 제한에 도달하면 고객이 기존 프롬프트를 삭제하거나 추가 프롬프트 용량을 구입해야 새 프롬프트를 추가하거나 가져올 수 있습니다.
 
 ## 2026-11-30
 
