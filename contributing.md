@@ -1,9 +1,8 @@
 ---
-source-git-commit: c3a7d248d37a6ce4b2c7e4c5ae99dac8f557884e
+source-git-commit: c04b1deaea34b079c6e8ef058111d3b30116d2f4
 workflow-type: tm+mt
-source-wordcount: '300'
+source-wordcount: '293'
 ht-degree: 1%
-
 ---
 # 기여
 
@@ -19,7 +18,7 @@ ht-degree: 1%
 
 ## 기여자 안내서 설명서
 
-[기여자 안내서](https://experienceleague.adobe.com/docs/contributor/contributor-guide/introduction.html?lang=ko)를 참조하세요.
+[기여자 안내서](/guidelines.md)를 참조하세요.
 
 ## 질문이 있습니까?
 
@@ -31,7 +30,7 @@ ht-degree: 1%
 
 이 프로젝트에 대한 모든 타사 기여도는 서명된 기여자를 동반해야 합니다
 사용권 계약. 이를 통해 Adobe에 기여도를 재배포할 수 있는 권한을 부여합니다
-을 프로젝트의 일부로 사용합니다. [CLA에 서명](http://opensource.adobe.com/cla.html)하세요. 나
+을 프로젝트의 일부로 사용합니다. [CLA에 서명](http://opensource.adobe.com/cla.html)하세요. 자사
 Adobe CLA는 한 번만 제출하면 됩니다. 따라서 이전에 제출한 적이 있는 경우
 가도 좋다!
 
