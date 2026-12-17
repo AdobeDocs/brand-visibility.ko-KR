@@ -46,7 +46,7 @@ ht-degree: 93%
 
 이 비디오는 봇과 AI 에이전트가 사람이 읽는 것처럼 페이지를 읽을 수 없는 이유를 이해하고, CDN 로그 전달이 에이전트/AI 트래픽에 대한 가시성을 잠금 해제하는 이유를 확인하고, 가시성이 Edge에서 최적화를 가능하게 하는 방법을 이해하는 데 도움이 됩니다.
 
->[!VIDEO](https://video.tv.adobe.com/v/3507101/?learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/3507116/?captions=kor&learn=on){transcript=true}
 
 ## IT 전문가에게 CDN 로그 전달이 중요한 이유
 
