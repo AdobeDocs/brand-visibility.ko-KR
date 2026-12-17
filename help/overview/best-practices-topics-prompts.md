@@ -43,18 +43,25 @@ topic_v2:
     internal-label: Administration
   - id: f8667931-f646-4dd3-af2a-b9d0cb8098ad
     internal-label: Taxonomy
-source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
+source-git-commit: 9945af6b609ca568011b6a959f583cd1ed3a6bf4
 workflow-type: tm+mt
-source-wordcount: '1488'
-ht-degree: 100%
+source-wordcount: '1642'
+ht-degree: 86%
 ---
 # 카테고리, 주제, 프롬프트, 기타 추적할 브랜드를 구성하는 모범 사례
 
 이 섹션에서는 카테고리, 주제, 프롬프트, 기타 브랜드 등을 추적할 방법을 결정하는 모범 사례를 설명합니다. 또한 Adobe가 업계 전문가들과 함께 광범위한 연구를 통해 개발한 업계 프롬프트 라이브러리에 대한 정보도 포함되어 있습니다.
 
-이 구성은 필수적인 첫 단계입니다. 이제 결정하는 사항에 따라 정보가 비즈니스 상황에 맞게 조정됩니다. 향후 카테고리에 대한 변경 사항이 있으면 내역 데이터를 재설정합니다.
+이 구성은 필수적인 첫 단계입니다. 이제 결정하는 사항에 따라 정보가 비즈니스 상황에 맞게 조정됩니다. 카테고리 변경 사항이 기록 데이터에 미치는 영향은 사용하는 Adobe Brand Visibility 버전에 따라 다릅니다.
 
-[[!UICONTROL 브랜드 관리]](/help/dashboards/customer-configuration.md) 대시보드에서 LLM Optimizer 플랫폼 내 브랜드를 모니터링하고 분석하는 방법을 정의할 수 있습니다.
+* **평가판:** 프롬프트 범주를 변경하면 내역 데이터가 손실될 수 있습니다.
+* **유료(Semrush 제공):** 범주 및 태그 업데이트는 프롬프트를 삭제하고 다시 추가하지 않는 경우 프롬프트 ID와 내역 데이터를 유지합니다.
+
+>[!NOTE]
+>
+>이제 사용자 지정 태그는 유료(Semrush 제공) 고객에게 일반적으로 사용할 수 있습니다. 사용자 지정 태그는 프롬프트를 구성하고 그룹화하고 레거시 범주 및 하위 범주를 바꾸는 데 권장되는 방법입니다. 자세한 내용은 [사용자 지정 태그 관리](/help/dashboards/brands-management.md#manage-custom-tags)를 참조하십시오.
+
+[[!UICONTROL 브랜드 관리]](/help/dashboards/brands-management.md) 대시보드에서 Adobe Brand Visibility 플랫폼 내에서 브랜드를 모니터링하고 분석하는 방법을 정의할 수 있습니다.
 
 여기서 카테고리(예: 비즈니스 단위 또는 제품 라인)를 사용자 정의하고, 다른 브랜드를 추적하며, 브랜드 언급 별칭을 추가하여 프롬프트 간에 브랜드의 모든 변형을 캡처할 수 있습니다. 이 설정으로 플랫폼이 비즈니스 컨텍스트에 대한 인사이트를 맞춤화하여 정확한 가시성, 트래픽 및 기회 분석이 가능합니다.
 
@@ -118,7 +125,14 @@ LLM 도구의 AI 검색 및 프롬프트 행동에 대한 고객 트렌드:
 
 >[!IMPORTANT]
 >
-> 카테고리를 변경하면 내역 데이터가 재설정되므로 카테고리가 처음부터 올바르게 설정되었는지 확인합니다. 즉, 이러한 변경 사항을 변경하면 변경 전의 내역 데이터가 손실됩니다.
+> 처음부터 범주가 올바르게 설정되었는지 확인합니다. 카테고리 변경 사항이 기록 데이터에 미치는 영향은 사용하는 Adobe Brand Visibility 버전에 따라 다릅니다.
+>
+> * **평가판:** 프롬프트 범주를 변경하면 내역 데이터가 손실될 수 있습니다.
+> * **유료(Semrush 제공):** 범주 및 태그 업데이트는 프롬프트를 삭제하고 다시 추가하지 않는 경우 프롬프트 ID와 내역 데이터를 유지합니다.
+
+>[!NOTE]
+>
+>유료(Semrush 지원) 고객의 경우 일반적으로 사용자 지정 태그를 사용할 수 있으며, 기존 카테고리 및 하위 카테고리를 대체하면서 프롬프트를 구성하고 그룹화하는 데 권장되는 방법입니다. 자세한 내용은 [사용자 지정 태그 관리](/help/dashboards/brands-management.md#manage-custom-tags)를 참조하십시오.
 
 다음은 수행할 수 있는 접근법의 유형과 특정 접근법을 선택할 시기에 대한 개요입니다.
 
@@ -225,7 +239,8 @@ LLM 도구의 AI 검색 및 프롬프트 행동에 대한 고객 트렌드:
 
 ## 자세히 알아보기
 
-* [브랜드 관리](/help/dashboards/customer-configuration.md)에서 추적할 범주 및 기타 브랜드를 구성할 수 있습니다.
-* [프롬프트 라이브러리](/help/dashboards/customer-configuration.md)에서 항목 및 프롬프트를 구성할 수 있습니다.
+* [브랜드 관리](/help/dashboards/brands-management.md)에서 추적할 범주 및 기타 브랜드를 구성할 수 있습니다.
+* [사용자 지정 태그 관리](/help/dashboards/brands-management.md#manage-custom-tags)에서는 유료 고객이 사용자 지정 태그를 만들고 할당하여 프롬프트를 구성하고 그룹화하는 방법에 대해 설명합니다.
+* [프롬프트 관리](/help/dashboards/prompt-management.md)에서 주제와 프롬프트를 구성할 수 있습니다.
 * [Adobe Brand Visibility 모범 사례](/help/tutorials/best-practices.md)에서는 LLM 최적화에 대한 모범 사례를 설명합니다.
 
